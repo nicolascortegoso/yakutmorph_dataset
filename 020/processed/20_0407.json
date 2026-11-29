@@ -24,5 +24,37 @@
       {"pos": 11, "text": "оҥоруом", "type": "lowercase", "fst": "voc", "root": "оҥор+V", "affixes": "+PART_FUT+POSS.1SG"},
       {"pos": 12, "text": "!", "type": "exclamation", "fst": null}
     ]
+  },
+  {
+    "source": "Грамматика современного якутского литературного языка.",
+    "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+    "page": 255,
+    "chapter": "Сложноподчиненные предложения",
+    "topic": "Сложноподчиненные предложения с обстоятельственной ЗПЕ. Уступительные сложноподчиненные предложения",
+    "section": 407,
+    "notes": "Предложения с двумя подлежащими, обозначающими один субъект, представленный как целое и его часть, встречаются реже как две части.",
+    "sah": "Ол эрээри тылынан эппэтэр да, хараҕа, истиҥ-эйэҕэс мичээрэ чахчы бааччы ону ыйытар курдук.",
+    "ru": "Однако, несмотря на то, что он не говорит языком, его глаза, доброжелательная улыбка как будто спрашивают об этом.",
+    "id": 5,
+    "parses": [
+        {"pos": 1, "text": "Ол", "type": "title", "fst": "voc", "root": "ол+Pron"},
+        {"pos": 2, "text": "эрээри", "type": "lowercase", "fst": "voc", "root": "эрээри+CONJ"},
+        {"pos": 3, "text": "тылынан", "type": "lowercase", "fst": "voc", "root": "тыл+N", "affixes": "+INST"},
+        {"pos": 4, "text": "эппэтэр", "type": "lowercase", "fst": "voc", "root": "эт+V", "affixes": "+NEG+CONV_COND#1"},
+        {"pos": 5, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
+        {"pos": 6, "text": ",", "type": "comma", "fst": null},
+        {"pos": 7, "text": "хараҕа", "type": "lowercase", "fst": "voc", "root": "харах+N", "affixes": "+POSS.3SG"},
+        {"pos": 8, "text": ",", "type": "comma", "fst": null},
+        {"pos": 9, "text": "истиҥ", "type": "lowercase", "fst": "voc", "compound": true, "root": "истиҥ+Adj"},
+        {"pos": 10, "text": "-", "type": "hyphen", "fst": null},
+        {"pos": 11, "text": "эйэҕэс", "type": "lowercase", "fst": "voc", "compound": true, "root": "эйэҕэс+Adj"},
+        {"pos": 12, "text": "мичээрэ", "type": "lowercase", "fst": "voc", "root": "мичээр+N", "affixes": "+POSS.3SG"},
+        {"pos": 13, "text": "чахчы", "type": "lowercase", "fst": "voc", "root": "чахчы+Adv"},
+        {"pos": 14, "text": "бааччы", "type": "lowercase", "fst": "voc", "root": "бааччы+Part"},
+        {"pos": 15, "text": "ону", "type": "lowercase", "fst": "voc", "root": "ол+Pron", "affixes": "+ACC"},
+        {"pos": 16, "text": "ыйытар", "type": "lowercase", "fst": "voc", "root": "ыйыт+V", "affixes": "+PART_PRES"},
+        {"pos": 17, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+POST"},
+        {"pos": 18, "text": ".", "type": "period", "fst": null}
+    ]
   }
 ]

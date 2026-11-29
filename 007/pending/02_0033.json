@@ -1,33 +1,33 @@
 [
-  {
-    "source": "Петров, Николай Егорович. Модальные слова в якутском языке / Н. Е. Петров ; ответственный редактор Е. И. Коркина ; Академия наук СССР, Сибирское отделение, Якутский филиал, Институт языка, литературы и истории. - Новосибирск : Наука, 1984. - 204 с.",
-    "page": 112,
-    "chapter": "Собственно модальные слова",
-    "topic": "Собственно модальные слова: *өстүбэһи*",
-    "section": 33,
-    "notes": "*Өстүбэһи*, как и *арба*, часто может сочетаться с частицей *даҕаны* или модальным словом *даа*. При этом его значение не изменяется, а лишь получает более выразительный характер.",
-    "sah": "Даа, өстүбэһи, сэбэрсиэнэ биэринэ — сарсын мин төрөөбүт күнүм.",
-    "ru": "Да, правда, совершенно верно мой день рождения.",
-    "id": 5,
-    "parses": [
-      {"pos": 1, "text": "Даа", "type": "title", "fst": "ymv", "root": "даа+IMIT"},
-      {"pos": 1, "text": "Даа", "type": "title", "fst": "ymv", "root": "даа+MOD"},
-      {"pos": 1, "text": "Даа", "type": "title", "fst": "ymv", "root": "даа+Part"},
-      {"pos": 2, "text": ",", "type": "comma", "fst": "ymv"},
-      {"pos": 3, "text": "өстүбэһи", "type": "lowercase", "fst": "ymv", "root": "өстүбэһи+MOD"},
-      {"pos": 4, "text": ",", "type": "comma", "fst": "ymv"},
-      {"pos": 5, "text": "сэбэрсиэнэ", "type": "lowercase", "fst": "yma", "root": "сэбэрсиэнэ+N"},
-      {"pos": 6, "text": "биэринэ", "type": "lowercase", "fst": "yma", "root": "биэринэ+N"},
-      {"pos": 6, "text": "биэринэ", "type": "lowercase", "fst": "yma", "root": "биэрин+V", "affixes": "+CONV#2"},
-      {"pos": 6, "text": "биэринэ", "type": "lowercase", "fst": "yma", "root": "биэрий+V", "affixes": "+REFL+POSS.3SG"},
-      {"pos": 6, "text": "биэринэ", "type": "lowercase", "fst": "yma", "root": "биэрий+V", "affixes": "+REFL+CONV#2"},
-      {"pos": 7, "text": "—", "type": "dash", "fst": "ymv"},
-      {"pos": 8, "text": "сарсын", "type": "lowercase", "fst": "ymv", "root": "сарсын+Adv"},
-      {"pos": 9, "text": "мин", "type": "lowercase", "fst": "ymv", "root": "мин+N"},
-      {"pos": 9, "text": "мин", "type": "lowercase", "fst": "ymv", "root": "мин+Pron"},
-      {"pos": 10, "text": "төрөөбүт", "type": "lowercase", "fst": "ymv", "root": "төрөө+V", "affixes": "+PART_PAST"},
-      {"pos": 11, "text": "күнүм", "type": "lowercase", "fst": "ymv", "root": "күн+N", "affixes": "+POSS.1SG"},
-      {"pos": 12, "text": ".", "type": "period", "fst": "ymv"}
-    ]
-  }
+   {
+      "source": "Петров, Николай Егорович. Модальные слова в якутском языке / Н. Е. Петров ; ответственный редактор Е. И. Коркина ; Академия наук СССР, Сибирское отделение, Якутский филиал, Институт языка, литературы и истории. - Новосибирск : Наука, 1984. - 204 с.",
+      "page": 112,
+      "chapter": "Собственно модальные слова",
+      "topic": "Собственно модальные слова: *өстүбэһи*",
+      "section": 33,
+      "notes": "*Өстүбэһи*, как и *арба*, часто может сочетаться с частицей *даҕаны* или модальным словом *даа*. При этом его значение не изменяется, а лишь получает более выразительный характер.",
+      "sah": "Даа, өстүбэһи, сэбэрсиэнэ биэринэ — сарсын мин төрөөбүт күнүм.",
+      "ru": "Да, правда, совершенно верно мой день рождения.",
+      "id": 5,
+      "parses": [
+         {"pos": 1, "text": "Даа", "type": "title", "fst": "voc", "root": "даа+Adv"},
+         {"pos": 1, "text": "Даа", "type": "title", "fst": "voc", "root": "даа+IMIT"},
+         {"pos": 1, "text": "Даа", "type": "title", "fst": "voc", "root": "даа+MOD"},
+         {"pos": 1, "text": "Даа", "type": "title", "fst": "voc", "root": "даа+Part"},
+         {"pos": 2, "text": ",", "type": "comma", "fst": null},
+         {"pos": 3, "text": "өстүбэһи", "type": "lowercase", "fst": "voc", "root": "өстүбэһи+MOD"},
+         {"pos": 4, "text": ",", "type": "comma", "fst": null},
+         {"pos": 5, "text": "сэбэрсиэнэ", "type": "lowercase", "fst": "syl", "root": "сэбэрсиэнэ+N"},
+         {"pos": 6, "text": "биэринэ", "type": "lowercase", "fst": "syl", "root": "биэринэ+N"},
+         {"pos": 6, "text": "биэринэ", "type": "lowercase", "fst": "syl", "root": "биэрин+V", "affixes": "+CONV#2"},
+         {"pos": 6, "text": "биэринэ", "type": "lowercase", "fst": "syl", "root": "биэрий+V", "affixes": "+REFL/PASS+CONV#2"},
+         {"pos": 7, "text": "—", "type": "dash", "fst": null},
+         {"pos": 8, "text": "сарсын", "type": "lowercase", "fst": "voc", "root": "сарсын+Adv"},
+         {"pos": 9, "text": "мин", "type": "lowercase", "fst": "voc", "root": "мин+N"},
+         {"pos": 9, "text": "мин", "type": "lowercase", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 10, "text": "төрөөбүт", "type": "lowercase", "fst": "voc", "root": "төрөө+V", "affixes": "+PART_PAST"},
+         {"pos": 11, "text": "күнүм", "type": "lowercase", "fst": "voc", "root": "күн+N", "affixes": "+POSS.1SG"},
+         {"pos": 12, "text": ".", "type": "period", "fst": null}
+      ]
+   }
 ]

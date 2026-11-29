@@ -10,10 +10,10 @@
       "ru": "с сильно закинутой головой",
       "id": 16,
       "parses": [
-         {"pos": 1, "text": "хары", "type": "lowercase", "fst": "ymv", "root": "хары+INTENS"},
-         {"pos": 2, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 3, "text": "хантаҕар", "type": "lowercase", "fst": "ymv", "root": "хантай+V", "affixes": "+ADJZ#16+VRBLZ#4a"},
-         {"pos": 3, "text": "хантаҕар", "type": "lowercase", "fst": "ymv", "root": "хантай+V", "affixes": "+SUDD#2+PART_PRES"}
+         {"pos": 1, "text": "хары", "type": "lowercase", "fst": "voc", "compound": true, "root": "хары+INTENS"},
+         {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 3, "text": "хантаҕар", "type": "lowercase", "fst": "voc", "compound": true, "root": "хантай+IMAG", "affixes": "+ADJZ#16+VRBLZ#4a"},
+         {"pos": 3, "text": "хантаҕар", "type": "lowercase", "fst": "voc", "compound": true, "root": "хантай+IMAG", "affixes": "+SUDD#2+PART_PRES"}
       ]
    }
 ]

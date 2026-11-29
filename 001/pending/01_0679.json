@@ -10,18 +10,18 @@
       "ru": "Вдали (далеко) чернеются парохоны.",
       "id": 1,
       "parses": [
-         {"pos": 1, "text": "Борокуоттар", "type": "title", "fst": "ymv", "root": "борокуот+N", "affixes": "+PL"},
-         {"pos": 2, "text": "ыраах", "type": "lowercase", "fst": "ymv", "root": "ыраах+Adj"},
-         {"pos": 3, "text": "хараар", "type": "lowercase", "fst": "ymv", "root": "хара+Adj", "affixes": "+VRBLZ#4a"},
-         {"pos": 3, "text": "хараар", "type": "lowercase", "fst": "ymv", "root": "хар+V", "affixes": "+IMP#2.2SG"},
-         {"pos": 4, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 5, "text": "саллар", "type": "lowercase", "fst": "ymv", "root": "салын+V", "affixes": "+CSTV"},
-         {"pos": 5, "text": "саллар", "type": "lowercase", "fst": "ymv", "root": "салын+V", "affixes": "+PART_PRES"},
-         {"pos": 5, "text": "саллар", "type": "lowercase", "fst": "ymv", "root": "саллай+V", "affixes": "+ADJZ#17"},
-         {"pos": 5, "text": "саллар", "type": "lowercase", "fst": "ymv", "root": "сал+N", "affixes": "+PL"},
-         {"pos": 5, "text": "саллар", "type": "lowercase", "fst": "ymv", "root": "сал+V", "affixes": "+CONV_COND#1"},
-         {"pos": 5, "text": "саллар", "type": "lowercase", "fst": "ymv", "root": "сал+V", "affixes": "+CSTV"},
-         {"pos": 6, "text": ".", "type": "period", "fst": "ymv"}
+         {"pos": 1, "text": "Борокуоттар", "type": "title", "fst": "voc", "root": "борокуот+N", "affixes": "+PL"},
+         {"pos": 2, "text": "ыраах", "type": "lowercase", "fst": "voc", "root": "ыраах+Adj"},
+         {"pos": 3, "text": "хараар", "type": "lowercase", "fst": "voc", "compound": true, "root": "хара+Adj", "affixes": "+VRBLZ#4a"},
+         {"pos": 3, "text": "хараар", "type": "lowercase", "fst": "voc", "compound": true, "root": "хар+V", "affixes": "+IMP#2.2SG"},
+         {"pos": 4, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 5, "text": "саллар", "type": "lowercase", "fst": "voc", "compound": true, "root": "салын+V", "affixes": "+CSTV"},
+         {"pos": 5, "text": "саллар", "type": "lowercase", "fst": "voc", "compound": true, "root": "салын+V", "affixes": "+PART_PRES"},
+         {"pos": 5, "text": "саллар", "type": "lowercase", "fst": "voc", "compound": true, "root": "саллай+IMAG", "affixes": "+ADJZ#17"},
+         {"pos": 5, "text": "саллар", "type": "lowercase", "fst": "voc", "compound": true, "root": "сал+N", "affixes": "+PL"},
+         {"pos": 5, "text": "саллар", "type": "lowercase", "fst": "voc", "compound": true, "root": "сал+V", "affixes": "+CONV_COND#1"},
+         {"pos": 5, "text": "саллар", "type": "lowercase", "fst": "voc", "compound": true, "root": "сал+V", "affixes": "+CSTV"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
       ]
    }
 ]

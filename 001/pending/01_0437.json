@@ -10,14 +10,16 @@
       "ru": "После таких шумных приготовлений мы, наконец, провели свое собрание.",
       "id": 3,
       "parses": [
-         {"pos": 1, "text": "Айдааран", "type": "title", "fst": "ymv", "root": "айдаар+V", "affixes": "+CONV#1"},
-         {"pos": 2, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 3, "text": "айдаараммыт", "type": "lowercase", "fst": "ymv", "root": "айдаар+V", "affixes": "+CONV#1+PART_PAST"},
-         {"pos": 3, "text": "айдаараммыт", "type": "lowercase", "fst": "ymv", "root": "айдаар+V", "affixes": "+CONV#1+1PL"},
-         {"pos": 4, "text": "мунньахпытын", "type": "lowercase", "fst": "ymv", "root": "мус+V", "affixes": "+NMLZ#6+POSS.1PL.ACC"},
-         {"pos": 5, "text": "дьэ", "type": "lowercase", "fst": "ymv", "root": "дьэ+MOD"},
-         {"pos": 6, "text": "атаардыбыт", "type": "lowercase", "fst": "ymv", "root": "атаар+V", "affixes": "+PST.1PL"},
-         {"pos": 7, "text": ".", "type": "period", "fst": "ymv"}
+         {"pos": 1, "text": "Айдааран", "type": "title", "fst": "voc", "compound": true, "root": "айдаар+V", "affixes": "+CONV#1"},
+         {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 3, "text": "айдаараммыт", "type": "lowercase", "fst": "voc", "compound": true, "root": "айдаар+V", "affixes": "+CONV#1+PART_PAST"},
+         {"pos": 3, "text": "айдаараммыт", "type": "lowercase", "fst": "voc", "compound": true, "root": "айдаар+V", "affixes": "+CONV#1+1PL"},
+         {"pos": 4, "text": "мунньахпытын", "type": "lowercase", "fst": "voc", "root": "мус+V", "affixes": "+NMLZ#6+POSS.1PL.ACC"},
+         {"pos": 4, "text": "мунньахпытын", "type": "lowercase", "fst": "voc", "root": "мунньай+IMAG", "affixes": "+ADJZ#16+POSS.1PL.ACC"},
+         {"pos": 4, "text": "мунньахпытын", "type": "lowercase", "fst": "voc", "root": "мунньай+IMAG", "affixes": "+SUDD#2+PART_PAST+POSS.3SG.ACC"},
+         {"pos": 5, "text": "дьэ", "type": "lowercase", "fst": "voc", "root": "дьэ+MOD"},
+         {"pos": 6, "text": "атаардыбыт", "type": "lowercase", "fst": "voc", "root": "атаар+V", "affixes": "+PST.1PL"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
       ]
    },
    {
@@ -31,19 +33,20 @@
       "ru": "Иван премного удивился и поразился этому.",
       "id": 4,
       "parses": [
-         {"pos": 1, "text": "Уйбаан", "type": "title", "fst": "ymv", "root": "уйбаан+N"},
-         {"pos": 2, "text": "бэри", "type": "lowercase", "fst": "yma", "root": "бэри+INTENS"},
-         {"pos": 3, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 4, "text": "бэркиһээн", "type": "lowercase", "fst": "ymv", "root": "бэркиһээ+V", "affixes": "+CONV#1"},
-         {"pos": 5, "text": ",", "type": "comma", "fst": "ymv"},
-         {"pos": 6, "text": "сөрү", "type": "lowercase", "fst": "yma", "root": "сөрү+INTENS"},
-         {"pos": 7, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 8, "text": "сөҕөн", "type": "lowercase", "fst": "ymv", "root": "сөх+V", "affixes": "+CONV#1"},
-         {"pos": 9, "text": "кэбистэ", "type": "lowercase", "fst": "ymv", "root": "кэп+N", "affixes": "+VRBLZ#2+RECP+PST.3SG"},
-         {"pos": 9, "text": "кэбистэ", "type": "lowercase", "fst": "ymv", "root": "кэп+V", "affixes": "+RECP+PST.3SG"},
-         {"pos": 9, "text": "кэбистэ", "type": "lowercase", "fst": "ymv", "root": "кэбис+V", "affixes": "+PST.3SG"},
-         {"pos": 9, "text": "кэбистэ", "type": "lowercase", "fst": "ymv", "root": "кэбий+V", "affixes": "+RECP+PST.3SG"},
-         {"pos": 10, "text": ".", "type": "period", "fst": "ymv"}
+         {"pos": 1, "text": "Уйбаан", "type": "title", "fst": "voc", "root": "уйбаан+N"},
+         {"pos": 2, "text": "бэри", "type": "lowercase", "fst": "aff", "compound": true, "root": "бэри+INTENS"},
+         {"pos": 3, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 4, "text": "бэркиһээн", "type": "lowercase", "fst": "voc", "compound": true, "root": "бэркиһээ+V", "affixes": "+CONV#1"},
+         {"pos": 4, "text": "бэркиһээн", "type": "lowercase", "fst": "voc", "compound": true, "root": "бэркиһээ+V", "affixes": "+REFL/PASS"},
+         {"pos": 5, "text": ",", "type": "comma", "fst": null},
+         {"pos": 6, "text": "сөрү", "type": "lowercase", "fst": "aff", "compound": true, "root": "сөрү+INTENS"},
+         {"pos": 7, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 8, "text": "сөҕөн", "type": "lowercase", "fst": "voc", "compound": true, "root": "сөх+V", "affixes": "+CONV#1"},
+         {"pos": 9, "text": "кэбистэ", "type": "lowercase", "fst": "voc", "root": "кэп+N", "affixes": "+VRBLZ#2+RECP+PST.3SG"},
+         {"pos": 9, "text": "кэбистэ", "type": "lowercase", "fst": "voc", "root": "кэп+V", "affixes": "+RECP+PST.3SG"},
+         {"pos": 9, "text": "кэбистэ", "type": "lowercase", "fst": "voc", "root": "кэбис+V", "affixes": "+PST.3SG"},
+         {"pos": 9, "text": "кэбистэ", "type": "lowercase", "fst": "voc", "root": "кэбий+V", "affixes": "+RECP+PST.3SG"},
+         {"pos": 10, "text": ".", "type": "period", "fst": null}
       ]
    }
 ]

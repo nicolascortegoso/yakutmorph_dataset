@@ -1,51 +1,51 @@
 [
-  {
-    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
-    "page": 217,
-    "chapter": "Отыменные частицы",
-    "topic": "Частица *суох*",
-    "section": 23,
-    "notes": "Во-первых, частица *суох* образует отрицательную форму производных прилагательных на *-лаах*. В этих примерах форма имя в притяжательной форме + частица *суох* функционирует как определение.",
-    "sah": "Тыала суох, ичигэс, уу чуумпу киэһэ.",
-    "ru": "Безветреный, теплый, очень тихий вечер",
-    "id": 1,
-    "parses": [
-      {"pos": 1, "text": "Тыала", "type": "title", "fst": "ymv", "root": "тыал+N", "affixes": "+POSS.3SG"},
-      {"pos": 2, "text": "суох", "type": "lowercase", "fst": "ymv", "root": "суох+N"},
-      {"pos": 3, "text": ",", "type": "comma", "fst": "ymv"},
-      {"pos": 4, "text": "ичигэс", "type": "lowercase", "fst": "ymv", "root": "ичигэс+Adj"},
-      {"pos": 5, "text": ",", "type": "comma", "fst": "ymv"},
-      {"pos": 6, "text": "уу", "type": "lowercase", "fst": "ymv", "root": "уу+Adj"},
-      {"pos": 6, "text": "уу", "type": "lowercase", "fst": "ymv", "root": "уу+INJ"},
-      {"pos": 6, "text": "уу", "type": "lowercase", "fst": "ymv", "root": "уу+N"},
-      {"pos": 7, "text": "чуумпу", "type": "lowercase", "fst": "ymv", "root": "чуумпу+Adj"},
-      {"pos": 8, "text": "киэһэ", "type": "lowercase", "fst": "ymv", "root": "киэһэ+N"},
-      {"pos": 9, "text": ".", "type": "period", "fst": "ymv"}
-    ]
-  },
-  {
-    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
-    "page": 217,
-    "chapter": "Отыменные частицы",
-    "topic": "Частица *суох*",
-    "section": 23,
-    "notes": "Во-первых, частица *суох* образует отрицательную форму производных прилагательных на *-лаах*. В этих примерах форма имя в притяжательной форме + частица *суох* функционирует как определение.",
-    "sah": "Хаара суох, хара тоҥот күһүн буолла.",
-    "ru": "Настала бесснежная, морозная осень.",
-    "id": 2,
-    "parses": [
-      {"pos": 1, "text": "Хаара", "type": "title", "fst": "ymv", "root": "хаар+N", "affixes": "+POSS.3SG"},
-      {"pos": 1, "text": "Хаара", "type": "title", "fst": "ymv", "root": "хаар+Part", "affixes": "+POSS.3SG"},
-      {"pos": 1, "text": "Хаара", "type": "title", "fst": "ymv", "root": "хаа+N", "affixes": "+VRBLZ#4+CONV#2"},
-      {"pos": 2, "text": "суох", "type": "lowercase", "fst": "ymv", "root": "суох+N"},
-      {"pos": 3, "text": ",", "type": "comma", "fst": "ymv"},
-      {"pos": 4, "text": "хара", "type": "lowercase", "fst": "ymv", "root": "хара+Adj"},
-      {"pos": 4, "text": "хара", "type": "lowercase", "fst": "ymv", "root": "хар+V", "affixes": "+CONV#2"},
-      {"pos": 5, "text": "тоҥот", "type": "lowercase", "fst": "ymv", "root": "тоҥ+Adj", "affixes": "+VRBLZ#3+CAUS"},
-      {"pos": 5, "text": "тоҥот", "type": "lowercase", "fst": "ymv", "root": "тоҥ+Adj", "affixes": "+VRBLZ#3+CSTV"},
-      {"pos": 6, "text": "күһүн", "type": "lowercase", "fst": "ymv", "root": "күһүн+N"},
-      {"pos": 7, "text": "буолла", "type": "lowercase", "fst": "ymv", "root": "буол+V", "affixes": "+PST.3SG"},
-      {"pos": 8, "text": ".", "type": "period", "fst": "ymv"}
-    ]
-  }
+   {
+      "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+      "page": 217,
+      "chapter": "Отыменные частицы",
+      "topic": "Частица *суох*",
+      "section": 23,
+      "notes": "Во-первых, частица *суох* образует отрицательную форму производных прилагательных на *-лаах*. В этих примерах форма имя в притяжательной форме + частица *суох* функционирует как определение.",
+      "sah": "Тыала суох, ичигэс, уу чуумпу киэһэ.",
+      "ru": "Безветреный, теплый, очень тихий вечер",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Тыала", "type": "title", "fst": "voc", "root": "тыал+N", "affixes": "+POSS.3SG"},
+         {"pos": 2, "text": "суох", "type": "lowercase", "fst": "voc", "root": "суох+N"},
+         {"pos": 3, "text": ",", "type": "comma", "fst": null},
+         {"pos": 4, "text": "ичигэс", "type": "lowercase", "fst": "voc", "root": "ичигэс+Adj"},
+         {"pos": 5, "text": ",", "type": "comma", "fst": null},
+         {"pos": 6, "text": "уу", "type": "lowercase", "fst": "voc", "root": "уу+Adj"},
+         {"pos": 6, "text": "уу", "type": "lowercase", "fst": "voc", "root": "уу+INJ"},
+         {"pos": 6, "text": "уу", "type": "lowercase", "fst": "voc", "root": "уу+N"},
+         {"pos": 7, "text": "чуумпу", "type": "lowercase", "fst": "voc", "root": "чуумпу+Adj"},
+         {"pos": 8, "text": "киэһэ", "type": "lowercase", "fst": "voc", "root": "киэһэ+N"},
+         {"pos": 9, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+      "page": 217,
+      "chapter": "Отыменные частицы",
+      "topic": "Частица *суох*",
+      "section": 23,
+      "notes": "Во-первых, частица *суох* образует отрицательную форму производных прилагательных на *-лаах*. В этих примерах форма имя в притяжательной форме + частица *суох* функционирует как определение.",
+      "sah": "Хаара суох, хара тоҥот күһүн буолла.",
+      "ru": "Настала бесснежная, морозная осень.",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Хаара", "type": "title", "fst": "voc", "root": "хаар+N", "affixes": "+POSS.3SG"},
+         {"pos": 1, "text": "Хаара", "type": "title", "fst": "voc", "root": "хаар+Part", "affixes": "+POSS.3SG"},
+         {"pos": 1, "text": "Хаара", "type": "title", "fst": "voc", "root": "хаа+N", "affixes": "+VRBLZ#4+CONV#2"},
+         {"pos": 2, "text": "суох", "type": "lowercase", "fst": "voc", "root": "суох+N"},
+         {"pos": 3, "text": ",", "type": "comma", "fst": null},
+         {"pos": 4, "text": "хара", "type": "lowercase", "fst": "voc", "root": "хара+Adj"},
+         {"pos": 4, "text": "хара", "type": "lowercase", "fst": "voc", "root": "хар+V", "affixes": "+CONV#2"},
+         {"pos": 5, "text": "тоҥот", "type": "lowercase", "fst": "voc", "root": "тоҥ+Adj", "affixes": "+VRBLZ#3+CAUS"},
+         {"pos": 5, "text": "тоҥот", "type": "lowercase", "fst": "voc", "root": "тоҥ+Adj", "affixes": "+VRBLZ#3+CSTV"},
+         {"pos": 6, "text": "күһүн", "type": "lowercase", "fst": "voc", "root": "күһүн+N"},
+         {"pos": 7, "text": "буолла", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PST.3SG"},
+         {"pos": 8, "text": ".", "type": "period", "fst": null}
+      ]
+   }
 ]

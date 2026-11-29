@@ -1,27 +1,27 @@
 [
-  {
-    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
-    "page": 243,
-    "chapter": "Отглагольные частицы",
-    "topic": "Частица *диэн*",
-    "section": 18,
-    "notes": "В этом значении *диэн* оттеняет усилительную форму некоторых глаголов чувственного восприятия, образованных по аналогии с интенсивом прилагательных.",
-    "sah": "Бэри диэн бэркиһээтим, Сөрү диэн сөхтүм.",
-    "ru": "Я очень удивился, сильно изумился.",
-    "id": 17,
-    "parses": [
-      {"pos": 1, "text": "Бэри", "type": "title", "fst": "yma", "root": "бэри+N"},
-      {"pos": 1, "text": "Бэри", "type": "title", "fst": "yma", "root": "бэр+N", "affixes": "+ACC"},
-      {"pos": 1, "text": "Бэри", "type": "title", "fst": "yma", "root": "бэ+N", "affixes": "+VRBLZ#4+ADVZ#1"},
-      {"pos": 2, "text": "диэн", "type": "lowercase", "fst": "ymv", "root": "диэ+V", "affixes": "+CONV#1"},
-      {"pos": 3, "text": "бэркиһээтим", "type": "lowercase", "fst": "ymv", "root": "бэркиһээ+V", "affixes": "+PST.1SG"},
-      {"pos": 4, "text": ",", "type": "comma", "fst": "ymv"},
-      {"pos": 5, "text": "Сөрү", "type": "title", "fst": "yma", "root": "сөрү+N"},
-      {"pos": 5, "text": "Сөрү", "type": "title", "fst": "yma", "root": "сөр+N", "affixes": "+ACC"},
-      {"pos": 5, "text": "Сөрү", "type": "title", "fst": "yma", "root": "сө+N", "affixes": "+VRBLZ#4+ADVZ#1"},
-      {"pos": 6, "text": "диэн", "type": "lowercase", "fst": "ymv", "root": "диэ+V", "affixes": "+CONV#1"},
-      {"pos": 7, "text": "сөхтүм", "type": "lowercase", "fst": "ymv", "root": "сөх+V", "affixes": "+PST.1SG"},
-      {"pos": 8, "text": ".", "type": "period", "fst": "ymv"}
-    ]
-  }
+   {
+      "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+      "page": 243,
+      "chapter": "Отглагольные частицы",
+      "topic": "Частица *диэн*",
+      "section": 18,
+      "notes": "В этом значении *диэн* оттеняет усилительную форму некоторых глаголов чувственного восприятия, образованных по аналогии с интенсивом прилагательных.",
+      "sah": "Бэри диэн бэркиһээтим, Сөрү диэн сөхтүм.",
+      "ru": "Я очень удивился, сильно изумился.",
+      "id": 17,
+      "parses": [
+         {"pos": 1, "text": "Бэри", "type": "title", "fst": "aff", "root": "бэри+N"},
+         {"pos": 1, "text": "Бэри", "type": "title", "fst": "aff", "root": "бэр+N", "affixes": "+ACC"},
+         {"pos": 1, "text": "Бэри", "type": "title", "fst": "aff", "root": "бэ+N", "affixes": "+VRBLZ#4+ADVZ#1"},
+         {"pos": 2, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+         {"pos": 3, "text": "бэркиһээтим", "type": "lowercase", "fst": "voc", "root": "бэркиһээ+V", "affixes": "+PST.1SG"},
+         {"pos": 4, "text": ",", "type": "comma", "fst": null},
+         {"pos": 5, "text": "Сөрү", "type": "title", "fst": "aff", "root": "сөрү+N"},
+         {"pos": 5, "text": "Сөрү", "type": "title", "fst": "aff", "root": "сөр+N", "affixes": "+ACC"},
+         {"pos": 5, "text": "Сөрү", "type": "title", "fst": "aff", "root": "сө+N", "affixes": "+VRBLZ#4+ADVZ#1"},
+         {"pos": 6, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+         {"pos": 7, "text": "сөхтүм", "type": "lowercase", "fst": "voc", "root": "сөх+V", "affixes": "+PST.1SG"},
+         {"pos": 8, "text": ".", "type": "period", "fst": null}
+      ]
+   }
 ]

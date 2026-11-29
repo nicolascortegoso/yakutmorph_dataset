@@ -88,5 +88,38 @@
       {"pos": 9, "text": "буолбута", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_PAST+POSS.3SG"},
       {"pos": 10, "text": ".", "type": "period", "fst": null}
     ]
+  },
+  {
+    "source": "Грамматика современного якутского литературного языка. Т.2. Синтаксис.",
+    "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+    "page": 69,
+    "chapter": "Двусоставное предложение",
+    "topic": "Приложение. Однородные члены предложения, оформленные в сочетания слов с помощью аффикса *-лаах*",
+    "section": 147,
+    "notes": "Однородные члены с противоположным значением при сопоставлении также объединяются в сочетания, оформленные с помощью аффикса *-лаах*.",
+    "sah": "Кинилэр - кырдьаҕастаах эдэр, директордаах үөрэнээччи, икки наһаа хатыҥыр уһун дьоннор, ити курдук сэһэргэһэ олороллор.",
+    "ru": "Они - старый и молодой, директор и учащийся, два очень сухощавых, высоких человека, таким образом беседуя сидят.",
+    "id": 4,
+    "parses": [
+        {"pos": 1, "text": "Кинилэр", "type": "title", "fst": "voc", "compound": true, "root": "кини+Pron", "affixes": "+PL"},
+        {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
+        {"pos": 3, "text": "кырдьаҕастаах", "type": "lowercase", "fst": "syl", "compound": true, "root": "кырдьаҕас+N", "affixes": "+ADJZ#1"},
+        {"pos": 4, "text": "эдэр", "type": "lowercase", "fst": "voc", "root": "эдэр+Adj"},
+        {"pos": 5, "text": ",", "type": "comma", "fst": null},
+        {"pos": 6, "text": "директордаах", "type": "lowercase", "fst": "aff", "root": "директор+N", "affixes": "+ADJZ#1"},
+        {"pos": 7, "text": "үөрэнээччи", "type": "lowercase", "fst": "voc", "root": "үөрэн+V", "affixes": "+HAB#1"},
+        {"pos": 8, "text": ",", "type": "comma", "fst": null},
+        {"pos": 9, "text": "икки", "type": "lowercase", "fst": "voc", "root": "икки+Num"},
+        {"pos": 10, "text": "наһаа", "type": "lowercase", "fst": "voc", "root": "наһаа+Adv"},
+        {"pos": 11, "text": "хатыҥыр", "type": "lowercase", "fst": "voc", "root": "хатыҥыр+Adj"},
+        {"pos": 12, "text": "уһун", "type": "lowercase", "fst": "voc", "root": "уһун+Adj"},
+        {"pos": 13, "text": "дьоннор", "type": "lowercase", "fst": "voc", "root": "дьон+N", "affixes": "+PL"},
+        {"pos": 14, "text": ",", "type": "comma", "fst": null},
+        {"pos": 15, "text": "ити", "type": "lowercase", "fst": "voc", "root": "ити+Pron"},
+        {"pos": 16, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+POST"},
+        {"pos": 17, "text": "сэһэргэһэ", "type": "lowercase", "fst": "voc", "root": "сэһэн+N", "affixes": "+VRBLZ#7+RECP+CONV#2"},
+        {"pos": 18, "text": "олороллор", "type": "lowercase", "fst": "voc", "root": "олор+V", "affixes": "+PART_PRES+PL"},
+        {"pos": 19, "text": ".", "type": "period", "fst": null}
+    ]
   }
 ]

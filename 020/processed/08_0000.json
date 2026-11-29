@@ -132,5 +132,48 @@
       {"pos": 8, "text": "биэр", "type": "lowercase", "fst": "voc", "root": "биэр+V"},
       {"pos": 9, "text": ".", "type": "period", "fst": null}
     ]
-  }
+  },
+  {
+      "source": "Грамматика современного якутского литературного языка. Т.2. Синтаксис.",
+      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "page": 25,
+      "chapter": "Двусоставное предложение",
+      "topic": "Прямое дополнение в частном падеже",
+      "section": 0,
+      "notes": "В роли прямо дополнения в частном потише выступают неопределённые местоимения 'ким этэ' (кто-нибудь) 'туох этэ' (что-нибудь).",
+      "sah": "Ыл, туохта эмэтэ кэпсээ эбэтэр олоҥхолоо эрэ, убаай.",
+      "ru": "Возьми (давай), что-нибудь расскажи или олонхо спой-ка, брать.",
+      "id": 9,
+      "parses": [
+         {"pos": 1, "text": "Ыл", "type": "title", "fst": "voc", "root": "ыл+V"},
+         {"pos": 2, "text": ",", "type": "comma", "fst": null},
+         {"pos": 3, "text": "туохта", "type": "lowercase", "fst": "voc", "root": "туох+Pron", "affixes": "+PRTV"},
+         {"pos": 4, "text": "эмэтэ", "type": "lowercase", "fst": "voc", "root": "эмэ+Part", "affixes": "+POSS.3SG"},
+         {"pos": 5, "text": "кэпсээ", "type": "lowercase", "fst": "voc", "root": "кэпсээ+V"},
+         {"pos": 6, "text": "эбэтэр", "type": "lowercase", "fst": "voc", "root": "эбэтэр+CONJ"},
+         {"pos": 7, "text": "олоҥхолоо", "type": "lowercase", "fst": "voc", "root": "олоҥхо+N", "affixes": "+VRBLZ#1"},
+         {"pos": 8, "text": "эрэ", "type": "lowercase", "fst": "voc", "root": "эрэ+Part"},
+         {"pos": 9, "text": ",", "type": "comma", "fst": null},
+         {"pos": 10, "text": "убаай", "type": "lowercase", "fst": "voc", "root": "убаай+INJ"},
+         {"pos": 11, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Грамматика современного якутского литературного языка. Т.2. Синтаксис.",
+      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "page": 25,
+      "chapter": "Двусоставное предложение",
+      "topic": "Прямое дополнение в частном падеже",
+      "section": 0,
+      "notes": "В роли прямо дополнения в частном потише выступают неопределённые местоимения 'ким этэ' (кто-нибудь) 'туох этэ' (что-нибудь).",
+      "sah": "Кимнэ эмэтэ ыҥырыахха.",
+      "ru": "Позовём кого-нибудь.",
+      "id": 10,
+      "parses": [
+         {"pos": 1, "text": "Кимнэ", "type": "title", "fst": "voc", "root": "ким+Pron", "affixes": "+PRTV"},
+         {"pos": 2, "text": "эмэтэ", "type": "lowercase", "fst": "voc", "root": "эмэ+Part", "affixes": "+POSS.3SG"},
+         {"pos": 3, "text": "ыҥырыахха", "type": "lowercase", "fst": "voc", "root": "ыҥыр+V", "affixes": "+PART_FUT+DAT"},
+         {"pos": 4, "text": ".", "type": "period", "fst": null}
+      ]
+   }
 ]

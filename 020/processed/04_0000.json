@@ -118,5 +118,51 @@
       {"pos": 4, "text": "буоллаҕа", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV_COND#2+POSS.3SG"},
       {"pos": 5, "text": ".", "type": "period", "fst": null}
     ]
-  }
+  },
+   {
+      "source": "Грамматика современного якутского литературного языка. Т.2. Синтаксис.",
+      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "page": 19,
+      "chapter": "Двусоставное предложение",
+      "topic": "Именно сказуемое",
+      "section": 0,
+      "notes": "Модальные и временные значения передаются только с помощью связки, которая выражает и грамматическое лицо.",
+      "sah": "Хабыс-хараҥа, аллараттан уу, үөһэттэн уу этэ.",
+      "ru": "Тьма тьмущая, снизу была вода, сверху была вода.",
+      "id": 9,
+      "parses": [
+         {"pos": 1, "text": "Хабыс", "type": "title", "fst": "voc", "compound": true, "root": "хабыс+INTENS"},
+         {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 3, "text": "хараҥа", "type": "lowercase", "fst": "voc", "compound": true, "root": "хараҥа+Adj"},
+         {"pos": 4, "text": ",", "type": "comma", "fst": null},
+         {"pos": 5, "text": "аллараттан", "type": "lowercase", "fst": "voc", "root": "аллара+N", "affixes": "+ABL"},
+         {"pos": 6, "text": "уу", "type": "lowercase", "fst": "voc", "root": "уу+N"},
+         {"pos": 7, "text": ",", "type": "comma", "fst": null},
+         {"pos": 8, "text": "үөһэттэн", "type": "lowercase", "fst": "voc", "root": "үөһэ+N", "affixes": "+ABL"},
+         {"pos": 9, "text": "уу", "type": "lowercase", "fst": "voc", "root": "уу+N"},
+         {"pos": 10, "text": "этэ", "type": "lowercase", "fst": "voc", "root": "э+Aux", "affixes": "+PST.3SG"},
+         {"pos": 11, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Грамматика современного якутского литературного языка. Т.2. Синтаксис.",
+      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "page": 19,
+      "chapter": "Двусоставное предложение",
+      "topic": "Именно сказуемое",
+      "section": 0,
+      "notes": "Связкой передаются и некоторые эмоционалые значения.",
+      "sah": "Эһиги диэн күөх оҕурсулар буолаахтаатаххыт дии.",
+      "ru": "Вы пока еще только зелень (зеленые огурцы).",
+      "id": 10,
+      "parses": [
+         {"pos": 1, "text": "Эһиги", "type": "title", "fst": "voc", "root": "эһиги+Pron"},
+         {"pos": 2, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+         {"pos": 3, "text": "күөх", "type": "lowercase", "fst": "voc", "root": "күөх+Adj"},
+         {"pos": 4, "text": "оҕурсулар", "type": "lowercase", "fst": "voc", "root": "оҕурсу+N", "affixes": "+PL"},
+         {"pos": 5, "text": "буолаахтаатаххыт", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+DIM+CONV_COND#2+POSS.2PL"},
+         {"pos": 6, "text": "дии", "type": "lowercase", "fst": "voc", "root": "дии+Part"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
+      ]
+   }
 ]

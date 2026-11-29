@@ -127,5 +127,37 @@
       {"pos": 9, "text": "буолуо", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT"},
       {"pos": 10, "text": "...", "type": "ellipsis", "fst": null}
     ]
+  },
+  {
+    "source": "Грамматика современного якутского литературного языка.",
+    "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+    "page": 317,
+    "chapter": "Формы передачи чужой речи",
+    "topic": "Прямая речь",
+    "section": 580,
+    "notes": "В случае, когда авторская речь стоит внутри прямой речи, она с двух сторон выделяется тире. Если первая часть прямой речи представляет собой закоченное предложение, то после австорской речи, перед тире, ставится точка, в вторая часть прямой речи начинается с большой буквы.",
+    "sah": "«Суох, — Дайыыла хап-сабар төбөтүн илгиһиннэ, — ити мин буулдьам буолбатах».",
+    "ru": "«Нет», — Данила быстро покачал головой, — это не моя пуля».",
+    "id": 8,
+    "parses": [
+        {"pos": 1, "text": "«", "type": "quotation", "fst": null},
+        {"pos": 2, "text": "Суох", "type": "title", "fst": "voc", "root": "суох+N"},
+        {"pos": 3, "text": ",", "type": "comma", "fst": null},
+        {"pos": 4, "text": "—", "type": "dash", "fst": null},
+        {"pos": 5, "text": "Дайыыла", "type": "title", "fst": "syl", "root": "дайыыла+PN"},
+        {"pos": 6, "text": "хап", "type": "lowercase", "fst": "voc", "compound": true, "root": "хап+Adv"},
+        {"pos": 7, "text": "-", "type": "hyphen", "fst": null},
+        {"pos": 8, "text": "сабар", "type": "lowercase", "fst": "voc", "compound": true, "root": "сабар+Adv"},
+        {"pos": 9, "text": "төбөтүн", "type": "lowercase", "fst": "voc", "root": "төбө+N", "affixes": "+POSS.3SG.ACC"},
+        {"pos": 10, "text": "илгиһиннэ", "type": "lowercase", "fst": "voc", "root": "илк+V", "affixes": "+RECP+REFL+PST.3SG"},
+        {"pos": 11, "text": ",", "type": "comma", "fst": null},
+        {"pos": 12, "text": "—", "type": "dash", "fst": null},
+        {"pos": 13, "text": "ити", "type": "lowercase", "fst": "voc", "root": "ити+Pron"},
+        {"pos": 14, "text": "мин", "type": "lowercase", "fst": "voc", "root": "мин+Pron"},
+        {"pos": 15, "text": "буулдьам", "type": "lowercase", "fst": "voc", "root": "буулдьа+N", "affixes": "+POSS.1SG"},
+        {"pos": 16, "text": "буолбатах", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+NEG+PART_PAST"},
+        {"pos": 17, "text": "»", "type": "quotation", "fst": null},
+        {"pos": 18, "text": ".", "type": "period", "fst": null}
+    ]
   }
 ]

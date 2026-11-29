@@ -1,0 +1,35 @@
+[
+   {
+      "source": "Грамматика современного якутского литературного языка.",
+      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "page": 262,
+      "chapter": "Сложноподчиненные предложения",
+      "topic": "Сложноподчиненные предложения с обстоятельственной ЗПЕ. Сложноподчиненные предложения соответствия",
+      "section": 427,
+      "notes": "Значение соответствия иногда передается также конструкциями с причастием на *-быт* в сочетании с функционально-служебным именем *дьүөрэтинэн* «в соответствии» или послелогом *сэргэ* «наряду». В таких предложениях выражается соразмерность события.",
+      "sah": "Аттар хамсаныылара күүһүрбүтүн дьүөрэтинэн, били имик-симик сибигинэһэ испит үс чуораан сытыы чыҥкынас ырыаларын ыллаабытынан барбыттара.",
+      "ru": "В соответствии с тем как убыстрялся бег лошадей, те три колокольчика, что звенели едва слышно, запели свою звонкую песню.",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Аттар", "type": "title", "fst": "voc", "root": "ат+N", "affixes": "+PL"},
+         {"pos": 2, "text": "хамсаныылара", "type": "lowercase", "fst": "voc", "root": "хамсан+V", "affixes": "+NMLZ#2+PL+POSS.3SG"},
+         {"pos": 3, "text": "күүһүрбүтүн", "type": "lowercase", "fst": "voc", "root": "күүс+N", "affixes": "+VRBLZ#4+PART_PAST+POSS.3SG.ACC"},
+         {"pos": 4, "text": "дьүөрэтинэн", "type": "lowercase", "fst": "voc", "root": "дьүөрэ+Adj", "affixes": "+POSS.3SG.INST"},
+         {"pos": 5, "text": ",", "type": "comma", "fst": null},
+         {"pos": 6, "text": "били", "type": "lowercase", "fst": "voc", "root": "били+Pron"},
+         {"pos": 7, "text": "имик", "type": "lowercase", "fst": "voc", "compound": true, "root": "имик+N"},
+         {"pos": 8, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 9, "text": "симик", "type": "lowercase", "fst": "voc", "compound": true, "root": "сим+V", "affixes": "+ADJZ#16"},
+         {"pos": 10, "text": "сибигинэһэ", "type": "lowercase", "fst": "voc", "root": "сибигинэй+V", "affixes": "+RECP+CONV#2"},
+         {"pos": 11, "text": "испит", "type": "lowercase", "fst": "voc", "root": "ис+V", "affixes": "+PART_PAST"},
+         {"pos": 12, "text": "үс", "type": "lowercase", "fst": "voc", "root": "үс+Num"},
+         {"pos": 13, "text": "чуораан", "type": "lowercase", "fst": "voc", "root": "чуораан+N"},
+         {"pos": 14, "text": "сытыы", "type": "lowercase", "fst": "voc", "root": "сытыы+Adj"},
+         {"pos": 15, "text": "чыҥкынас", "type": "lowercase", "fst": "voc", "root": "чыҥ+IMIT", "affixes": "+VRBLZ#16+ADJZ#14"},
+         {"pos": 16, "text": "ырыаларын", "type": "lowercase", "fst": "voc", "root": "ырыа+N", "affixes": "+PL+POSS.3SG.ACC"},
+         {"pos": 17, "text": "ыллаабытынан", "type": "lowercase", "fst": "voc", "root": "ыллаа+V", "affixes": "+PART_PAST+INST"},
+         {"pos": 18, "text": "барбыттара", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+PART_PAST+PL+POSS.3SG"},
+         {"pos": 19, "text": ".", "type": "period", "fst": null}
+      ]
+   }    
+]

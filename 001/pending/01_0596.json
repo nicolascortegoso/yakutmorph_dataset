@@ -6,16 +6,20 @@
       "topic": "Наклонения глагола. Изъявительное наклонение. Настояще-будущее время",
       "section": 596,
       "notes": "Форма будущего времени в якутском языке служит для обозначения и некоторых других оттенков: 3) Значения мягкой просьбы-пожелания к совершению действия.",
-      "sah": "Тукаам, оҕусун киллэриэҥ дуу...",
+      "sah": "Тукаам, оҕускун киллэриэҥ дуу...",
       "ru": "Дружок, не загонишь ли быка...",
       "id": 10,
       "parses": [
-         {"pos": 1, "text": "Тукаам", "type": "title", "fst": "ymv", "root": "тукаам+MOD"},
-         {"pos": 2, "text": ",", "type": "comma", "fst": "ymv"},
-         {"pos": 3, "text": "оҕусун", "type": "lowercase", "fst": "yma", "root": "оҕусун+N"},
-         {"pos": 4, "text": "киллэриэҥ", "type": "lowercase", "fst": "ymv", "root": "киллэр+V", "affixes": "+PART_FUT+POSS.2SG"},
-         {"pos": 5, "text": "дуу", "type": "lowercase", "fst": "ymv", "root": "дуу+Part"},
-         {"pos": 6, "text": "...", "type": "ellipsis", "fst": "ymv"}
+         {"pos": 1, "text": "Тукаам", "type": "title", "fst": "voc", "root": "тукаам+MOD"},
+         {"pos": 2, "text": ",", "type": "comma", "fst": null},
+         {"pos": 3, "text": "оҕускун", "type": "lowercase", "fst": "voc", "root": "ох+N", "affixes": "+VRBLZ#2+RECP+2SG"},
+         {"pos": 3, "text": "оҕускун", "type": "lowercase", "fst": "voc", "root": "оҕус+N", "affixes": "+2SG"},
+         {"pos": 4, "text": "киллэриэҥ", "type": "lowercase", "fst": "syl", "root": "киллэрээ+V", "affixes": "+PART_FUT+POSS.2SG"},
+         {"pos": 4, "text": "киллэриэҥ", "type": "lowercase", "fst": "syl", "root": "киллэр+V", "affixes": "+PART_FUT+POSS.2SG"},
+         {"pos": 4, "text": "киллэриэҥ", "type": "lowercase", "fst": "syl", "root": "киллэ+Adv", "affixes": "+VRBLZ#4+PART_FUT+POSS.2SG"},
+         {"pos": 4, "text": "киллэриэҥ", "type": "lowercase", "fst": "syl", "root": "киллэ+N", "affixes": "+VRBLZ#4+PART_FUT+POSS.2SG"},
+         {"pos": 5, "text": "дуу", "type": "lowercase", "fst": "voc", "root": "дуу+Part"},
+         {"pos": 6, "text": "...", "type": "ellipsis", "fst": null}
       ]
    }
 ]

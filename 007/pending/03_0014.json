@@ -1,31 +1,31 @@
 [
-  {
-    "source": "Петров, Николай Егорович. Модальные слова в якутском языке / Н. Е. Петров ; ответственный редактор Е. И. Коркина ; Академия наук СССР, Сибирское отделение, Якутский филиал, Институт языка, литературы и истории. - Новосибирск : Наука, 1984. - 204 с.",
-    "page": 151,
-    "chapter": "Функционально-модальные слова: именные модальные слова",
-    "topic": "Именные модальные слова: *муҥар*",
-    "section": 13,
-    "notes": "Во-вторых, *муҥар*, употребляясь с частицами *да*, *даҕаны* и отрицательной формой сказуемого, выражает усиление, выделение высказывания в целях подкрепления предшествующей мысли с оттенком общего неодобрительного отношения.",
-    "sah": "Москваны кыайан көрбөтөх, муҥар Мавзолейга да сылдьыбатах.",
-    "ru": "Он не смог как следует посмотреть Москву, даже не был в Мавзолее.",
-    "id": 7,
-    "parses": [
-      {"pos": 1, "text": "Москваны", "type": "title", "fst": "yma", "root": "москваны+N"},
-      {"pos": 1, "text": "Москваны", "type": "title", "fst": "yma", "root": "москвант+N", "affixes": "+ACC"},
-      {"pos": 1, "text": "Москваны", "type": "title", "fst": "yma", "root": "москван+N", "affixes": "+ACC"},
-      {"pos": 1, "text": "Москваны", "type": "title", "fst": "yma", "root": "москва+N", "affixes": "+ACC"},
-      {"pos": 2, "text": "кыайан", "type": "lowercase", "fst": "ymv", "root": "кыай+V", "affixes": "+CONV#1"},
-      {"pos": 2, "text": "кыайан", "type": "lowercase", "fst": "ymv", "root": "кыа+N", "affixes": "+VRBLZ#2+CONV#1"},
-      {"pos": 3, "text": "көрбөтөх", "type": "lowercase", "fst": "ymv", "root": "көр+V", "affixes": "+NEG+CONV_COND#2"},
-      {"pos": 3, "text": "көрбөтөх", "type": "lowercase", "fst": "ymv", "root": "көр+V", "affixes": "+NEG+PART_PAST"},
-      {"pos": 4, "text": ",", "type": "comma", "fst": "ymv"},
-      {"pos": 5, "text": "муҥар", "type": "lowercase", "fst": "ymv", "root": "муҥ+N", "affixes": "+POSS.3SG.DAT"},
-      {"pos": 6, "text": "Мавзолейга", "type": "title", "fst": "yma", "root": "мавзолейга+N"},
-      {"pos": 7, "text": "да", "type": "lowercase", "fst": "ymv", "root": "да+CONJ"},
-      {"pos": 7, "text": "да", "type": "lowercase", "fst": "ymv", "root": "да+Part"},
-      {"pos": 8, "text": "сылдьыбатах", "type": "lowercase", "fst": "yma", "root": "сылдьыбатаа+V", "affixes": "+ADJZ#15"},
-      {"pos": 8, "text": "сылдьыбатах", "type": "lowercase", "fst": "yma", "root": "сылдьыбатаа+V", "affixes": "+NMLZ#6"},
-      {"pos": 9, "text": ".", "type": "period", "fst": "ymv"}
-    ]
-  }
+   {
+      "source": "Петров, Николай Егорович. Модальные слова в якутском языке / Н. Е. Петров ; ответственный редактор Е. И. Коркина ; Академия наук СССР, Сибирское отделение, Якутский филиал, Институт языка, литературы и истории. - Новосибирск : Наука, 1984. - 204 с.",
+      "page": 151,
+      "chapter": "Функционально-модальные слова: именные модальные слова",
+      "topic": "Именные модальные слова: *муҥар*",
+      "section": 13,
+      "notes": "Во-вторых, *муҥар*, употребляясь с частицами *да*, *даҕаны* и отрицательной формой сказуемого, выражает усиление, выделение высказывания в целях подкрепления предшествующей мысли с оттенком общего неодобрительного отношения.",
+      "sah": "Москваны кыайан көрбөтөх, муҥар Мавзолейга да сылдьыбатах.",
+      "ru": "Он не смог как следует посмотреть Москву, даже не был в Мавзолее.",
+      "id": 7,
+      "parses": [
+         {"pos": 1, "text": "Москваны", "type": "title", "fst": "aff", "root": "москваны+N"},
+         {"pos": 1, "text": "Москваны", "type": "title", "fst": "aff", "root": "москвант+N", "affixes": "+ACC"},
+         {"pos": 1, "text": "Москваны", "type": "title", "fst": "aff", "root": "москван+N", "affixes": "+ACC"},
+         {"pos": 1, "text": "Москваны", "type": "title", "fst": "aff", "root": "москва+N", "affixes": "+ACC"},
+         {"pos": 2, "text": "кыайан", "type": "lowercase", "fst": "voc", "root": "кыай+V", "affixes": "+CONV#1"},
+         {"pos": 2, "text": "кыайан", "type": "lowercase", "fst": "voc", "root": "кыа+N", "affixes": "+VRBLZ#2+CONV#1"},
+         {"pos": 3, "text": "көрбөтөх", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+NEG+CONV_COND#2"},
+         {"pos": 3, "text": "көрбөтөх", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+NEG+PART_PAST"},
+         {"pos": 4, "text": ",", "type": "comma", "fst": null},
+         {"pos": 5, "text": "муҥар", "type": "lowercase", "fst": "voc", "root": "муҥ+N", "affixes": "+POSS.3SG.DAT"},
+         {"pos": 6, "text": "Мавзолейга", "type": "title", "fst": "aff", "root": "мавзолейга+N"},
+         {"pos": 7, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+CONJ"},
+         {"pos": 7, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
+         {"pos": 8, "text": "сылдьыбатах", "type": "lowercase", "fst": "voc", "root": "сырыт+V", "affixes": "+NEG+CONV_COND#2"},
+         {"pos": 8, "text": "сылдьыбатах", "type": "lowercase", "fst": "voc", "root": "сырыт+V", "affixes": "+NEG+PART_PAST"},
+         {"pos": 9, "text": ".", "type": "period", "fst": null}
+      ]
+   }
 ]

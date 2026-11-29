@@ -10,16 +10,16 @@
       "ru": "Давайте, споем песню!",
       "id": 6,
       "parses": [
-         {"pos": 1, "text": "Ырыата", "type": "title", "fst": "ymv", "root": "ырыа+N", "affixes": "+VRBLZ#2+CSTV+CONV#2"},
-         {"pos": 1, "text": "Ырыата", "type": "title", "fst": "ymv", "root": "ырыа+N", "affixes": "+POSS.3SG"},
-         {"pos": 1, "text": "Ырыата", "type": "title", "fst": "ymv", "root": "ырыа+N", "affixes": "+PRTV"},
-         {"pos": 1, "text": "Ырыата", "type": "title", "fst": "ymv", "root": "ыр+V", "affixes": "+PART_FUT+POSS.3SG"},
-         {"pos": 1, "text": "Ырыата", "type": "title", "fst": "ymv", "root": "ыр+V", "affixes": "+PART_FUT+PRTV"},
-         {"pos": 2, "text": "ыллыахайыҥ", "type": "lowercase", "fst": "yma", "root": "ыллыахайы+N", "affixes": "+POSS.2SG"},
-         {"pos": 2, "text": "ыллыахайыҥ", "type": "lowercase", "fst": "yma", "root": "ыллыахай+Adj", "affixes": "+POSS.2SG"},
-         {"pos": 2, "text": "ыллыахайыҥ", "type": "lowercase", "fst": "yma", "root": "ыллыахай+N", "affixes": "+POSS.2SG"},
-         {"pos": 2, "text": "ыллыахайыҥ", "type": "lowercase", "fst": "yma", "root": "ыллыаха+N", "affixes": "+VRBLZ#2+IMP#1.2PL"},
-         {"pos": 3, "text": "!", "type": "exclamation", "fst": "ymv"}
+         {"pos": 1, "text": "Ырыата", "type": "title", "fst": "voc", "root": "ырыа+N", "affixes": "+VRBLZ#2+CSTV+CONV#2"},
+         {"pos": 1, "text": "Ырыата", "type": "title", "fst": "voc", "root": "ырыа+N", "affixes": "+POSS.3SG"},
+         {"pos": 1, "text": "Ырыата", "type": "title", "fst": "voc", "root": "ырыа+N", "affixes": "+PRTV"},
+         {"pos": 1, "text": "Ырыата", "type": "title", "fst": "voc", "root": "ыр+V", "affixes": "+PART_FUT+POSS.3SG"},
+         {"pos": 1, "text": "Ырыата", "type": "title", "fst": "voc", "root": "ыр+V", "affixes": "+PART_FUT+PRTV"},
+         {"pos": 2, "text": "ыллыахайыҥ", "type": "lowercase", "fst": "syl", "root": "ыллыахайы+N", "affixes": "+POSS.2SG"},
+         {"pos": 2, "text": "ыллыахайыҥ", "type": "lowercase", "fst": "syl", "root": "ыллыахай+Adj", "affixes": "+POSS.2SG"},
+         {"pos": 2, "text": "ыллыахайыҥ", "type": "lowercase", "fst": "syl", "root": "ыллыахай+N", "affixes": "+POSS.2SG"},
+         {"pos": 2, "text": "ыллыахайыҥ", "type": "lowercase", "fst": "syl", "root": "ыллыаха+N", "affixes": "+VRBLZ#2+IMP#1.2PL"},
+         {"pos": 3, "text": "!", "type": "exclamation", "fst": null}
       ]
    },
    {
@@ -33,11 +33,11 @@
       "ru": "Давайте, пойдемте.",
       "id": 8,
       "parses": [
-         {"pos": 1, "text": "Барыахайыҥ", "type": "title", "fst": "yma", "root": "барыахайы+N", "affixes": "+POSS.2SG"},
-         {"pos": 1, "text": "Барыахайыҥ", "type": "title", "fst": "yma", "root": "барыахай+Adj", "affixes": "+POSS.2SG"},
-         {"pos": 1, "text": "Барыахайыҥ", "type": "title", "fst": "yma", "root": "барыахай+N", "affixes": "+POSS.2SG"},
-         {"pos": 1, "text": "Барыахайыҥ", "type": "title", "fst": "yma", "root": "барыаха+N", "affixes": "+VRBLZ#2+IMP#1.2PL"},
-         {"pos": 2, "text": ".", "type": "period", "fst": "ymv"}
+         {"pos": 1, "text": "Барыахайыҥ", "type": "title", "fst": "syl", "root": "барыахайы+N", "affixes": "+POSS.2SG"},
+         {"pos": 1, "text": "Барыахайыҥ", "type": "title", "fst": "syl", "root": "барыахай+Adj", "affixes": "+POSS.2SG"},
+         {"pos": 1, "text": "Барыахайыҥ", "type": "title", "fst": "syl", "root": "барыахай+N", "affixes": "+POSS.2SG"},
+         {"pos": 1, "text": "Барыахайыҥ", "type": "title", "fst": "syl", "root": "барыаха+N", "affixes": "+VRBLZ#2+IMP#1.2PL"},
+         {"pos": 2, "text": ".", "type": "period", "fst": null}
       ]
    },
    {
@@ -51,11 +51,11 @@
       "ru": "Давайте, поговорим!",
       "id": 9,
       "parses": [
-         {"pos": 1, "text": "Чэ", "type": "title", "fst": "ymv", "root": "чэ+MOD"},
-         {"pos": 2, "text": ",", "type": "comma", "fst": "ymv"},
-         {"pos": 3, "text": "кэпсэтиэхэйиҥ", "type": "lowercase", "fst": "yma", "root": "кэпсэтиэхэйи+N", "affixes": "+POSS.2SG"},
-         {"pos": 3, "text": "кэпсэтиэхэйиҥ", "type": "lowercase", "fst": "yma", "root": "кэпсэтиэхэй+Adj", "affixes": "+POSS.2SG"},
-         {"pos": 4, "text": "!", "type": "exclamation", "fst": "ymv"}
+         {"pos": 1, "text": "Чэ", "type": "title", "fst": "voc", "root": "чэ+MOD"},
+         {"pos": 2, "text": ",", "type": "comma", "fst": null},
+         {"pos": 3, "text": "кэпсэтиэхэйиҥ", "type": "lowercase", "fst": "syl", "root": "кэпсэтиэхэйи+N", "affixes": "+POSS.2SG"},
+         {"pos": 3, "text": "кэпсэтиэхэйиҥ", "type": "lowercase", "fst": "syl", "root": "кэпсэтиэхэй+Adj", "affixes": "+POSS.2SG"},
+         {"pos": 4, "text": "!", "type": "exclamation", "fst": null}
       ]
    },
    {
@@ -69,21 +69,21 @@
       "ru": "По светлой дороге, ну-те, твердо зашагаем, смело!",
       "id": 10,
       "parses": [
-         {"pos": 1, "text": "Сырдык", "type": "title", "fst": "ymv", "root": "сырдаа+V", "affixes": "+NMLZ#5"},
-         {"pos": 1, "text": "Сырдык", "type": "title", "fst": "ymv", "root": "сырдый+V", "affixes": "+ADJZ#16"},
-         {"pos": 1, "text": "Сырдык", "type": "title", "fst": "ymv", "root": "сырдый+V", "affixes": "+NMLZ#5"},
-         {"pos": 2, "text": "суолунан", "type": "lowercase", "fst": "ymv", "root": "суол+N", "affixes": "+INST"},
-         {"pos": 2, "text": "суолунан", "type": "lowercase", "fst": "ymv", "root": "суол+N", "affixes": "+POSS.3SG.INST"},
-         {"pos": 3, "text": ",", "type": "comma", "fst": "ymv"},
-         {"pos": 4, "text": "чэйиҥ", "type": "lowercase", "fst": "ymv", "root": "чэй+N", "affixes": "+POSS.2SG"},
-         {"pos": 5, "text": ",", "type": "comma", "fst": "ymv"},
-         {"pos": 6, "text": "чиҥник", "type": "lowercase", "fst": "ymv", "root": "чиҥ+Adj", "affixes": "+ADVZ#5"},
-         {"pos": 7, "text": "хаамсыахайыҥ", "type": "lowercase", "fst": "yma", "root": "хаамсыахайы+N", "affixes": "+POSS.2SG"},
-         {"pos": 7, "text": "хаамсыахайыҥ", "type": "lowercase", "fst": "yma", "root": "хаамсыахай+Adj", "affixes": "+POSS.2SG"},
-         {"pos": 7, "text": "хаамсыахайыҥ", "type": "lowercase", "fst": "yma", "root": "хаамсыахай+N", "affixes": "+POSS.2SG"},
-         {"pos": 7, "text": "хаамсыахайыҥ", "type": "lowercase", "fst": "yma", "root": "хаамсыаха+N", "affixes": "+VRBLZ#2+IMP#1.2PL"},
-         {"pos": 8, "text": "эрдээхтик", "type": "lowercase", "fst": "ymv", "root": "эр+N", "affixes": "+ADJZ#1+ADVZ#5"},
-         {"pos": 9, "text": "!", "type": "exclamation", "fst": "ymv"}
+         {"pos": 1, "text": "Сырдык", "type": "title", "fst": "voc", "root": "сырдаа+V", "affixes": "+NMLZ#5"},
+         {"pos": 1, "text": "Сырдык", "type": "title", "fst": "voc", "root": "сырдый+V", "affixes": "+ADJZ#16"},
+         {"pos": 1, "text": "Сырдык", "type": "title", "fst": "voc", "root": "сырдый+V", "affixes": "+NMLZ#5"},
+         {"pos": 2, "text": "суолунан", "type": "lowercase", "fst": "voc", "root": "суол+N", "affixes": "+INST"},
+         {"pos": 2, "text": "суолунан", "type": "lowercase", "fst": "voc", "root": "суол+N", "affixes": "+POSS.3SG.INST"},
+         {"pos": 3, "text": ",", "type": "comma", "fst": null},
+         {"pos": 4, "text": "чэйиҥ", "type": "lowercase", "fst": "voc", "root": "чэй+N", "affixes": "+POSS.2SG"},
+         {"pos": 5, "text": ",", "type": "comma", "fst": null},
+         {"pos": 6, "text": "чиҥник", "type": "lowercase", "fst": "voc", "root": "чиҥ+Adj", "affixes": "+ADVZ#5"},
+         {"pos": 7, "text": "хаамсыахайыҥ", "type": "lowercase", "fst": "syl", "root": "хаамсыахайы+N", "affixes": "+POSS.2SG"},
+         {"pos": 7, "text": "хаамсыахайыҥ", "type": "lowercase", "fst": "syl", "root": "хаамсыахай+Adj", "affixes": "+POSS.2SG"},
+         {"pos": 7, "text": "хаамсыахайыҥ", "type": "lowercase", "fst": "syl", "root": "хаамсыахай+N", "affixes": "+POSS.2SG"},
+         {"pos": 7, "text": "хаамсыахайыҥ", "type": "lowercase", "fst": "syl", "root": "хаамсыаха+N", "affixes": "+VRBLZ#2+IMP#1.2PL"},
+         {"pos": 8, "text": "эрдээхтик", "type": "lowercase", "fst": "voc", "root": "эр+N", "affixes": "+ADJZ#1+ADVZ#5"},
+         {"pos": 9, "text": "!", "type": "exclamation", "fst": null}
       ]
    },
    {
@@ -97,20 +97,20 @@
       "ru": "Нет, давайте, сегодня не пойдемте!",
       "id": 11,
       "parses": [
-         {"pos": 1, "text": "Кэбис", "type": "title", "fst": "ymv", "root": "кэп+N", "affixes": "+VRBLZ#2+RECP"},
-         {"pos": 1, "text": "Кэбис", "type": "title", "fst": "ymv", "root": "кэп+V", "affixes": "+RECP"},
-         {"pos": 1, "text": "Кэбис", "type": "title", "fst": "ymv", "root": "кэбис+MOD"},
-         {"pos": 1, "text": "Кэбис", "type": "title", "fst": "ymv", "root": "кэбис+V"},
-         {"pos": 1, "text": "Кэбис", "type": "title", "fst": "ymv", "root": "кэбий+V", "affixes": "+RECP"},
-         {"pos": 2, "text": ",", "type": "comma", "fst": "ymv"},
-         {"pos": 3, "text": "бүгүн", "type": "lowercase", "fst": "ymv", "root": "бүк+N", "affixes": "+POSS.3SG.ACC"},
-         {"pos": 3, "text": "бүгүн", "type": "lowercase", "fst": "ymv", "root": "бүк+V", "affixes": "+REFL"},
-         {"pos": 3, "text": "бүгүн", "type": "lowercase", "fst": "ymv", "root": "бүгүн+Adv"},
-         {"pos": 4, "text": "барымыахайыҥ", "type": "lowercase", "fst": "yma", "root": "барымыахайы+N", "affixes": "+POSS.2SG"},
-         {"pos": 4, "text": "барымыахайыҥ", "type": "lowercase", "fst": "yma", "root": "барымыахай+Adj", "affixes": "+POSS.2SG"},
-         {"pos": 4, "text": "барымыахайыҥ", "type": "lowercase", "fst": "yma", "root": "барымыахай+N", "affixes": "+POSS.2SG"},
-         {"pos": 4, "text": "барымыахайыҥ", "type": "lowercase", "fst": "yma", "root": "барымыаха+N", "affixes": "+VRBLZ#2+IMP#1.2PL"},
-         {"pos": 5, "text": "!", "type": "exclamation", "fst": "ymv"}
+         {"pos": 1, "text": "Кэбис", "type": "title", "fst": "voc", "root": "кэп+N", "affixes": "+VRBLZ#2+RECP"},
+         {"pos": 1, "text": "Кэбис", "type": "title", "fst": "voc", "root": "кэп+V", "affixes": "+RECP"},
+         {"pos": 1, "text": "Кэбис", "type": "title", "fst": "voc", "root": "кэбис+MOD"},
+         {"pos": 1, "text": "Кэбис", "type": "title", "fst": "voc", "root": "кэбис+V"},
+         {"pos": 1, "text": "Кэбис", "type": "title", "fst": "voc", "root": "кэбий+V", "affixes": "+RECP"},
+         {"pos": 2, "text": ",", "type": "comma", "fst": null},
+         {"pos": 3, "text": "бүгүн", "type": "lowercase", "fst": "voc", "root": "бүк+N", "affixes": "+POSS.3SG.ACC"},
+         {"pos": 3, "text": "бүгүн", "type": "lowercase", "fst": "voc", "root": "бүк+V", "affixes": "+REFL"},
+         {"pos": 3, "text": "бүгүн", "type": "lowercase", "fst": "voc", "root": "бүгүн+Adv"},
+         {"pos": 4, "text": "барымыахайыҥ", "type": "lowercase", "fst": "syl", "root": "барымыахайы+N", "affixes": "+POSS.2SG"},
+         {"pos": 4, "text": "барымыахайыҥ", "type": "lowercase", "fst": "syl", "root": "барымыахай+Adj", "affixes": "+POSS.2SG"},
+         {"pos": 4, "text": "барымыахайыҥ", "type": "lowercase", "fst": "syl", "root": "барымыахай+N", "affixes": "+POSS.2SG"},
+         {"pos": 4, "text": "барымыахайыҥ", "type": "lowercase", "fst": "syl", "root": "барымыаха+N", "affixes": "+VRBLZ#2+IMP#1.2PL"},
+         {"pos": 5, "text": "!", "type": "exclamation", "fst": null}
       ]
    }
 ]

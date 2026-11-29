@@ -10,10 +10,10 @@
       "ru": "промерцать, мигнуть несколько раз",
       "id": 2,
       "parses": [
-         {"pos": 1, "text": "дьирим", "type": "lowercase", "fst": "ymv", "root": "дьирим+N"},
-         {"pos": 2, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 3, "text": "дьирим", "type": "lowercase", "fst": "ymv", "root": "дьирим+N"},
-         {"pos": 4, "text": "гын", "type": "lowercase", "fst": "ymv", "root": "гын+V"}
+         {"pos": 1, "text": "дьирим", "type": "lowercase", "fst": "voc", "compound": true, "root": "дьирим+N"},
+         {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 3, "text": "дьирим", "type": "lowercase", "fst": "voc", "compound": true, "root": "дьирим+N"},
+         {"pos": 4, "text": "гын", "type": "lowercase", "fst": "voc", "root": "гын+V"}
       ]
    },
    {
@@ -27,10 +27,10 @@
       "ru": "промерцать, промигать с различными оттенками",
       "id": 4,
       "parses": [
-         {"pos": 1, "text": "ирим", "type": "lowercase", "fst": "yma", "root": "ирим+N"},
-         {"pos": 2, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 3, "text": "дьирим", "type": "lowercase", "fst": "ymv", "root": "дьирим+N"},
-         {"pos": 4, "text": "гын", "type": "lowercase", "fst": "ymv", "root": "гын+V"}
+         {"pos": 1, "text": "ирим", "type": "lowercase", "fst": "syl", "compound": true, "root": "ирим+N"},
+         {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 3, "text": "дьирим", "type": "lowercase", "fst": "voc", "compound": true, "root": "дьирим+N"},
+         {"pos": 4, "text": "гын", "type": "lowercase", "fst": "voc", "root": "гын+V"}
       ]
    },
    {
@@ -44,24 +44,24 @@
       "ru": "Кокетничая, она (бесовская дева) так и этак кривляется.",
       "id": 6,
       "parses": [
-         {"pos": 1, "text": "Үтүөм", "type": "title", "fst": "ymv", "root": "үтүө+Adj", "affixes": "+POSS.1SG"},
-         {"pos": 1, "text": "Үтүөм", "type": "title", "fst": "ymv", "root": "үт+V", "affixes": "+PART_FUT+POSS.1SG"},
-         {"pos": 2, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 3, "text": "сүйэн", "type": "lowercase", "fst": "yma", "root": "сүйэн+N"},
-         {"pos": 3, "text": "сүйэн", "type": "lowercase", "fst": "yma", "root": "сү+N", "affixes": "+VRBLZ#2+CONV#1"},
-         {"pos": 4, "text": "уодьас", "type": "lowercase", "fst": "yma", "root": "уодьаа+V", "affixes": "+ADJZ#14"},
-         {"pos": 4, "text": "уодьас", "type": "lowercase", "fst": "yma", "root": "уодьаа+V", "affixes": "+RECP"},
-         {"pos": 4, "text": "уодьас", "type": "lowercase", "fst": "yma", "root": "уодьас+Adv"},
-         {"pos": 4, "text": "уодьас", "type": "lowercase", "fst": "yma", "root": "уодьас+V"},
-         {"pos": 4, "text": "уодьас", "type": "lowercase", "fst": "yma", "root": "уодьа+N", "affixes": "+VRBLZ#2+RECP"},
-         {"pos": 5, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 6, "text": "аадьас", "type": "lowercase", "fst": "yma", "root": "аадьаа+V", "affixes": "+ADJZ#14"},
-         {"pos": 6, "text": "аадьас", "type": "lowercase", "fst": "yma", "root": "аадьаа+V", "affixes": "+RECP"},
-         {"pos": 6, "text": "аадьас", "type": "lowercase", "fst": "yma", "root": "аадьас+Adv"},
-         {"pos": 6, "text": "аадьас", "type": "lowercase", "fst": "yma", "root": "аадьас+V"},
-         {"pos": 6, "text": "аадьас", "type": "lowercase", "fst": "yma", "root": "аадьа+N", "affixes": "+VRBLZ#2+RECP"},
-         {"pos": 7, "text": "гынар", "type": "lowercase", "fst": "ymv", "root": "гын+V", "affixes": "+PART_PRES"},
-         {"pos": 8, "text": ".", "type": "period", "fst": "ymv"}
+         {"pos": 1, "text": "Үтүөм", "type": "title", "fst": "voc", "compound": true, "root": "үтүө+Adj", "affixes": "+POSS.1SG"},
+         {"pos": 1, "text": "Үтүөм", "type": "title", "fst": "voc", "compound": true, "root": "үт+V", "affixes": "+PART_FUT+POSS.1SG"},
+         {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 3, "text": "сүйэн", "type": "lowercase", "fst": "aff", "compound": true, "root": "сүйэн+N"},
+         {"pos": 3, "text": "сүйэн", "type": "lowercase", "fst": "aff", "compound": true, "root": "сү+N", "affixes": "+VRBLZ#2+CONV#1"},
+         {"pos": 4, "text": "уодьас", "type": "lowercase", "fst": "syl", "compound": true, "root": "уодьаа+V", "affixes": "+ADJZ#14"},
+         {"pos": 4, "text": "уодьас", "type": "lowercase", "fst": "syl", "compound": true, "root": "уодьаа+V", "affixes": "+RECP"},
+         {"pos": 4, "text": "уодьас", "type": "lowercase", "fst": "syl", "compound": true, "root": "уодьас+Adv"},
+         {"pos": 4, "text": "уодьас", "type": "lowercase", "fst": "syl", "compound": true, "root": "уодьас+V"},
+         {"pos": 4, "text": "уодьас", "type": "lowercase", "fst": "syl", "compound": true, "root": "уодьа+N", "affixes": "+VRBLZ#2+RECP"},
+         {"pos": 5, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 6, "text": "аадьас", "type": "lowercase", "fst": "syl", "compound": true, "root": "аадьаа+V", "affixes": "+ADJZ#14"},
+         {"pos": 6, "text": "аадьас", "type": "lowercase", "fst": "syl", "compound": true, "root": "аадьаа+V", "affixes": "+RECP"},
+         {"pos": 6, "text": "аадьас", "type": "lowercase", "fst": "syl", "compound": true, "root": "аадьас+Adv"},
+         {"pos": 6, "text": "аадьас", "type": "lowercase", "fst": "syl", "compound": true, "root": "аадьас+V"},
+         {"pos": 6, "text": "аадьас", "type": "lowercase", "fst": "syl", "compound": true, "root": "аадьа+N", "affixes": "+VRBLZ#2+RECP"},
+         {"pos": 7, "text": "гынар", "type": "lowercase", "fst": "voc", "root": "гын+V", "affixes": "+PART_PRES"},
+         {"pos": 8, "text": ".", "type": "period", "fst": null}
       ]
    }
 ]

@@ -10,16 +10,16 @@
       "ru": "Дробно стуча ружьем (прикладом) об пол.",
       "id": 3,
       "parses": [
-         {"pos": 1, "text": "Саанан", "type": "title", "fst": "ymv", "root": "саан+V", "affixes": "+CONV#1"},
-         {"pos": 1, "text": "Саанан", "type": "title", "fst": "ymv", "root": "саай+V", "affixes": "+REFL/PASS+CONV#1"},
-         {"pos": 1, "text": "Саанан", "type": "title", "fst": "ymv", "root": "саа+N", "affixes": "+INST"},
-         {"pos": 2, "text": "муостаны", "type": "lowercase", "fst": "ymv", "root": "муоста+N", "affixes": "+ACC"},
-         {"pos": 3, "text": "лиһигирэтэ", "type": "lowercase", "fst": "ymv", "root": "лис+IMIT", "affixes": "+VRBLZ#12+CAUS+CONV#2"},
-         {"pos": 3, "text": "лиһигирэтэ", "type": "lowercase", "fst": "ymv", "root": "лис+IMIT", "affixes": "+VRBLZ#12+CSTV+CONV#2"},
-         {"pos": 4, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 5, "text": "лиһигирэтэ", "type": "lowercase", "fst": "ymv", "root": "лис+IMIT", "affixes": "+VRBLZ#12+CAUS+CONV#2"},
-         {"pos": 5, "text": "лиһигирэтэ", "type": "lowercase", "fst": "ymv", "root": "лис+IMIT", "affixes": "+VRBLZ#12+CSTV+CONV#2"},
-         {"pos": 6, "text": ".", "type": "period", "fst": "ymv"}
+         {"pos": 1, "text": "Саанан", "type": "title", "fst": "voc", "root": "саан+V", "affixes": "+CONV#1"},
+         {"pos": 1, "text": "Саанан", "type": "title", "fst": "voc", "root": "саай+V", "affixes": "+REFL/PASS+CONV#1"},
+         {"pos": 1, "text": "Саанан", "type": "title", "fst": "voc", "root": "саа+N", "affixes": "+INST"},
+         {"pos": 2, "text": "муостаны", "type": "lowercase", "fst": "voc", "root": "муоста+N", "affixes": "+ACC"},
+         {"pos": 3, "text": "лиһигирэтэ", "type": "lowercase", "fst": "voc", "compound": true, "root": "лис+IMIT", "affixes": "+VRBLZ#12+CAUS+CONV#2"},
+         {"pos": 3, "text": "лиһигирэтэ", "type": "lowercase", "fst": "voc", "compound": true, "root": "лис+IMIT", "affixes": "+VRBLZ#12+CSTV+CONV#2"},
+         {"pos": 4, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 5, "text": "лиһигирэтэ", "type": "lowercase", "fst": "voc", "compound": true, "root": "лис+IMIT", "affixes": "+VRBLZ#12+CAUS+CONV#2"},
+         {"pos": 5, "text": "лиһигирэтэ", "type": "lowercase", "fst": "voc", "compound": true, "root": "лис+IMIT", "affixes": "+VRBLZ#12+CSTV+CONV#2"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
       ]
    }
 ]

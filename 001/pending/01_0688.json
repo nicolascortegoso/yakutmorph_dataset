@@ -10,11 +10,11 @@
       "ru": "туго и медленно озираться кругом",
       "id": 6,
       "parses": [
-         {"pos": 1, "text": "олоор", "type": "lowercase", "fst": "ymv", "root": "уол+N", "affixes": "+VRBLZ#3+IMP#2.2SG"},
-         {"pos": 2, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 3, "text": "молоор", "type": "lowercase", "fst": "ymv", "root": "молоор+V"},
-         {"pos": 4, "text": "көрүтэлээ", "type": "lowercase", "fst": "ymv", "root": "көр+N", "affixes": "+VRBLZ#2+CSTV+FREC#4"},
-         {"pos": 4, "text": "көрүтэлээ", "type": "lowercase", "fst": "ymv", "root": "көр+V", "affixes": "+ITER#1"}
+         {"pos": 1, "text": "олоор", "type": "lowercase", "fst": "voc", "compound": true, "root": "уол+N", "affixes": "+VRBLZ#3+IMP#2.2SG"},
+         {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 3, "text": "молоор", "type": "lowercase", "fst": "voc", "compound": true, "root": "молоор+IMAG"},
+         {"pos": 4, "text": "көрүтэлээ", "type": "lowercase", "fst": "voc", "root": "көр+N", "affixes": "+VRBLZ#2+CSTV+FREC#4"},
+         {"pos": 4, "text": "көрүтэлээ", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+ITER#1"}
       ]
    },
    {
@@ -28,17 +28,16 @@
       "ru": "пошагивать, задирая голову",
       "id": 7,
       "parses": [
-         {"pos": 1, "text": "ханар", "type": "lowercase", "fst": "ymv", "root": "ханай+V", "affixes": "+ADJZ#17"},
-         {"pos": 1, "text": "ханар", "type": "lowercase", "fst": "ymv", "root": "хан+V", "affixes": "+CSTV"},
-         {"pos": 1, "text": "ханар", "type": "lowercase", "fst": "ymv", "root": "хан+V", "affixes": "+PART_PRES"},
-         {"pos": 1, "text": "ханар", "type": "lowercase", "fst": "ymv", "root": "хай+V", "affixes": "+REFL/PASS+PART_PRES"},
-         {"pos": 2, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 3, "text": "ханар", "type": "lowercase", "fst": "ymv", "root": "ханай+V", "affixes": "+ADJZ#17"},
-         {"pos": 3, "text": "ханар", "type": "lowercase", "fst": "ymv", "root": "хан+V", "affixes": "+CSTV"},
-         {"pos": 3, "text": "ханар", "type": "lowercase", "fst": "ymv", "root": "хан+V", "affixes": "+PART_PRES"},
-         {"pos": 3, "text": "ханар", "type": "lowercase", "fst": "ymv", "root": "хай+V", "affixes": "+REFL/PASS+PART_PRES"},
-         {"pos": 4, "text": "хаамыталаа", "type": "lowercase", "fst": "ymv", "root": "хаамп+V", "affixes": "+ITER#1"},
-         {"pos": 4, "text": "хаамыталаа", "type": "lowercase", "fst": "ymv", "root": "хаамп+V", "affixes": "+CSTV+FREC#4"}
+         {"pos": 1, "text": "ханар", "type": "lowercase", "fst": "voc", "compound": true, "root": "ханай+IMAG", "affixes": "+ADJZ#17"},
+         {"pos": 1, "text": "ханар", "type": "lowercase", "fst": "voc", "compound": true, "root": "хан+V", "affixes": "+CSTV"},
+         {"pos": 1, "text": "ханар", "type": "lowercase", "fst": "voc", "compound": true, "root": "хан+V", "affixes": "+PART_PRES"},
+         {"pos": 1, "text": "ханар", "type": "lowercase", "fst": "voc", "compound": true, "root": "хай+V", "affixes": "+REFL/PASS+PART_PRES"},
+         {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 3, "text": "ханар", "type": "lowercase", "fst": "voc", "compound": true, "root": "ханай+IMAG", "affixes": "+ADJZ#17"},
+         {"pos": 3, "text": "ханар", "type": "lowercase", "fst": "voc", "compound": true, "root": "хан+V", "affixes": "+CSTV"},
+         {"pos": 3, "text": "ханар", "type": "lowercase", "fst": "voc", "compound": true, "root": "хан+V", "affixes": "+PART_PRES"},
+         {"pos": 3, "text": "ханар", "type": "lowercase", "fst": "voc", "compound": true, "root": "хай+V", "affixes": "+REFL/PASS+PART_PRES"},
+         {"pos": 4, "text": "хаамыталаа", "type": "lowercase", "fst": "voc", "root": "хаамп+V", "affixes": "+ITER#1"}
       ]
    }
 ]

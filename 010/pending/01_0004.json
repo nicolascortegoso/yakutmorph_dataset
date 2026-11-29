@@ -35,35 +35,7 @@
          {"pos": 1, "text": "суумкаҕа", "type": "lowercase", "fst": "voc", "root": "суумка+N", "affixes": "+DAT"},
          {"pos": 2, "text": "укта", "type": "lowercase", "fst": "voc", "root": "ук+N", "affixes": "+PRTV"},
          {"pos": 2, "text": "укта", "type": "lowercase", "fst": "voc", "root": "ук+V", "affixes": "+PST.3SG"},
-         {"pos": 2, "text": "укта", "type": "lowercase", "fst": "voc", "root": "уй+V", "affixes": "+ADJZ#16+ADVZ#8"},
-         {"pos": 2, "text": "укта", "type": "lowercase", "fst": "voc", "root": "уй+V", "affixes": "+ADJZ#16+PRTV"},
          {"pos": 3, "text": "уурда", "type": "lowercase", "fst": "voc", "root": "уур+V", "affixes": "+PST.3SG"},
-         {"pos": 3, "text": "уурда", "type": "lowercase", "fst": "voc", "root": "уу+Adj", "affixes": "+VRBLZ#4+CSTV+CONV#2"},
-         {"pos": 3, "text": "уурда", "type": "lowercase", "fst": "voc", "root": "уу+Adj", "affixes": "+VRBLZ#4+PST.3SG"},
-         {"pos": 3, "text": "уурда", "type": "lowercase", "fst": "voc", "root": "уу+N", "affixes": "+VRBLZ#4+CSTV+CONV#2"},
-         {"pos": 3, "text": "уурда", "type": "lowercase", "fst": "voc", "root": "уу+N", "affixes": "+VRBLZ#4+PST.3SG"}
-      ]
-   },
-   {
-      "source": "Черосов, Михаил Андреевич. Поговорим по-якутски : Самоучитель якут. яз. / Под ред. Н.Д.Дьячковского. - Якутск : Кн. изд- во, 1982. - 158 с.",
-      "page": 36,
-      "chapter": "Грамматический справочник",
-      "topic": "Обстоятельства",
-      "section": "Куда?",
-      "notes": "ханна? дат. п. или им. + иһигэр, үрдүгэр",
-      "sah": "суумка иһигэр укта",
-      "ru": "убрал в сумку",
-      "id": 28,
-      "parses": [
-         {"pos": 1, "text": "суумка", "type": "lowercase", "fst": "voc", "root": "суумка+N"},
-         {"pos": 2, "text": "иһигэр", "type": "lowercase", "fst": "voc", "root": "ис+N", "affixes": "+POSS.3SG.DAT"},
-         {"pos": 2, "text": "иһигэр", "type": "lowercase", "fst": "voc", "root": "ис+V", "affixes": "+ADJZ#16+VRBLZ#4a"},
-         {"pos": 2, "text": "иһигэр", "type": "lowercase", "fst": "voc", "root": "ис+V", "affixes": "+NMLZ#5+POSS.3SG.DAT"},
-         {"pos": 2, "text": "иһигэр", "type": "lowercase", "fst": "voc", "root": "иһий+V", "affixes": "+NMLZ#5+POSS.3SG.DAT"},
-         {"pos": 3, "text": "укта", "type": "lowercase", "fst": "voc", "root": "ук+N", "affixes": "+PRTV"},
-         {"pos": 3, "text": "укта", "type": "lowercase", "fst": "voc", "root": "ук+V", "affixes": "+PST.3SG"},
-         {"pos": 3, "text": "укта", "type": "lowercase", "fst": "voc", "root": "уй+V", "affixes": "+ADJZ#16+ADVZ#8"},
-         {"pos": 3, "text": "укта", "type": "lowercase", "fst": "voc", "root": "уй+V", "affixes": "+ADJZ#16+PRTV"}
       ]
    },
    {
@@ -109,7 +81,9 @@
       "ru": "после",
       "id": 88,
       "parses": [
-         {"pos": 1, "text": "кэнники", "type": "lowercase", "fst": "voc", "root": "кэлин+N", "affixes": "+ADJZ#4"}
+         {"pos": 1, "text": "кэнники", "type": "lowercase", "fst": "syl", "root": "кэнники+Adj"},
+         {"pos": 1, "text": "кэнники", "type": "lowercase", "fst": "syl", "root": "кэнники+N"},
+         {"pos": 1, "text": "кэнники", "type": "lowercase", "fst": "syl", "root": "кэнни+N", "affixes": "+ADJZ#4"}
       ]
    },
    {
@@ -147,38 +121,8 @@
          {"pos": 2, "text": "диэри", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#5"}
       ]
    },
-   {
-      "source": "Черосов, Михаил Андреевич. Поговорим по-якутски : Самоучитель якут. яз. / Под ред. Н.Д.Дьячковского. - Якутск : Кн. изд- во, 1982. - 158 с.",
-      "page": 41,
-      "chapter": "Грамматический справочник",
-      "topic": "Обстоятельства",
-      "section": "как долго? (төһө өр?)",
-      "notes": "",
-      "sah": "күнү быһа",
-      "ru": "целый день",
-      "id": 162,
-      "parses": [
-         {"pos": 1, "text": "күнү", "type": "lowercase", "fst": "voc", "root": "күн+N", "affixes": "+ACC"},
-         {"pos": 2, "text": "быһа", "type": "lowercase", "fst": "voc", "root": "быс+V", "affixes": "+CONV#2"},
-         {"pos": 2, "text": "быһа", "type": "lowercase", "fst": "voc", "root": "быһа+Adv"}
-      ]
-   },
-   {
-      "source": "Черосов, Михаил Андреевич. Поговорим по-якутски : Самоучитель якут. яз. / Под ред. Н.Д.Дьячковского. - Якутск : Кн. изд- во, 1982. - 158 с.",
-      "page": 41,
-      "chapter": "Грамматический справочник",
-      "topic": "Обстоятельства",
-      "section": "как долго? (төһө өр?)",
-      "notes": "",
-      "sah": "киэһэни быһа",
-      "ru": "целый вечер",
-      "id": 163,
-      "parses": [
-         {"pos": 1, "text": "киэһэни", "type": "lowercase", "fst": "voc", "root": "киэһэ+N", "affixes": "+ACC"},
-         {"pos": 2, "text": "быһа", "type": "lowercase", "fst": "voc", "root": "быс+V", "affixes": "+CONV#2"},
-         {"pos": 2, "text": "быһа", "type": "lowercase", "fst": "voc", "root": "быһа+Adv"}
-      ]
-   },
+
+
    {
       "source": "Черосов, Михаил Андреевич. Поговорим по-якутски : Самоучитель якут. яз. / Под ред. Н.Д.Дьячковского. - Якутск : Кн. изд- во, 1982. - 158 с.",
       "page": 41,
@@ -195,22 +139,7 @@
          {"pos": 2, "text": "быһа", "type": "lowercase", "fst": "voc", "root": "быһа+Adv"}
       ]
    },
-   {
-      "source": "Черосов, Михаил Андреевич. Поговорим по-якутски : Самоучитель якут. яз. / Под ред. Н.Д.Дьячковского. - Якутск : Кн. изд- во, 1982. - 158 с.",
-      "page": 41,
-      "chapter": "Грамматический справочник",
-      "topic": "Обстоятельства",
-      "section": "как долго? (төһө өр?)",
-      "notes": "",
-      "sah": "сылы быһа",
-      "ru": "целый год",
-      "id": 165,
-      "parses": [
-         {"pos": 1, "text": "сылы", "type": "lowercase", "fst": "voc", "root": "сыл+N", "affixes": "+ACC"},
-         {"pos": 2, "text": "быһа", "type": "lowercase", "fst": "voc", "root": "быс+V", "affixes": "+CONV#2"},
-         {"pos": 2, "text": "быһа", "type": "lowercase", "fst": "voc", "root": "быһа+Adv"}
-      ]
-   },
+
    {
       "source": "Черосов, Михаил Андреевич. Поговорим по-якутски : Самоучитель якут. яз. / Под ред. Н.Д.Дьячковского. - Якутск : Кн. изд- во, 1982. - 158 с.",
       "page": 41,

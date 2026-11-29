@@ -1,30 +1,30 @@
 [
-  {
-    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
-    "page": 220,
-    "chapter": "Отыменные частицы",
-    "topic": "Частица *сыыһа*",
-    "section": 27,
-    "notes": "Частица *сыыһа*, во-первых, указывает на маленькую величину предмета.",
-    "sah": "Оҕонньоор, кыра бурдук сыыһына аҕал эрэ.",
-    "ru": "Дед, дай-ка немножко зерна.",
-    "id": 5,
-    "parses": [
-      {"pos": 1, "text": "Оҕонньоор", "type": "title", "fst": "yma", "root": "оҕонньоор+N"},
-      {"pos": 1, "text": "Оҕонньоор", "type": "title", "fst": "yma", "root": "оҕонньоо+N", "affixes": "+VRBLZ#4"},
-      {"pos": 1, "text": "Оҕонньоор", "type": "title", "fst": "yma", "root": "оҕонньо+N", "affixes": "+VRBLZ#4a"},
-      {"pos": 2, "text": ",", "type": "comma", "fst": "ymv"},
-      {"pos": 3, "text": "кыра", "type": "lowercase", "fst": "ymv", "root": "кыра+Adj"},
-      {"pos": 3, "text": "кыра", "type": "lowercase", "fst": "ymv", "root": "кыр+N", "affixes": "+POSS.3SG"},
-      {"pos": 4, "text": "бурдук", "type": "lowercase", "fst": "ymv", "root": "бурдук+N"},
-      {"pos": 5, "text": "сыыһына", "type": "lowercase", "fst": "ymv", "root": "сыыс+N", "affixes": "+POSS.3SG.PRTV"},
-      {"pos": 5, "text": "сыыһына", "type": "lowercase", "fst": "ymv", "root": "сыый+V", "affixes": "+RECP+REFL+CONV#2"},
-      {"pos": 6, "text": "аҕал", "type": "lowercase", "fst": "ymv", "root": "аҕаа+V", "affixes": "+NMLZ#9"},
-      {"pos": 6, "text": "аҕал", "type": "lowercase", "fst": "ymv", "root": "аҕал+V"},
-      {"pos": 7, "text": "эрэ", "type": "lowercase", "fst": "ymv", "root": "эрэ+Part"},
-      {"pos": 7, "text": "эрэ", "type": "lowercase", "fst": "ymv", "root": "эр+N", "affixes": "+POSS.3SG"},
-      {"pos": 7, "text": "эрэ", "type": "lowercase", "fst": "ymv", "root": "эр+V", "affixes": "+CONV#2"},
-      {"pos": 8, "text": ".", "type": "period", "fst": "ymv"}
-    ]
-  }
+   {
+      "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+      "page": 220,
+      "chapter": "Отыменные частицы",
+      "topic": "Частица *сыыһа*",
+      "section": 27,
+      "notes": "Частица *сыыһа*, во-первых, указывает на маленькую величину предмета.",
+      "sah": "Оҕонньоор, кыра бурдук сыыһына аҕал эрэ.",
+      "ru": "Дед, дай-ка немножко зерна.",
+      "id": 5,
+      "parses": [
+         {"pos": 1, "text": "Оҕонньоор", "type": "title", "fst": "aff", "root": "оҕонньоор+N"},
+         {"pos": 1, "text": "Оҕонньоор", "type": "title", "fst": "aff", "root": "оҕонньоо+N", "affixes": "+VRBLZ#4"},
+         {"pos": 1, "text": "Оҕонньоор", "type": "title", "fst": "aff", "root": "оҕонньо+N", "affixes": "+VRBLZ#4a"},
+         {"pos": 2, "text": ",", "type": "comma", "fst": null},
+         {"pos": 3, "text": "кыра", "type": "lowercase", "fst": "voc", "root": "кыра+Adj"},
+         {"pos": 3, "text": "кыра", "type": "lowercase", "fst": "voc", "root": "кыр+N", "affixes": "+POSS.3SG"},
+         {"pos": 4, "text": "бурдук", "type": "lowercase", "fst": "voc", "root": "бурдук+N"},
+         {"pos": 5, "text": "сыыһына", "type": "lowercase", "fst": "voc", "root": "сыыс+N", "affixes": "+POSS.3SG.PRTV"},
+         {"pos": 5, "text": "сыыһына", "type": "lowercase", "fst": "voc", "root": "сыый+V", "affixes": "+RECP+REFL+CONV#2"},
+         {"pos": 6, "text": "аҕал", "type": "lowercase", "fst": "voc", "root": "аҕаа+V", "affixes": "+NMLZ#9"},
+         {"pos": 6, "text": "аҕал", "type": "lowercase", "fst": "voc", "root": "аҕал+V"},
+         {"pos": 7, "text": "эрэ", "type": "lowercase", "fst": "voc", "root": "эрэ+Part"},
+         {"pos": 7, "text": "эрэ", "type": "lowercase", "fst": "voc", "root": "эр+Aux", "affixes": "+CONV#2"},
+         {"pos": 7, "text": "эрэ", "type": "lowercase", "fst": "voc", "root": "эр+N", "affixes": "+POSS.3SG"},
+         {"pos": 8, "text": ".", "type": "period", "fst": null}
+      ]
+   }
 ]

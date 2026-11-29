@@ -10,10 +10,11 @@
       "ru": "сард, вонь",
       "id": 2,
       "parses": [
-         {"pos": 1, "text": "сыт", "type": "lowercase", "fst": "ymv", "root": "сыт+N"},
-         {"pos": 1, "text": "сыт", "type": "lowercase", "fst": "ymv", "root": "сыт+V"},
-         {"pos": 2, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 3, "text": "сымар", "type": "lowercase", "fst": "ymv", "root": "сыма+N", "affixes": "+VRBLZ#4"}
+         {"pos": 1, "text": "сыт", "type": "lowercase", "fst": "voc", "compound": true, "root": "сыт+N"},
+         {"pos": 1, "text": "сыт", "type": "lowercase", "fst": "voc", "compound": true, "root": "сыт+V"},
+         {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 3, "text": "сымар", "type": "lowercase", "fst": "voc", "compound": true, "root": "сымар+N"},
+         {"pos": 3, "text": "сымар", "type": "lowercase", "fst": "voc", "compound": true, "root": "сыма+N", "affixes": "+VRBLZ#4"}
       ]
    },
    {
@@ -27,10 +28,9 @@
       "ru": "густая мгла",
       "id": 3,
       "parses": [
-         {"pos": 1, "text": "ыыс", "type": "lowercase", "fst": "yma", "root": "ыыс+N"},
-         {"pos": 2, "text": "-", "type": "hyphen", "fst": "ymv"},
-         {"pos": 3, "text": "быдаан", "type": "lowercase", "fst": "yma", "root": "быдаан+N"},
-         {"pos": 3, "text": "быдаан", "type": "lowercase", "fst": "yma", "root": "быдаа+V", "affixes": "+CONV#1"}
+         {"pos": 1, "text": "ыыс", "type": "lowercase", "fst": "voc", "compound": true, "root": "ыыс+N"},
+         {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 3, "text": "быдаан", "type": "lowercase", "fst": "voc", "compound": true, "root": "быдаан+N"}
       ]
    }
 ]

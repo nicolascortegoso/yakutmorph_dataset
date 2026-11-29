@@ -10,13 +10,16 @@
       "ru": "Дети стали собираться постепенно (друг за другом).",
       "id": 3,
       "parses": [
-         {"pos": 1, "text": "Оҕолор", "type": "title", "fst": "ymv", "root": "оҕо+N", "affixes": "+PL"},
-         {"pos": 2, "text": "муһуннар", "type": "lowercase", "fst": "ymv", "root": "муһун+V", "affixes": "+CONV_COND#1"},
-         {"pos": 2, "text": "муһуннар", "type": "lowercase", "fst": "ymv", "root": "муһун+V", "affixes": "+CSTV"},
-         {"pos": 3, "text": "мустан", "type": "lowercase", "fst": "ymv", "root": "мус+V", "affixes": "+REFL+CONV#1"},
-         {"pos": 3, "text": "мустан", "type": "lowercase", "fst": "ymv", "root": "муһун+V", "affixes": "+CONV#1"},
-         {"pos": 4, "text": "истилэр", "type": "lowercase", "fst": "ymv", "root": "ис+V", "affixes": "+PST.3PL"},
-         {"pos": 5, "text": ".", "type": "period", "fst": "ymv"}
+         {"pos": 1, "text": "Оҕолор", "type": "title", "fst": "voc", "root": "оҕо+N", "affixes": "+PL"},
+         {"pos": 2, "text": "муһуннар", "type": "lowercase", "fst": "voc", "root": "мус+V", "affixes": "+REFL+CAUS"},
+         {"pos": 2, "text": "муһуннар", "type": "lowercase", "fst": "voc", "root": "мус+V", "affixes": "+REFL+CONV_COND#1"},
+         {"pos": 2, "text": "муһуннар", "type": "lowercase", "fst": "voc", "root": "мус+V", "affixes": "+REFL+PL"},
+         {"pos": 3, "text": "мустан", "type": "lowercase", "fst": "syl", "root": "мустаа+V", "affixes": "+REFL/PASS"},
+         {"pos": 3, "text": "мустан", "type": "lowercase", "fst": "syl", "root": "мустан+N"},
+         {"pos": 3, "text": "мустан", "type": "lowercase", "fst": "syl", "root": "мустан+V"},
+         {"pos": 3, "text": "мустан", "type": "lowercase", "fst": "syl", "root": "мустай+V", "affixes": "+REFL/PASS"},
+         {"pos": 4, "text": "истилэр", "type": "lowercase", "fst": "voc", "root": "ис+V", "affixes": "+PST.3PL"},
+         {"pos": 5, "text": ".", "type": "period", "fst": null}
       ]
    },
    {
@@ -30,17 +33,14 @@
       "ru": "Собака его так и (против ожидания) не показывалась, так и (во преки ожиданию) не вернулась.",
       "id": 4,
       "parses": [
-         {"pos": 1, "text": "Ыта", "type": "title", "fst": "ymv", "root": "ыт+N", "affixes": "+POSS.3SG"},
-         {"pos": 1, "text": "Ыта", "type": "title", "fst": "ymv", "root": "ыт+V", "affixes": "+CONV#2"},
-         {"pos": 2, "text": "биллибэтэр", "type": "lowercase", "fst": "yma", "root": "биллибэтэр+N"},
-         {"pos": 2, "text": "биллибэтэр", "type": "lowercase", "fst": "yma", "root": "биллибэтэ+N", "affixes": "+VRBLZ#4"},
-         {"pos": 2, "text": "биллибэтэр", "type": "lowercase", "fst": "yma", "root": "биллибэ+N", "affixes": "+VRBLZ#2+CSTV+PART_PRES"},
-         {"pos": 3, "text": "биллибэтэ", "type": "lowercase", "fst": "ymv", "root": "билин+V", "affixes": "+NEG+PART_PRES+POSS.3SG"},
-         {"pos": 4, "text": ",", "type": "comma", "fst": "ymv"},
-         {"pos": 5, "text": "кэлбэтэр", "type": "lowercase", "fst": "ymv", "root": "кэл+V", "affixes": "+NEG+CONV_COND#1"},
-         {"pos": 6, "text": "кэлбэтэ", "type": "lowercase", "fst": "ymv", "root": "кэл+V", "affixes": "+NEG+PART_PRES+POSS.3SG"},
-         {"pos": 6, "text": "кэлбэтэ", "type": "lowercase", "fst": "ymv", "root": "кэл+V", "affixes": "+NEG+PST.3SG"},
-         {"pos": 7, "text": ".", "type": "period", "fst": "ymv"}
+         {"pos": 1, "text": "Ыта", "type": "title", "fst": "voc", "root": "ыт+N", "affixes": "+POSS.3SG"},
+         {"pos": 1, "text": "Ыта", "type": "title", "fst": "voc", "root": "ыт+V", "affixes": "+CONV#2"},
+         {"pos": 2, "text": "биллибэтэр", "type": "lowercase", "fst": "voc", "root": "бил+V", "affixes": "+PASS+NEG+CONV_COND#1"},
+         {"pos": 3, "text": "биллибэтэ", "type": "lowercase", "fst": "voc", "root": "бил+V", "affixes": "+PASS+NEG+PART_PRES+POSS.3SG"},
+         {"pos": 4, "text": ",", "type": "comma", "fst": null},
+         {"pos": 5, "text": "кэлбэтэр", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+NEG+CONV_COND#1"},
+         {"pos": 6, "text": "кэлбэтэ", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+NEG+PART_PRES+POSS.3SG"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
       ]
    },
    {
@@ -54,23 +54,24 @@
       "ru": "В недрогнущую от крика Темную мрачную ночь.",
       "id": 5,
       "parses": [
-         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "yma", "root": "хаһытаатар+N"},
-         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "yma", "root": "хаһытаата+Adv", "affixes": "+VRBLZ#4"},
-         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "yma", "root": "хаһытаата+N", "affixes": "+VRBLZ#4"},
-         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "yma", "root": "хаһытаа+V", "affixes": "+CONV_COND#1"},
-         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "yma", "root": "хаһыта+Adv", "affixes": "+VRBLZ#3+CAUS+PART_PRES"},
-         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "yma", "root": "хаһыта+Adv", "affixes": "+VRBLZ#3+CSTV+PART_PRES"},
-         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "yma", "root": "хаһыт+N", "affixes": "+VRBLZ#3+CONV_COND#1"},
-         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "yma", "root": "хаһыт+N", "affixes": "+VRBLZ#3+SUDD#1+CSTV+PART_PRES"},
-         {"pos": 2, "text": "хамнаабат", "type": "lowercase", "fst": "ymv", "root": "хамнаа+V", "affixes": "+NEG+PART_PRES"},
-         {"pos": 2, "text": "хамнаабат", "type": "lowercase", "fst": "ymv", "root": "хам+Adv", "affixes": "+VRBLZ#1+NEG+PART_PRES"},
-         {"pos": 3, "text": "Хараҥа", "type": "title", "fst": "ymv", "root": "хараа+V", "affixes": "+NMLZ#7+POSS.3SG"},
-         {"pos": 3, "text": "Хараҥа", "type": "title", "fst": "ymv", "root": "хараҥа+Adj"},
-         {"pos": 4, "text": "бараан", "type": "lowercase", "fst": "ymv", "root": "бараан+N"},
-         {"pos": 4, "text": "бараан", "type": "lowercase", "fst": "ymv", "root": "бараа+V", "affixes": "+CONV#1"},
-         {"pos": 4, "text": "бараан", "type": "lowercase", "fst": "ymv", "root": "бар+V", "affixes": "+CONV#1"},
-         {"pos": 5, "text": "түүҥҥэ", "type": "lowercase", "fst": "ymv", "root": "түүн+N", "affixes": "+DAT"},
-         {"pos": 6, "text": ".", "type": "period", "fst": "ymv"}
+         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "syl", "root": "хаһытаатар+N"},
+         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "syl", "root": "хаһытаата+Adv", "affixes": "+VRBLZ#4"},
+         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "syl", "root": "хаһытаата+N", "affixes": "+VRBLZ#4"},
+         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "syl", "root": "хаһытаа+V", "affixes": "+CONV_COND#1"},
+         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "syl", "root": "хаһыта+Adv", "affixes": "+VRBLZ#3+CAUS+PART_PRES"},
+         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "syl", "root": "хаһыта+Adv", "affixes": "+VRBLZ#3+CSTV+PART_PRES"},
+         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "syl", "root": "хаһыт+N", "affixes": "+VRBLZ#3+CONV_COND#1"},
+         {"pos": 1, "text": "Хаһытаатар", "type": "title", "fst": "syl", "root": "хаһыт+N", "affixes": "+VRBLZ#3+SUDD#1+CSTV+PART_PRES"},
+         {"pos": 2, "text": "хамнаабат", "type": "lowercase", "fst": "voc", "root": "хамнаа+V", "affixes": "+NEG+PART_PRES"},
+         {"pos": 2, "text": "хамнаабат", "type": "lowercase", "fst": "voc", "root": "хам+Adv", "affixes": "+VRBLZ#1+NEG+PART_PRES"},
+         {"pos": 3, "text": "Хараҥа", "type": "title", "fst": "voc", "root": "хараа+V", "affixes": "+NMLZ#7+POSS.3SG"},
+         {"pos": 3, "text": "Хараҥа", "type": "title", "fst": "voc", "root": "хараҥа+Adj"},
+         {"pos": 4, "text": "бараан", "type": "lowercase", "fst": "voc", "root": "бараан+N"},
+         {"pos": 4, "text": "бараан", "type": "lowercase", "fst": "voc", "root": "бараа+V", "affixes": "+CONV#1"},
+         {"pos": 4, "text": "бараан", "type": "lowercase", "fst": "voc", "root": "бараа+V", "affixes": "+REFL/PASS"},
+         {"pos": 4, "text": "бараан", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+CONV#1"},
+         {"pos": 5, "text": "түүҥҥэ", "type": "lowercase", "fst": "voc", "root": "түүн+N", "affixes": "+DAT"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
       ]
    },
    {
@@ -84,18 +85,21 @@
       "ru": "Простерлась бесконечная (букв.: нескончаемая) широкая степь.",
       "id": 8,
       "parses": [
-         {"pos": 1, "text": "Бараннар", "type": "title", "fst": "ymv", "root": "бар+V", "affixes": "+CONV#1+PL"},
-         {"pos": 2, "text": "бараммат", "type": "lowercase", "fst": "ymv", "root": "бараа+V", "affixes": "+REFL/PASS+NEG+PART_PRES"},
-         {"pos": 3, "text": "киэҥ", "type": "lowercase", "fst": "ymv", "root": "киэҥ+Adj"},
-         {"pos": 4, "text": "хонуу", "type": "lowercase", "fst": "ymv", "root": "хонуу+N"},
-         {"pos": 4, "text": "хонуу", "type": "lowercase", "fst": "ymv", "root": "хон+V", "affixes": "+NMLZ#2"},
-         {"pos": 5, "text": "куйаар", "type": "lowercase", "fst": "ymv", "root": "куйаар+Adj"},
-         {"pos": 5, "text": "куйаар", "type": "lowercase", "fst": "ymv", "root": "куйаар+N"},
-         {"pos": 5, "text": "куйаар", "type": "lowercase", "fst": "ymv", "root": "куйаар+V"},
-         {"pos": 5, "text": "куйаар", "type": "lowercase", "fst": "ymv", "root": "куйа+Adj", "affixes": "+VRBLZ#4a"},
-         {"pos": 6, "text": "сыыйылла", "type": "lowercase", "fst": "ymv", "root": "сыый+V", "affixes": "+PASS+CONV#2"},
-         {"pos": 7, "text": "сытар", "type": "lowercase", "fst": "ymv", "root": "сыт+V", "affixes": "+PART_PRES"},
-         {"pos": 8, "text": ".", "type": "period", "fst": "ymv"}
+         {"pos": 1, "text": "Бараннар", "type": "title", "fst": "voc", "root": "бар+V", "affixes": "+CONV#1+PL"},
+         {"pos": 2, "text": "бараммат", "type": "lowercase", "fst": "syl", "root": "бараа+V", "affixes": "+REFL/PASS+NEG+PART_PRES"},
+         {"pos": 2, "text": "бараммат", "type": "lowercase", "fst": "syl", "root": "барамма+N", "affixes": "+VRBLZ#2+CSTV"},
+         {"pos": 2, "text": "бараммат", "type": "lowercase", "fst": "syl", "root": "барай+V", "affixes": "+REFL/PASS+NEG+PART_PRES"},
+         {"pos": 3, "text": "киэҥ", "type": "lowercase", "fst": "voc", "root": "киэҥ+Adj"},
+         {"pos": 4, "text": "хонуу", "type": "lowercase", "fst": "voc", "root": "хонуу+N"},
+         {"pos": 4, "text": "хонуу", "type": "lowercase", "fst": "voc", "root": "хон+V", "affixes": "+NMLZ#2"},
+         {"pos": 5, "text": "куйаар", "type": "lowercase", "fst": "voc", "root": "куйаар+Adj"},
+         {"pos": 5, "text": "куйаар", "type": "lowercase", "fst": "voc", "root": "куйаар+N"},
+         {"pos": 5, "text": "куйаар", "type": "lowercase", "fst": "voc", "root": "куйаар+V"},
+         {"pos": 5, "text": "куйаар", "type": "lowercase", "fst": "voc", "root": "куйа+Adj", "affixes": "+VRBLZ#4a"},
+         {"pos": 6, "text": "сыыйылла", "type": "lowercase", "fst": "voc", "root": "сыый+V", "affixes": "+PASS+CONV#2"},
+         {"pos": 7, "text": "сытар", "type": "lowercase", "fst": "voc", "root": "сыт+V", "affixes": "+CSTV"},
+         {"pos": 7, "text": "сытар", "type": "lowercase", "fst": "voc", "root": "сыт+V", "affixes": "+PART_PRES"},
+         {"pos": 8, "text": ".", "type": "period", "fst": null}
       ]
    }
 ]

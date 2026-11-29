@@ -1,26 +1,26 @@
 [
-  {
-    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
-    "page": 81,
-    "chapter": "Собственно частицы",
-    "topic": "Частицы *ахан* (*аххан*), *аханнык*",
-    "section": 5,
-    "notes": "С личным местоимением 1-го лица *ахан* выражает бахвальство, т.е. ту же восторженную оценку как с существительными, но только о самом себе.",
-    "sah": "Муҥутуур Мутуктуур Тарбааскын мин аххан буоллаҕым.",
-    "ru": "Ай да я, знаменитый Сучок-Тарбаскин!.",
-    "id": 18,
-    "parses": [
-      {"pos": 1, "text": "Муҥутуур", "type": "title", "fst": "ymv", "root": "муҥутаа+V", "affixes": "+PART_PRES"},
-      {"pos": 2, "text": "Мутуктуур", "type": "title", "fst": "ymv", "root": "мутук+N", "affixes": "+VRBLZ#1+PART_PRES"},
-      {"pos": 3, "text": "Тарбааскын", "type": "title", "fst": "yma", "root": "тарбаас+N", "affixes": "+2SG"},
-      {"pos": 3, "text": "Тарбааскын", "type": "title", "fst": "yma", "root": "тарбаас+N", "affixes": "+POSS.2SG+ACC"},
-      {"pos": 3, "text": "Тарбааскын", "type": "title", "fst": "yma", "root": "тарбаа+Adj", "affixes": "+VRBLZ#2+RECP+2SG"},
-      {"pos": 3, "text": "Тарбааскын", "type": "title", "fst": "yma", "root": "тарбаа+N", "affixes": "+VRBLZ#2+RECP+2SG"},
-      {"pos": 4, "text": "мин", "type": "lowercase", "fst": "ymv", "root": "мин+N"},
-      {"pos": 4, "text": "мин", "type": "lowercase", "fst": "ymv", "root": "мин+Pron"},
-      {"pos": 5, "text": "аххан", "type": "lowercase", "fst": "ymv", "root": "аххан+Part"},
-      {"pos": 6, "text": "буоллаҕым", "type": "lowercase", "fst": "ymv", "root": "буол+V", "affixes": "+CONV_COND#2+POSS.1SG"},
-      {"pos": 7, "text": ".", "type": "period", "fst": "ymv"}
-    ]
-  }
+   {
+      "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+      "page": 81,
+      "chapter": "Собственно частицы",
+      "topic": "Частицы *ахан* (*аххан*), *аханнык*",
+      "section": 5,
+      "notes": "С личным местоимением 1-го лица *ахан* выражает бахвальство, т.е. ту же восторженную оценку как с существительными, но только о самом себе.",
+      "sah": "Муҥутуур Мутуктуур Тарбааскын мин аххан буоллаҕым.",
+      "ru": "Ай да я, знаменитый Сучок-Тарбаскин!.",
+      "id": 18,
+      "parses": [
+         {"pos": 1, "text": "Муҥутуур", "type": "title", "fst": "voc", "root": "муҥутаа+V", "affixes": "+PART_PRES"},
+         {"pos": 2, "text": "Мутуктуур", "type": "title", "fst": "voc", "root": "мутук+N", "affixes": "+VRBLZ#1+PART_PRES"},
+         {"pos": 3, "text": "Тарбааскын", "type": "title", "fst": "syl", "root": "тарбаас+N", "affixes": "+2SG"},
+         {"pos": 3, "text": "Тарбааскын", "type": "title", "fst": "syl", "root": "тарбаас+N", "affixes": "+POSS.2SG.ACC"},
+         {"pos": 3, "text": "Тарбааскын", "type": "title", "fst": "syl", "root": "тарбаа+Adj", "affixes": "+VRBLZ#2+RECP+2SG"},
+         {"pos": 3, "text": "Тарбааскын", "type": "title", "fst": "syl", "root": "тарбаа+N", "affixes": "+VRBLZ#2+RECP+2SG"},
+         {"pos": 4, "text": "мин", "type": "lowercase", "fst": "voc", "root": "мин+N"},
+         {"pos": 4, "text": "мин", "type": "lowercase", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 5, "text": "аххан", "type": "lowercase", "fst": "voc", "root": "аххан+Part"},
+         {"pos": 6, "text": "буоллаҕым", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV_COND#2+POSS.1SG"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
+      ]
+   }
 ]

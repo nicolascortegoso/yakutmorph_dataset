@@ -10,15 +10,17 @@
       "ru": "Если подсчитать, получится изрядно.",
       "id": 2,
       "parses": [
-         {"pos": 1, "text": "Суоттаан", "type": "title", "fst": "ymv", "root": "суот+N", "affixes": "+VRBLZ#1+CONV#1"},
-         {"pos": 2, "text": "таһардаахха", "type": "lowercase", "fst": "ymv", "root": "тас+V", "affixes": "+PART_PRES+ADJZ#1+DAT"},
-         {"pos": 2, "text": "таһардаахха", "type": "lowercase", "fst": "ymv", "root": "тай+V", "affixes": "+RECP+PART_PRES+ADJZ#1+DAT"},
-         {"pos": 3, "text": ",", "type": "comma", "fst": "ymv"},
-         {"pos": 4, "text": "балачча", "type": "lowercase", "fst": "ymv", "root": "балачча+Adv"},
-         {"pos": 5, "text": "буолсу", "type": "lowercase", "fst": "yma", "root": "буолсу+N"},
-         {"pos": 5, "text": "буолсу", "type": "lowercase", "fst": "yma", "root": "буолст+N", "affixes": "+ACC"},
-         {"pos": 5, "text": "буолсу", "type": "lowercase", "fst": "yma", "root": "буолс+N", "affixes": "+ACC"},
-         {"pos": 6, "text": ".", "type": "period", "fst": "ymv"}
+         {"pos": 1, "text": "Суоттаан", "type": "title", "fst": "voc", "root": "суот+N", "affixes": "+VRBLZ#1+CONV#1"},
+         {"pos": 2, "text": "таһардаахха", "type": "lowercase", "fst": "voc", "root": "тас+V", "affixes": "+PART_PRES+ADJZ#1+DAT"},
+         {"pos": 2, "text": "таһардаахха", "type": "lowercase", "fst": "voc", "root": "тас+V", "affixes": "+PART_PRES+DEB+DAT"},
+         {"pos": 2, "text": "таһардаахха", "type": "lowercase", "fst": "voc", "root": "тай+V", "affixes": "+RECP+PART_PRES+ADJZ#1+DAT"},
+         {"pos": 2, "text": "таһардаахха", "type": "lowercase", "fst": "voc", "root": "тай+V", "affixes": "+RECP+PART_PRES+DEB+DAT"},
+         {"pos": 3, "text": ",", "type": "comma", "fst": null},
+         {"pos": 4, "text": "балачча", "type": "lowercase", "fst": "voc", "root": "балачча+Adv"},
+         {"pos": 5, "text": "буолсу", "type": "lowercase", "fst": "aff", "root": "буолсу+N"},
+         {"pos": 5, "text": "буолсу", "type": "lowercase", "fst": "aff", "root": "буолст+N", "affixes": "+ACC"},
+         {"pos": 5, "text": "буолсу", "type": "lowercase", "fst": "aff", "root": "буолс+N", "affixes": "+ACC"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
       ]
    }
 ]

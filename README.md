@@ -2,9 +2,9 @@
 
 This dataset contains sentences, clauses, and multi-word expressions compiled from established descriptive studies of Yakut and standardized under a unified machine-readable annotation schema.
 
-**Total annotated contructions**: 18460
+**Total annotated contructions**: 18742
 
-**Last update**: 2026-11-20
+**Last update**: 2026-11-29
 
 Morphological annotation is performed at the token level and includes lexical root identification and ordered affix segmentation.
 

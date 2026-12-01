@@ -124,6 +124,25 @@
   },
   {
     "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+    "page": 110,
+    "chapter": "Собственно частицы",
+    "topic": "Частица *дуо*",
+    "section": 28,
+    "notes": "Значение частицы *дуо* тесно связано со значениями и времен, и наклонений, а также лица сказуемого, к которому она примыкает. С прошедшим и настоящим временами изъявительного наклонения *дуо* выражает прямой вопрос, требующий конкретного ответа.",
+    "sah": "Лиза, эн барсаҕын дуо?",
+    "ru": "Лиза, ты идешь со мной?",
+    "id": 7,
+    "parses": [
+        {"pos": 1, "text": "Лиза", "type": "title", "fst": "aff", "root": "лиза+N"},
+        {"pos": 2, "text": ",", "type": "comma", "fst": null},
+        {"pos": 3, "text": "эн", "type": "lowercase", "fst": "voc", "root": "эн+Pron"},
+        {"pos": 4, "text": "барсаҕын", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+RECP+PART_PRES+2SG"},
+        {"pos": 5, "text": "дуо", "type": "lowercase", "fst": "voc", "root": "дуо+Part"},
+        {"pos": 6, "text": "?", "type": "question", "fst": null}
+    ]
+  },
+  {
+    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
     "page": 111,
     "chapter": "Собственно частицы",
     "topic": "Частица *дуо*",
@@ -229,6 +248,32 @@
       {"pos": 8, "text": "дуо", "type": "lowercase", "fst": "voc", "root": "дуо+Part"},
       {"pos": 9, "text": "?", "type": "question", "fst": null},
       {"pos": 10, "text": "!", "type": "exclamation", "fst": null}
+    ]
+  },
+  {
+    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+    "page": 111,
+    "chapter": "Собственно частицы",
+    "topic": "Частица *дуо*",
+    "section": 28,
+    "notes": "*Дуо* иногда может выражать риторический вопрос, не требующий ответа, а показывающий повышенный эмоциональный тон утверждения.",
+    "sah": "Умнуохпут дуо, ама, Грузия халлаанын аннынан күүлэйдии сылдьыбыт кэммитин?!",
+    "ru": "Разве забудем время, когда мы гуляли под небом Грузии?!",
+    "id": 14,
+    "parses": [
+        {"pos": 1, "text": "Умнуохпут", "type": "title", "fst": "voc", "root": "умун+V", "affixes": "+PART_FUT+POSS.1PL"},
+        {"pos": 2, "text": "дуо", "type": "lowercase", "fst": "voc", "root": "дуо+Part"},
+        {"pos": 3, "text": ",", "type": "comma", "fst": null},
+        {"pos": 4, "text": "ама", "type": "lowercase", "fst": "voc", "root": "ама+MOD"},
+        {"pos": 5, "text": ",", "type": "comma", "fst": null},
+        {"pos": 6, "text": "Грузия", "type": "title", "fst": "aff", "root": "грузия+N"},
+        {"pos": 7, "text": "халлаанын", "type": "lowercase", "fst": "voc", "root": "халлаан+N", "affixes": "+POSS.3SG.ACC"},
+        {"pos": 8, "text": "аннынан", "type": "lowercase", "fst": "voc", "root": "алын+N", "affixes": "+POSS.3SG.INST"},
+        {"pos": 9, "text": "күүлэйдии", "type": "lowercase", "fst": "voc", "root": "күүлэй+N", "affixes": "+VRBLZ#1+CONV#2"},
+        {"pos": 10, "text": "сылдьыбыт", "type": "lowercase", "fst": "voc", "root": "сырыт+V", "affixes": "+PART_PAST"},
+        {"pos": 11, "text": "кэммитин", "type": "lowercase", "fst": "voc", "root": "кэм+N", "affixes": "+POSS.1PL.ACC"},
+        {"pos": 12, "text": "?", "type": "question", "fst": null},
+        {"pos": 13, "text": "!", "type": "exclamation", "fst": null}
     ]
   },
   {
@@ -381,6 +426,41 @@
       {"pos": 12, "text": "үһүбүн", "type": "lowercase", "fst": "voc", "root": "үһү+Part", "affixes": "+1SG"},
       {"pos": 13, "text": "дуо", "type": "lowercase", "fst": "voc", "root": "дуо+Part"},
       {"pos": 14, "text": "?", "type": "question", "fst": null}
+    ]
+  },
+  {
+    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+    "page": 113,
+    "chapter": "Собственно частицы",
+    "topic": "Частица *дуо*",
+    "section": 28,
+    "notes": "Все же дуо сочетается с частицей *үһү* преимущественно в ее усилительном значении.",
+    "sah": "Ол эрээри Геккерен албынын кэпсииригэр, хоһоону ааҕарыгар оҕолор харахтарыгар ис сүрэхтэн долгуйар чувство кыыма күөдьүйбүтэ ама эмиэ сымыйа үһү дуо?",
+    "ru": "Разве тоже неправда то, как загоралась искра истинного волнения в глазах ребят, когда она рассказывала об обмане Геккерена, когда читала стихотворение.",
+    "id": 25,
+    "parses": [
+        {"pos": 1, "text": "Ол", "type": "title", "fst": "voc", "root": "ол+Pron"},
+        {"pos": 2, "text": "эрээри", "type": "lowercase", "fst": "voc", "root": "эрээри+CONJ"},
+        {"pos": 3, "text": "Геккерен", "type": "title", "fst": "aff", "root": "геккерен+N"},
+        {"pos": 4, "text": "албынын", "type": "lowercase", "fst": "voc", "root": "албын+N", "affixes": "+POSS.3SG.ACC"},
+        {"pos": 5, "text": "кэпсииригэр", "type": "lowercase", "fst": "voc", "root": "кэпсээ+V", "affixes": "+PART_PRES+POSS.3SG.DAT"},
+        {"pos": 6, "text": ",", "type": "comma", "fst": null},
+        {"pos": 7, "text": "хоһоону", "type": "lowercase", "fst": "voc", "root": "хоһоон+N", "affixes": "+ACC"},
+        {"pos": 8, "text": "ааҕарыгар", "type": "lowercase", "fst": "voc", "root": "аах+V", "affixes": "+PART_PRES+POSS.3SG.DAT"},
+        {"pos": 9, "text": "оҕолор", "type": "lowercase", "fst": "voc", "root": "оҕо+N", "affixes": "+PL"},
+        {"pos": 10, "text": "харахтарыгар", "type": "lowercase", "fst": "voc", "root": "харах+N", "affixes": "+PL+POSS.3SG.DAT"},
+        {"pos": 11, "text": "ис", "type": "lowercase", "fst": "voc", "root": "ис+N"},
+        {"pos": 12, "text": "сүрэхтэн", "type": "lowercase", "fst": "voc", "root": "сүрэх+N", "affixes": "+ABL"},
+        {"pos": 13, "text": "долгуйар", "type": "lowercase", "fst": "voc", "root": "долгуй+V", "affixes": "+PART_PRES"},
+        {"pos": 14, "text": "чувство", "type": "lowercase", "fst": "aff", "root": "чувство+N"},
+        {"pos": 15, "text": "кыыма", "type": "lowercase", "fst": "voc", "root": "кыым+N", "affixes": "+POSS.3SG"},
+        {"pos": 16, "text": "күөдьүйбүтэ", "type": "lowercase", "fst": "voc", "root": "күөдьүй+V", "affixes": "+PART_PAST+POSS.3SG"},
+        {"pos": 17, "text": "ама", "type": "lowercase", "fst": "voc", "root": "ама+MOD"},
+        {"pos": 18, "text": "эмиэ", "type": "lowercase", "fst": "voc", "root": "эмиэ+Adv"},
+        {"pos": 19, "text": "сымыйа", "type": "lowercase", "fst": "voc", "root": "сымыйа+N"},
+        {"pos": 20, "text": "үһү", "type": "lowercase", "fst": "voc", "root": "үһү+Part"},
+        {"pos": 21, "text": "дуо", "type": "lowercase", "fst": "voc", "root": "дуо+Part"},
+        {"pos": 22, "text": "?", "type": "question", "fst": null}
     ]
   },
   {

@@ -47,6 +47,29 @@
     "topic": "Частица *этэ*",
     "section": 28,
     "notes": "Этэ образует формы прошедшего времени.",
+    "sah": "Оҕо эрдэхпинэ мин биирдэ эмиэ бэрт улаханнык куттаммыттаах этим.",
+    "ru": "В детстве как-то раз я тоже сильно напугался.",
+    "id": 3,
+    "parses": [
+        {"pos": 1, "text": "Оҕо", "type": "title", "fst": "voc", "root": "оҕо+N"},
+        {"pos": 2, "text": "эрдэхпинэ", "type": "lowercase", "fst": "voc", "root": "эр+Aux", "affixes": "+CONV_COND#2+POSS.1SG.PRTV"},
+        {"pos": 3, "text": "мин", "type": "lowercase", "fst": "voc", "root": "мин+Pron"},
+        {"pos": 4, "text": "биирдэ", "type": "lowercase", "fst": "voc", "root": "биир+Num", "affixes": "+ADVZ#8"},
+        {"pos": 5, "text": "эмиэ", "type": "lowercase", "fst": "voc", "root": "эмиэ+Adv"},
+        {"pos": 6, "text": "бэрт", "type": "lowercase", "fst": "voc", "root": "бэрт+Adj"},
+        {"pos": 7, "text": "улаханнык", "type": "lowercase", "fst": "voc", "root": "улахан+Adj", "affixes": "+ADVZ#5"},
+        {"pos": 8, "text": "куттаммыттаах", "type": "lowercase", "fst": "voc", "root": "куттаа+V", "affixes": "+REFL/PASS+PART_PAST+DEB"},
+        {"pos": 9, "text": "этим", "type": "lowercase", "fst": "voc", "root": "э+Aux", "affixes": "+PST.1SG"},
+        {"pos": 10, "text": ".", "type": "period", "fst": null}
+    ]
+  },
+  {
+    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+    "page": 249,
+    "chapter": "Отглагольные частицы",
+    "topic": "Частица *этэ*",
+    "section": 28,
+    "notes": "Этэ образует формы прошедшего времени.",
     "sah": "Тоҕо диэтэххэ, бу омук дойдутугар Арбатскай арыйыытын кистэлэҥҥэ тутуохха наада этэ.",
     "ru": "Потому что в этой чужой стране надо было держать в секрете открытие Арбатского.",
     "id": 4,
@@ -129,6 +152,28 @@
       {"pos": 4, "text": "саныам", "type": "lowercase", "fst": "voc", "root": "санаа+V", "affixes": "+PART_FUT+POSS.1SG"},
       {"pos": 5, "text": "этэ", "type": "lowercase", "fst": "voc", "root": "э+V", "affixes": "+PST.3SG"},
       {"pos": 6, "text": ".", "type": "period", "fst": null}
+    ]
+  },
+  {
+    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+    "page": 249,
+    "chapter": "Отглагольные частицы",
+    "topic": "Частица *этэ*",
+    "section": 28,
+    "notes": "Частица *этэ* образует формы сослагательного наклонения.",
+    "sah": "Сибирь Киин щитин үөрэтэн, чинчийэн көрүө этим.",
+    "ru": "Я бы попробовал изучить, исследовать Центральный щит Сибири.",
+    "id": 8,
+    "parses": [
+        {"pos": 1, "text": "Сибирь", "type": "title", "fst": "voc", "root": "сибирь+N"},
+        {"pos": 2, "text": "Киин", "type": "title", "fst": "voc", "root": "киин+N"},
+        {"pos": 3, "text": "щитин", "type": "lowercase", "fst": "voc", "root": "щит+N", "affixes": "+POSS.3SG.ACC"},
+        {"pos": 4, "text": "үөрэтэн", "type": "lowercase", "fst": "voc", "root": "үөрэт+V", "affixes": "+CONV#1"},
+        {"pos": 5, "text": ",", "type": "comma", "fst": null},
+        {"pos": 6, "text": "чинчийэн", "type": "lowercase", "fst": "voc", "root": "чинчий+V", "affixes": "+CONV#1"},
+        {"pos": 7, "text": "көрүө", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+PART_FUT"},
+        {"pos": 8, "text": "этим", "type": "lowercase", "fst": "voc", "root": "э+Aux", "affixes": "+PST.1SG"},
+        {"pos": 9, "text": ".", "type": "period", "fst": null}
     ]
   },
   {

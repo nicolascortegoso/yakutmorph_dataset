@@ -909,6 +909,8 @@
 | 029 | Причастие в функции подлежащего | 31 |
 | 029 | Причастие в функции дополнения | 30 |
 | 029 | Значения причастий в субстантивной функции | 42 |
+| 030 | Comparative constructions with the indicator *курдук* | 53 |
+| 030 | Comparative constructions with the indicator *саҕа* | 51 |
 | 031 | Voice suffixes | 14 |
 | 031 | Reflexive suffix | 16 |
 | 031 | Reciprocal-cooperative suffix | 29 |

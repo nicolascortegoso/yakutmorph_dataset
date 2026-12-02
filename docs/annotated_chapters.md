@@ -106,6 +106,7 @@
 | 027 | Якутские полипредикативные предложения с формой винительного падежа | 33 |
 | 028 | Отрицательная форма причастий на -ыа и -ыах в якутском языке | 50 |
 | 029 | Субстантивная функция причастий в якутском языке | 21 |
+| 030 | Comparative constructions with auxiliary indicator words in the Yakut heroic epic | 7 |
 | 031 | Voice suffixes | 6 |
 | 031 | Sakha causative | 21 |
 | 031 | Sakha passive | 12 |

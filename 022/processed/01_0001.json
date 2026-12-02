@@ -10,8 +10,8 @@
       "ru": "человек, который работает,",
       "id": 1,
       "parses": [
-         {"pos": 1, "text": "үлэлиир", "type": "lowercase", "fst": "voc", "root": "үлэ", "affixes": ["+N", "+VRBLZ#1", "+PART_PRES"]},
-         {"pos": 2, "text": "киһи", "type": "lowercase", "fst": "voc", "root": "киһи", "affixes": ["+N"]}
+         {"pos": 1, "text": "үлэлиир", "type": "lowercase", "fst": "voc", "root": "үлэ+N", "affixes": "+VRBLZ#1+PART_PRES"},
+         {"pos": 2, "text": "киһи", "type": "lowercase", "fst": "voc", "root": "киһи+N"}
       ]
    },
    {
@@ -25,8 +25,8 @@
       "ru": "вода, которую пьют; питьевая вода",
       "id": 2,
       "parses": [
-         {"pos": 1, "text": "иһэр", "type": "lowercase", "fst": "voc", "root": "ис", "affixes": ["+V", "+PART_PRES"]},
-         {"pos": 2, "text": "уу", "type": "lowercase", "fst": "voc", "root": "уу", "affixes": ["+N"]}
+         {"pos": 1, "text": "иһэр", "type": "lowercase", "fst": "voc", "root": "ис+V", "affixes": "+PART_PRES"},
+         {"pos": 2, "text": "уу", "type": "lowercase", "fst": "voc", "root": "уу+N"}
       ]
    },
    {
@@ -40,8 +40,8 @@
       "ru": "глаза, которые видят",
       "id": 3,
       "parses": [
-         {"pos": 1, "text": "көрөр", "type": "lowercase", "fst": "voc", "root": "көр", "affixes": ["+V", "+PART_PRES"]},
-         {"pos": 2, "text": "харах", "type": "lowercase", "fst": "voc", "root": "харах", "affixes": ["+N"]}
+         {"pos": 1, "text": "көрөр", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+PART_PRES"},
+         {"pos": 2, "text": "харах", "type": "lowercase", "fst": "voc", "root": "харах+N"}
       ]
    },
    {
@@ -55,8 +55,8 @@
       "ru": "уши, которые слышат",
       "id": 4,
       "parses": [
-         {"pos": 1, "text": "истэр", "type": "lowercase", "fst": "voc", "root": "иһит", "affixes": ["+V", "+PART_PRES"]},
-         {"pos": 2, "text": "кулгаах", "type": "lowercase", "fst": "voc", "root": "кулгаах", "affixes": ["+N"]}
+         {"pos": 1, "text": "истэр", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PART_PRES"},
+         {"pos": 2, "text": "кулгаах", "type": "lowercase", "fst": "voc", "root": "кулгаах+N"}
       ]
    },
    {
@@ -70,8 +70,8 @@
       "ru": "вода, которую он пьет",
       "id": 5,
       "parses": [
-         {"pos": 1, "text": "иһэр", "type": "lowercase", "fst": "voc", "root": "ис", "affixes": ["+V", "+PART_PRES"]},
-         {"pos": 2, "text": "уута", "type": "lowercase", "fst": "voc", "root": "уу", "affixes": ["+N", "+POSS.3SG"]}
+         {"pos": 1, "text": "иһэр", "type": "lowercase", "fst": "voc", "root": "ис+V", "affixes": "+PART_PRES"},
+         {"pos": 2, "text": "уута", "type": "lowercase", "fst": "voc", "root": "уу+N", "affixes": "+POSS.3SG"}
       ]
    },
    {
@@ -85,9 +85,9 @@
       "ru": "он пьет воду",
       "id": 6,
       "parses": [
-         {"pos": 1, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини", "affixes": ["+Pron"]},
-         {"pos": 2, "text": "уу", "type": "lowercase", "fst": "voc", "root": "уу", "affixes": ["+N"]},
-         {"pos": 3, "text": "иһэр", "type": "lowercase", "fst": "voc", "root": "ис", "affixes": ["+V", "+PART_PRES"]}
+         {"pos": 1, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини+Pron"},
+         {"pos": 2, "text": "уу", "type": "lowercase", "fst": "voc", "root": "уу+N"},
+         {"pos": 3, "text": "иһэр", "type": "lowercase", "fst": "voc", "root": "ис+V", "affixes": "+PART_PRES"}
       ]
    },
    {
@@ -101,9 +101,9 @@
       "ru": "он пьет воду",
       "id": 7,
       "parses": [
-         {"pos": 1, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини", "affixes": ["+Pron"]},
-         {"pos": 2, "text": "ууну", "type": "lowercase", "fst": "voc", "root": "уу", "affixes": ["+N", "+ACC"]},
-         {"pos": 3, "text": "иһэр", "type": "lowercase", "fst": "voc", "root": "ис", "affixes": ["+V", "+PART_PRES"]}
+         {"pos": 1, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини+Pron"},
+         {"pos": 2, "text": "ууну", "type": "lowercase", "fst": "voc", "root": "уу+N", "affixes": "+ACC"},
+         {"pos": 3, "text": "иһэр", "type": "lowercase", "fst": "voc", "root": "ис+V", "affixes": "+PART_PRES"}
       ]
    },
    {
@@ -117,8 +117,8 @@
       "ru": "пальто, которое он носит",
       "id": 8,
       "parses": [
-         {"pos": 1, "text": "көтөр", "type": "lowercase", "fst": "voc", "root": "көт", "affixes": ["+V", "+PART_PRES"]},
-         {"pos": 2, "text": "соно", "type": "lowercase", "fst": "voc", "root": "сон", "affixes": ["+N", "+POSS.3SG"]}
+         {"pos": 1, "text": "көтөр", "type": "lowercase", "fst": "voc", "root": "көт+V", "affixes": "+PART_PRES"},
+         {"pos": 2, "text": "соно", "type": "lowercase", "fst": "voc", "root": "сон+N", "affixes": "+POSS.3SG"}
       ]
    },
    {
@@ -132,9 +132,9 @@
       "ru": "он носит пальто",
       "id": 9,
       "parses": [
-         {"pos": 1, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини", "affixes": ["+Pron"]},
-         {"pos": 2, "text": "сон", "type": "lowercase", "fst": "voc", "root": "сон", "affixes": ["+N"]},
-         {"pos": 3, "text": "көтөр", "type": "lowercase", "fst": "voc", "root": "көт", "affixes": ["+V", "+PART_PRES"]}
+         {"pos": 1, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини+Pron"},
+         {"pos": 2, "text": "сон", "type": "lowercase", "fst": "voc", "root": "сон+N"},
+         {"pos": 3, "text": "көтөр", "type": "lowercase", "fst": "voc", "root": "көт+V", "affixes": "+PART_PRES"}
       ]
    },
    {
@@ -148,11 +148,11 @@
       "ru": "он носит пальто",
       "id": 10,
       "parses": [
-         {"pos": 1, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини", "affixes": ["+Pron"]},
-         {"pos": 2, "text": "сону", "type": "lowercase", "fst": "voc", "root": "сон", "affixes": ["+N", "+ACC"]},
-         {"pos": 3, "text": "көтөр", "type": "lowercase", "fst": "voc", "root": "көт", "affixes": ["+V", "+PART_PRES"]}
+         {"pos": 1, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини+Pron"},
+         {"pos": 2, "text": "сону", "type": "lowercase", "fst": "voc", "root": "сон+N", "affixes": "+ACC"},
+         {"pos": 3, "text": "көтөр", "type": "lowercase", "fst": "voc", "root": "көт+V", "affixes": "+PART_PRES"}
       ]
-   },    
+   },   
    {
       "source": "Попова, Н. И. Залоги в якутских причастиях / Н. И. Попова // Советская тюркология. — 1983. — N 5, сентябрь-октябрь. — С. 73-76.",
       "page": 74,
@@ -164,9 +164,9 @@
       "ru": "жизнь, которой человек не позавидует",
       "id": 11,
       "parses": [
-         {"pos": 1, "text": "киһи", "type": "lowercase", "fst": "voc", "root": "киһи", "affixes": ["+N"]},
-         {"pos": 2, "text": "ымсыырбат", "type": "lowercase", "fst": "voc", "root": "ымсыы", "affixes": ["+N", "+VRBLZ#4", "+NEG", "+PART_PRES"]},
-         {"pos": 3, "text": "олоҕо", "type": "lowercase", "fst": "voc", "root": "олох", "affixes": ["+N", "+POSS.3SG"]}
+         {"pos": 1, "text": "киһи", "type": "lowercase", "fst": "voc", "root": "киһи+N"},
+         {"pos": 2, "text": "ымсыырбат", "type": "lowercase", "fst": "voc", "root": "ымсыы+N", "affixes": "+VRBLZ#4+NEG+PART_PRES"},
+         {"pos": 3, "text": "олоҕо", "type": "lowercase", "fst": "voc", "root": "олох+N", "affixes": "+POSS.3SG"}
       ]
    },
    {
@@ -180,10 +180,10 @@
       "ru": "человек, не позавидует этой жизни",
       "id": 12,
       "parses": [
-         {"pos": 1, "text": "киһи", "type": "lowercase", "fst": "voc", "root": "киһи", "affixes": ["+N"]},
-         {"pos": 2, "text": "бу", "type": "lowercase", "fst": "voc", "root": "бу", "affixes": ["+Pron"]},
-         {"pos": 3, "text": "олоххо", "type": "lowercase", "fst": "voc", "root": "олох", "affixes": ["+N", "+DAT"]},
-         {"pos": 4, "text": "ымсыырбат", "type": "lowercase", "fst": "voc", "root": "ымсыы", "affixes": ["+N", "+VRBLZ#4", "+NEG", "+PART_PRES"]}
+         {"pos": 1, "text": "киһи", "type": "lowercase", "fst": "voc", "root": "киһи+N"},
+         {"pos": 2, "text": "бу", "type": "lowercase", "fst": "voc", "root": "бу+Pron"},
+         {"pos": 3, "text": "олоххо", "type": "lowercase", "fst": "voc", "root": "олох+N", "affixes": "+DAT"},
+         {"pos": 4, "text": "ымсыырбат", "type": "lowercase", "fst": "voc", "root": "ымсыы+N", "affixes": "+VRBLZ#4+NEG+PART_PRES"}
       ]
    },
    {
@@ -197,9 +197,9 @@
       "ru": "чорон, из которого пьют кумыс",
       "id": 13,
       "parses": [
-         {"pos": 1, "text": "кымыс", "type": "lowercase", "fst": "voc", "root": "кымыс", "affixes": ["+N"]},
-         {"pos": 2, "text": "иһэр", "type": "lowercase", "fst": "voc", "root": "ис", "affixes": ["+V", "+PART_PRES"]},
-         {"pos": 3, "text": "чороон", "type": "lowercase", "fst": "voc", "root": "чороон", "affixes": ["+N"]}
+         {"pos": 1, "text": "кымыс", "type": "lowercase", "fst": "voc", "root": "кымыс+N"},
+         {"pos": 2, "text": "иһэр", "type": "lowercase", "fst": "voc", "root": "ис+V", "affixes": "+PART_PRES"},
+         {"pos": 3, "text": "чороон", "type": "lowercase", "fst": "voc", "root": "чороон+N"}
       ]
    },
    {
@@ -213,10 +213,10 @@
       "ru": "кумыс пьют из этого чорона",
       "id": 14,
       "parses": [
-         {"pos": 1, "text": "кымыһы", "type": "lowercase", "fst": "voc", "root": "кымыс", "affixes": ["+N", "+ACC"]},
-         {"pos": 2, "text": "бу", "type": "lowercase", "fst": "voc", "root": "бу", "affixes": ["+Pron"]},
-         {"pos": 3, "text": "чороонтон", "type": "lowercase", "fst": "voc", "root": "чороон", "affixes": ["+N", "+ABL"]},
-         {"pos": 4, "text": "иһэллэр", "type": "lowercase", "fst": "voc", "root": "ис", "affixes": ["+V", "+PART_PRES", "+PL"]}
+         {"pos": 1, "text": "кымыһы", "type": "lowercase", "fst": "voc", "root": "кымыс+N", "affixes": "+ACC"},
+         {"pos": 2, "text": "бу", "type": "lowercase", "fst": "voc", "root": "бу+Pron"},
+         {"pos": 3, "text": "чороонтон", "type": "lowercase", "fst": "voc", "root": "чороон+N", "affixes": "+ABL"},
+         {"pos": 4, "text": "иһэллэр", "type": "lowercase", "fst": "voc", "root": "ис+V", "affixes": "+PART_PRES+PL"}
       ]
    },
    {
@@ -230,8 +230,8 @@
       "ru": "дверь, в которую он вошел",
       "id": 15,
       "parses": [
-         {"pos": 1, "text": "киирбит", "type": "lowercase", "fst": "voc", "root": "киир", "affixes": ["+V", "+PART_PAST"]},
-         {"pos": 2, "text": "халҕана", "type": "lowercase", "fst": "voc", "root": "халҕан", "affixes": ["+N", "+POSS.3SG"]}
+         {"pos": 1, "text": "киирбит", "type": "lowercase", "fst": "voc", "root": "киир+V", "affixes": "+PART_PAST"},
+         {"pos": 2, "text": "халҕана", "type": "lowercase", "fst": "voc", "root": "халҕан+N", "affixes": "+POSS.3SG"}
       ]
    },
    {
@@ -245,10 +245,10 @@
       "ru": "он вошел в эту дверь",
       "id": 16,
       "parses": [
-         {"pos": 1, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини", "affixes": ["+Pron"]},
-         {"pos": 2, "text": "бу", "type": "lowercase", "fst": "voc", "root": "бу", "affixes": ["+Pron"]},
-         {"pos": 3, "text": "халҕанынан", "type": "lowercase", "fst": "voc", "root": "халҕан", "affixes": ["+N", "+INST"]},
-         {"pos": 4, "text": "киирбит", "type": "lowercase", "fst": "voc", "root": "киир", "affixes": ["+V", "+PART_PAST"]}
+         {"pos": 1, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини+Pron"},
+         {"pos": 2, "text": "бу", "type": "lowercase", "fst": "voc", "root": "бу+Pron"},
+         {"pos": 3, "text": "халҕанынан", "type": "lowercase", "fst": "voc", "root": "халҕан+N", "affixes": "+INST"},
+         {"pos": 4, "text": "киирбит", "type": "lowercase", "fst": "voc", "root": "киир+V", "affixes": "+PART_PAST"}
       ]
    },
    {
@@ -262,8 +262,8 @@
       "ru": "день, когда он умрет",
       "id": 17,
       "parses": [
-         {"pos": 1, "text": "өлөр", "type": "lowercase", "fst": "voc", "root": "өл", "affixes": ["+V", "+PART_PRES"]},
-         {"pos": 2, "text": "күнэ", "type": "lowercase", "fst": "voc", "root": "күн", "affixes": ["+N", "+POSS.3SG"]}
+         {"pos": 1, "text": "өлөр", "type": "lowercase", "fst": "voc", "root": "өл+V", "affixes": "+PART_PRES"},
+         {"pos": 2, "text": "күнэ", "type": "lowercase", "fst": "voc", "root": "күн+N", "affixes": "+POSS.3SG"}
       ]
    },
    {
@@ -277,9 +277,9 @@
       "ru": "год, когда он заканчивает школу",
       "id": 18,
       "parses": [
-         {"pos": 1, "text": "оскуоланы", "type": "lowercase", "fst": "voc", "root": "оскуола", "affixes": ["+N", "+ACC"]},
-         {"pos": 2, "text": "бүтэрэр", "type": "lowercase", "fst": "voc", "root": "бүт", "affixes": ["+V", "+CSTV", "+PART_PRES"]},
-         {"pos": 3, "text": "сыла", "type": "lowercase", "fst": "voc", "root": "сыл", "affixes": ["+N", "+POSS.3SG"]}
+         {"pos": 1, "text": "оскуоланы", "type": "lowercase", "fst": "voc", "root": "оскуола+N", "affixes": "+ACC"},
+         {"pos": 2, "text": "бүтэрэр", "type": "lowercase", "fst": "voc", "root": "бүт+V", "affixes": "+CSTV+PART_PRES"},
+         {"pos": 3, "text": "сыла", "type": "lowercase", "fst": "voc", "root": "сыл+N", "affixes": "+POSS.3SG"}
       ]
    },
    {
@@ -293,8 +293,8 @@
       "ru": "место, куда я отправляюсь",
       "id": 19,
       "parses": [
-         {"pos": 1, "text": "барар", "type": "lowercase", "fst": "voc", "root": "бар", "affixes": ["+V", "+PART_PRES"]},
-         {"pos": 2, "text": "сирим", "type": "lowercase", "fst": "voc", "root": "сир", "affixes": ["+N", "+POSS.1SG"]}
+         {"pos": 1, "text": "барар", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+PART_PRES"},
+         {"pos": 2, "text": "сирим", "type": "lowercase", "fst": "voc", "root": "сир+N", "affixes": "+POSS.1SG"}
       ]
    },
    {
@@ -308,9 +308,9 @@
       "ru": "человек, которого я вижу",
       "id": 21,
       "parses": [
-         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин", "affixes": ["+Pron"]},
-         {"pos": 2, "text": "көрөр", "type": "lowercase", "fst": "voc", "root": "көр", "affixes": ["+V", "+PART_PRES"]},
-         {"pos": 3, "text": "киһим", "type": "lowercase", "fst": "voc", "root": "киһи", "affixes": ["+N", "+POSS.1SG"]}
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "көрөр", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+PART_PRES"},
+         {"pos": 3, "text": "киһим", "type": "lowercase", "fst": "voc", "root": "киһи+N", "affixes": "+POSS.1SG"}
       ]
    },
    {
@@ -324,9 +324,9 @@
       "ru": "дом, где я родился",
       "id": 22,
       "parses": [
-         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин", "affixes": ["+Pron"]},
-         {"pos": 2, "text": "олорор", "type": "lowercase", "fst": "voc", "root": "олор", "affixes": ["+V", "+PART_PRES"]},
-         {"pos": 3, "text": "дьиэм", "type": "lowercase", "fst": "voc", "root": "дьиэ", "affixes": ["+N", "+POSS.1SG"]}
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "олорор", "type": "lowercase", "fst": "voc", "root": "олор+V", "affixes": "+PART_PRES"},
+         {"pos": 3, "text": "дьиэм", "type": "lowercase", "fst": "voc", "root": "дьиэ+N", "affixes": "+POSS.1SG"}
       ]
    },
    {
@@ -340,9 +340,9 @@
       "ru": "год, когда я родился",
       "id": 23,
       "parses": [
-         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин", "affixes": ["+Pron"]},
-         {"pos": 2, "text": "төрөөбүт", "type": "lowercase", "fst": "voc", "root": "төрөө", "affixes": ["+V", "+PART_PAST"]},
-         {"pos": 3, "text": "сылым", "type": "lowercase", "fst": "voc", "root": "сыл", "affixes": ["+N", "+POSS.1SG"]}
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "төрөөбүт", "type": "lowercase", "fst": "voc", "root": "төрөө+V", "affixes": "+PART_PAST"},
+         {"pos": 3, "text": "сылым", "type": "lowercase", "fst": "voc", "root": "сыл+N", "affixes": "+POSS.1SG"}
       ]
    },
    {
@@ -356,27 +356,9 @@
       "ru": "Это место, где рыбу не ловят",
       "id": 25,
       "parses": [
-         {"pos": 1, "text": "Итиннэ", "type": "title", "fst": "voc", "root": "ити", "affixes": ["+Pron", "+LOC"]},
-         {"pos": 2, "text": "балыктаммат", "type": "lowercase", "fst": "voc", "root": "балык", "affixes": ["+N", "+VRBLZ#1", "+REFL/PASS", "+NEG", "+PART_PRES"]},
-         {"pos": 3, "text": "сир", "type": "lowercase", "fst": "voc", "root": "сир", "affixes": ["+N"]}
-      ]
-   },
-   {
-      "source": "Попова, Н. И. Залоги в якутских причастиях / Н. И. Попова // Советская тюркология. — 1983. — N 5, сентябрь-октябрь. — С. 73-76.",
-      "page": 75,
-      "chapter": "Залоги в якутских причастиях",
-      "topic": "Залоги в якутских причастиях",
-      "section": 1,
-      "notes": "Наряду с этим в якутском языке, как и в других тюркских языках, существует способ грамматикализованного устранения неопределенности лица, связывающий собственно страдательное значение в причастии с показателем страдательного залога. Это — способ описательного выражения действующего лица, образуемый при помощи орудного падежа имени существительного, обозначающего субъект действия.",
-      "sah": "Сирэйэ бүтүннүү туунэн буруллубут кини",
-      "ru": "Человек, лицо которого сплошь покрыто шерстью",
-      "id": 27,
-      "parses": [
-         {"pos": 1, "text": "Сирэйэ", "type": "title", "fst": "voc", "root": "сирэй", "affixes": ["+N", "+POSS.3SG"]},
-         {"pos": 2, "text": "бүтүннүү", "type": "lowercase", "fst": "voc", "root": "бүтүн", "affixes": ["+Adj", "+ADVZ#6"]},
-         {"pos": 3, "text": "туунэн", "type": "lowercase", "fst": "aff", "root": "туунэн", "affixes": ["+N"]},
-         {"pos": 4, "text": "буруллубут", "type": "lowercase", "fst": "voc", "root": "буруй", "affixes": ["+V", "+PASS", "+PART_PAST"]},
-         {"pos": 5, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини", "affixes": ["+Pron"]}
+         {"pos": 1, "text": "Итиннэ", "type": "title", "fst": "voc", "root": "ити+Pron", "affixes": "+LOC"},
+         {"pos": 2, "text": "балыктаммат", "type": "lowercase", "fst": "voc", "root": "балык+N", "affixes": "+VRBLZ#1+REFL/PASS+NEG+PART_PRES"},
+         {"pos": 3, "text": "сир", "type": "lowercase", "fst": "voc", "root": "сир+N"}
       ]
    },
    {
@@ -390,9 +372,25 @@
       "ru": "машина, вспахавшая поле",
       "id": 29,
       "parses": [
-         {"pos": 1, "text": "сири", "type": "lowercase", "fst": "voc", "root": "сир", "affixes": ["+N", "+ACC"]},
-         {"pos": 2, "text": "тиэрбит", "type": "lowercase", "fst": "voc", "root": "тиэр", "affixes": ["+V", "+PART_PAST"]},
-         {"pos": 3, "text": "массыына", "type": "lowercase", "fst": "voc", "root": "массыына", "affixes": ["+N"]}
+         {"pos": 1, "text": "сири", "type": "lowercase", "fst": "voc", "root": "сир+N", "affixes": "+ACC"},
+         {"pos": 2, "text": "тиэрбит", "type": "lowercase", "fst": "voc", "root": "тиэр+V", "affixes": "+PART_PAST"},
+         {"pos": 3, "text": "массыына", "type": "lowercase", "fst": "voc", "root": "массыына+N"}
+      ]
+   },
+   {
+      "source": "Попова, Н. И. Залоги в якутских причастиях / Н. И. Попова // Советская тюркология. — 1983. — N 5, сентябрь-октябрь. — С. 73-76.",
+      "page": 75,
+      "chapter": "Залоги в якутских причастиях",
+      "topic": "Залоги в якутских причастиях",
+      "section": 1,
+      "notes": "Данная конструкция употребляется только в тех случаях, когда определяемое обозначает объект действия, выраженного причастной формой. Следовательно, данный способ служит выражению субъекта действия при страдательном залоге причастия, противопоставляя активные и пассивные определительные обороты: б) обороты, у которых определяемое является объектом действия, выраженного причастием в страдательном залоге.",
+      "sah": "массыынанан тиэриллибит сир",
+      "ru": "земля, вспаханная машиной",
+      "id": 30,
+      "parses": [
+         {"pos": 1, "text": "массыынанан", "type": "lowercase", "fst": "voc", "root": "массыына+N", "affixes": "+INST"},
+         {"pos": 2, "text": "тиэриллибит", "type": "lowercase", "fst": "voc", "root": "тиэрий+V", "affixes": "+PASS+PART_PAST"},
+         {"pos": 3, "text": "сир", "type": "lowercase", "fst": "voc", "root": "сир+N"}
       ]
    }
 ]

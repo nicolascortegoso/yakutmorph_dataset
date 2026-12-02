@@ -92,6 +92,7 @@
 | 021 | Наклонение обычно совершаемого действия | 2 |
 | 021 | Сослагательное наклонение | 10 |
 | 021 | Предположительное наклонение | 2 |
+| 022 | Залоги в якутских причастиях | 30 |
 | 023 | Relexification in ordinary contact-induced change | 8 |
 | 024 | Introduction | 4 |
 | 024 | Decomposing lexical categories in Sakha | 16 |

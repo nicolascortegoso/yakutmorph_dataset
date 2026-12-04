@@ -2,44 +2,44 @@
 
 [To main README](../README.md)
 
-Total affixes: 81370
+Total affixes: 81445
 
 Total unique affixes: 189
 
 | affix | frequency |
 |:---|:---|
-| PART_PRES | 6757 |
-| POSS.3SG | 5323 |
-| CONV#1 | 5195 |
-| PL | 4083 |
+| PART_PRES | 6758 |
+| POSS.3SG | 5325 |
+| CONV#1 | 5198 |
+| PL | 4084 |
 | PART_PAST | 3776 |
-| DAT | 3628 |
-| ACC | 3475 |
+| DAT | 3633 |
+| ACC | 3481 |
 | CONV#2 | 3065 |
-| PART_FUT | 2926 |
+| PART_FUT | 2930 |
 | PST.3SG | 2804 |
 | POSS.3SG.ACC | 2491 |
-| VRBLZ#1 | 2463 |
-| NEG | 2157 |
+| VRBLZ#1 | 2467 |
+| NEG | 2167 |
 | ADJZ#1 | 1880 |
 | POSS.1SG | 1590 |
-| RECP | 1503 |
+| RECP | 1507 |
 | CONV_COND#2 | 1280 |
 | POSS.3SG.DAT | 1244 |
 | CSTV | 1075 |
-| ABL | 977 |
+| ABL | 979 |
 | REFL/PASS | 904 |
 | 1SG | 881 |
 | CAUS | 878 |
 | INST | 842 |
 | NMLZ#2 | 794 |
-| PASS | 729 |
+| PASS | 730 |
 | INT | 679 |
 | 2SG | 664 |
 | POSS.3SG.INST | 635 |
 | PST.1SG | 624 |
 | POSS.2SG | 603 |
-| ADVZ#5 | 596 |
+| ADVZ#5 | 598 |
 | PST.3PL | 592 |
 | POSS.1PL | 568 |
 | VRBLZ#4 | 480 |
@@ -55,7 +55,7 @@ Total unique affixes: 189
 | NMLZ#6 | 301 |
 | CONV#5 | 300 |
 | NMLZ#1 | 299 |
-| VRBLZ#2 | 293 |
+| VRBLZ#2 | 294 |
 | POSS.3SG.PRTV | 268 |
 | HAB#1 | 266 |
 | DEF | 264 |
@@ -65,16 +65,16 @@ Total unique affixes: 189
 | ADJZ#4 | 233 |
 | IMP#1.2PL | 229 |
 | ADVZ#6 | 216 |
-| POSS.2SG.ACC | 212 |
+| POSS.2SG.ACC | 213 |
 | POSS.1SG.DAT | 196 |
 | DEF#2 | 194 |
+| PRTV | 190 |
 | PST.1PL | 188 |
-| PRTV | 171 |
 | POSS.2PL | 170 |
 | PST.2SG | 166 |
 | 2PL | 157 |
+| IMP#1.3SG | 147 |
 | COMIT | 143 |
-| IMP#1.3SG | 141 |
 | ORD | 138 |
 | POSS.3PL.ACC | 122 |
 | COLL | 120 |
@@ -92,8 +92,8 @@ Total unique affixes: 189
 | POSS.2SG.DAT | 84 |
 | POSS.1SG.PRTV | 84 |
 | COMP | 83 |
+| IMP#2.2SG | 80 |
 | ACCE#1 | 80 |
-| IMP#2.2SG | 79 |
 | VRBLZ#7 | 79 |
 | APPR#1 | 77 |
 | POSS.2SG.PRTV | 75 |
@@ -132,7 +132,7 @@ Total unique affixes: 189
 | VRBLZ#8 | 33 |
 | IMP#1.1PL | 32 |
 | NMLZ#7 | 31 |
-| IMP#1.3PL | 29 |
+| IMP#1.3PL | 30 |
 | POSS.3PL.INST | 29 |
 | ITER#2 | 28 |
 | POSS.1PL.PRTV | 28 |
@@ -151,9 +151,9 @@ Total unique affixes: 189
 | ADJZ#17 | 17 |
 | ITER#6 | 17 |
 | POSS.3SG.COMIT | 16 |
+| POSS.2PL.PRTV | 16 |
 | CONV#3a | 16 |
 | VRBLZ#10 | 16 |
-| POSS.2PL.PRTV | 15 |
 | POSS.3SG.COMP | 15 |
 | AFFIR#2 | 15 |
 | AUG#2 | 13 |

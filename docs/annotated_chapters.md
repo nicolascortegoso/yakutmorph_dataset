@@ -118,4 +118,5 @@
 | 033 | Модель каузации начала существования | 31 |
 | 034 | Модальные формы причастий на *-ыах* и *-ыа* | 62 |
 | 035 | Degrees of Nominalization: Clause-like constituents in Sakha | 109 |
+| 036 | Partitive case in Sakha | 32 |
 | 102 | sah_yktdt-ud-test.conllu | 299 |

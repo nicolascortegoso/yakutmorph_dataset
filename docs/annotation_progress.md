@@ -38,5 +38,6 @@
 | 032 | Passive voice | 49 | 38 | 77.55% | Tan, Tamisha & Kühlert (2020), in the Proceedings of the Workshop on Turkic and Languages in Contact with Turkic 5. 140–154. |
 | 033 | Existential constructions | 31 | 31 | 100.00% | Сивцева Н.А. (2024). Бытийные конструкции в якутском языке: модель каузации начала существования, Филология: научные исследования №1, DOI 10.7256/2454-0749.2024.1.69520. |
 | 034 | Modal form participles | 62 | 60 | 96.77% | Филиппов Г.Г. Модальные формы причастий на *-ыах* и *-ыа* в якутском языке. Вестник СВФУ, № 4(48) 2015. |
+| 035 | Nominalization | 109 | 109 | 100.00% | Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193. |
 | 102 | Dataset from Universal Dependencies | 299 | 299 | 100.00% | Merzhevich, Tatiana; Gerardi, Fabrício Ferraz (2021). UD_Yakut-YKTDT, Universal Dependencies treebank. CC BY-SA 4.0. https://github.com/UniversalDependencies/UD_Yakut-YKTDT (commit 05dd5ff, 2023-04-30). |
-|  | TOTAL | 22078 | 19172 | 86.84% |  |
+|  | TOTAL | 22187 | 19281 | 86.90% |  |

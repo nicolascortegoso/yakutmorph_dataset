@@ -2,55 +2,55 @@
 
 [To main README](../README.md)
 
-Total affixes: 80881
+Total affixes: 81370
 
 Total unique affixes: 189
 
 | affix | frequency |
 |:---|:---|
-| PART_PRES | 6702 |
-| POSS.3SG | 5285 |
-| CONV#1 | 5171 |
-| PL | 4081 |
-| PART_PAST | 3749 |
-| DAT | 3608 |
-| ACC | 3421 |
-| CONV#2 | 3061 |
-| PART_FUT | 2917 |
-| PST.3SG | 2767 |
-| POSS.3SG.ACC | 2468 |
-| VRBLZ#1 | 2443 |
-| NEG | 2151 |
+| PART_PRES | 6757 |
+| POSS.3SG | 5323 |
+| CONV#1 | 5195 |
+| PL | 4083 |
+| PART_PAST | 3776 |
+| DAT | 3628 |
+| ACC | 3475 |
+| CONV#2 | 3065 |
+| PART_FUT | 2926 |
+| PST.3SG | 2804 |
+| POSS.3SG.ACC | 2491 |
+| VRBLZ#1 | 2463 |
+| NEG | 2157 |
 | ADJZ#1 | 1880 |
-| POSS.1SG | 1580 |
-| RECP | 1487 |
+| POSS.1SG | 1590 |
+| RECP | 1503 |
 | CONV_COND#2 | 1280 |
 | POSS.3SG.DAT | 1244 |
-| CSTV | 1053 |
-| ABL | 974 |
-| REFL/PASS | 896 |
-| 1SG | 876 |
-| CAUS | 875 |
+| CSTV | 1075 |
+| ABL | 977 |
+| REFL/PASS | 904 |
+| 1SG | 881 |
+| CAUS | 878 |
 | INST | 842 |
-| NMLZ#2 | 765 |
-| PASS | 727 |
+| NMLZ#2 | 794 |
+| PASS | 729 |
 | INT | 679 |
-| 2SG | 662 |
-| POSS.3SG.INST | 634 |
+| 2SG | 664 |
+| POSS.3SG.INST | 635 |
+| PST.1SG | 624 |
 | POSS.2SG | 603 |
-| PST.1SG | 598 |
 | ADVZ#5 | 596 |
 | PST.3PL | 592 |
 | POSS.1PL | 568 |
-| VRBLZ#4 | 473 |
+| VRBLZ#4 | 480 |
 | 1PL | 393 |
 | POSS.3SG.ABL | 383 |
-| VRBLZ#3 | 381 |
+| VRBLZ#3 | 382 |
 | ADJZ#16 | 370 |
 | CONV_COND#1 | 366 |
 | REFL | 363 |
+| POSS.1SG.ACC | 361 |
 | LOC | 355 |
-| POSS.1SG.ACC | 348 |
 | NMLZ#5 | 323 |
 | NMLZ#6 | 301 |
 | CONV#5 | 300 |
@@ -70,8 +70,8 @@ Total unique affixes: 189
 | DEF#2 | 194 |
 | PST.1PL | 188 |
 | PRTV | 171 |
+| POSS.2PL | 170 |
 | PST.2SG | 166 |
-| POSS.2PL | 164 |
 | 2PL | 157 |
 | COMIT | 143 |
 | IMP#1.3SG | 141 |
@@ -112,12 +112,12 @@ Total unique affixes: 189
 | IMP#1.1SG | 60 |
 | POSS.1SG.ABL | 59 |
 | ADVZ#10 | 59 |
+| POSS.2PL.ACC | 59 |
 | NMLZ#3 | 57 |
 | POSS.1PL.DAT | 56 |
-| PST.2PL | 55 |
+| PST.2PL | 56 |
 | VRBLZ#12 | 53 |
-| NMLZ#8 | 50 |
-| POSS.2PL.ACC | 50 |
+| NMLZ#8 | 53 |
 | ADJZ#5 | 47 |
 | FREC#7 | 47 |
 | SUDD#2 | 47 |
@@ -129,9 +129,9 @@ Total unique affixes: 189
 | DIM#4 | 36 |
 | POSS.1SG.INST | 35 |
 | POSS.2SG.INST | 33 |
+| VRBLZ#8 | 33 |
 | IMP#1.1PL | 32 |
 | NMLZ#7 | 31 |
-| VRBLZ#8 | 31 |
 | IMP#1.3PL | 29 |
 | POSS.3PL.INST | 29 |
 | ITER#2 | 28 |
@@ -141,8 +141,8 @@ Total unique affixes: 189
 | POSS.2PL.DAT | 23 |
 | ADJZ#9 | 23 |
 | DIM#1 | 23 |
+| POSS.2SG.ABL | 23 |
 | POSS.3PL.ABL | 22 |
-| POSS.2SG.ABL | 22 |
 | AUG#1 | 22 |
 | ITER#4 | 20 |
 | DIM#3 | 19 |

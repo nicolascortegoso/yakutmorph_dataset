@@ -943,4 +943,12 @@
 | 034 | Предположительная модальность | 29 |
 | 034 | Формы на *-ыах быһыылаах*, *-ыах курдук быһыылаах* | 50 |
 | 034 | Пересказочная модальность | 25 |
+| 035 | Background of nominalization | 28 |
+| 035 | The external distribution of clauses/nominalizations | 260 |
+| 035 | External case marking | 63 |
+| 035 | Nominalizations without the highest agreement bearing head | 406 |
+| 035 | The nature of DP in event nominals, compared to HP in participle clauses | 504 |
+| 035 | Scrambling out of CPs and Participial clause but not Gerunds | 480 |
+| 035 | Extraction to form a relative clause: HP and DP versus CP | 342 |
+| 035 | Control of subjects and its effect on extraction | 336 |
 | 102 | General | 7 |

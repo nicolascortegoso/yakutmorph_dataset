@@ -1,0 +1,110 @@
+[
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 11,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "External case marking",
+        "section": "15a",
+        "reference": "4-11-08, vs NV:367",
+        "notes": "Once again, “NP” in this rule is technically to be understood as “constituent that bears a referential index”. So participial phrases and gerunds naturally count, but finite CPs do not. Suppose then that a clause-like constituent is the innermost argument of a verb like ‘promise’ or ‘cause X to believe’. According to (14), if the clause-like argument is a participial phrase or a gerund, it should trigger dative assignment on the other internal argument, whereas if it is a finite CP it should not. (15) shows that this prediction is correct.",
+        "sah": "Саргы Кэскилгэ Айсен кэлэрин эрэннэрдэ.",
+        "en": "Sargy promised Keskil that Aisen will come.",
+        "tags": "Sargy Keskil-DAT Aisen come-AOR-3sP.ACC promise-PAST (Ptpl clause)",
+        "id": 1,
+        "parses": [
+            {"pos": 1, "text": "Саргы", "type": "title", "fst": "voc", "root": "саргы+N"},
+            {"pos": 2, "text": "Кэскилгэ", "type": "title", "fst": "voc", "root": "кэскил+N", "affixes": "+DAT"},
+            {"pos": 3, "text": "Айсен", "type": "title", "fst": "voc", "root": "айсен+N"},
+            {"pos": 4, "text": "кэлэрин", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+PART_PRES+POSS.3SG.ACC"},
+            {"pos": 5, "text": "эрэннэрдэ", "type": "lowercase", "fst": "voc", "root": "эрэн+V", "affixes": "+CSTV+PST.3SG"},
+            {"pos": 6, "text": ".", "type": "period", "fst": null}
+        ]
+    },
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 11,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "External case marking",
+        "section": "15a",
+        "reference": "4-11-08, vs NV:367",
+        "notes": "Once again, “NP” in this rule is technically to be understood as “constituent that bears a referential index”. So participial phrases and gerunds naturally count, but finite CPs do not. Suppose then that a clause-like constituent is the innermost argument of a verb like ‘promise’ or ‘cause X to believe’. According to (14), if the clause-like argument is a participial phrase or a gerund, it should trigger dative assignment on the other internal argument, whereas if it is a finite CP it should not. (15) shows that this prediction is correct.",
+        "sah": "Саргы Кэскили Айсен кэлэрин эрэннэрдэ.",
+        "en": "Sargy promised Keskil that Aisen will come.",
+        "tags": "Sargy Keskil-*ACC Aisen come-AOR-3sP.ACC promise-PAST (Ptpl clause)",
+        "skip": "true",
+        "id": 2,
+        "parses": [
+            {"pos": 1, "text": "Саргы", "type": "title", "fst": "voc", "root": "саргы+N"},
+            {"pos": 2, "text": "Кэскили", "type": "title", "fst": "voc", "root": "кэскил+N", "affixes": "+ACC"},
+            {"pos": 3, "text": "Айсен", "type": "title", "fst": "voc", "root": "айсен+N"},
+            {"pos": 4, "text": "кэлэрин", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+PART_PRES+POSS.3SG.ACC"},
+            {"pos": 5, "text": "эрэннэрдэ", "type": "lowercase", "fst": "voc", "root": "эрэн+V", "affixes": "+CSTV+PST.3SG"},
+            {"pos": 6, "text": ".", "type": "period", "fst": null}
+        ]
+    },
+    {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 11,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "External case marking",
+      "section": "15b",
+      "reference": "4-11-08",
+      "notes": "",
+      "sah": "Саргы Кэскилгэ Айсен кэлиитин эрэннэрдэ.",
+      "en": "Sargy promised Keskil that Aisen will come.",
+      "tags": "Sargy Keskil-DAT Aisen come-GER-3sP.ACC promise-PAST (Gerund)",
+      "id": 3,
+      "parses": [
+         {"pos": 1, "text": "Саргы", "type": "title", "fst": "voc", "root": "саргы+N"},
+         {"pos": 2, "text": "Кэскилгэ", "type": "title", "fst": "voc", "root": "кэскил+N", "affixes": "+DAT"},
+         {"pos": 3, "text": "Айсен", "type": "title", "fst": "voc", "root": "айсен+N"},
+         {"pos": 4, "text": "кэлиитин", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+NMLZ#2+POSS.3SG.ACC"},
+         {"pos": 5, "text": "эрэннэрдэ", "type": "lowercase", "fst": "voc", "root": "эрэн+V", "affixes": "+CSTV+PST.3SG"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+        ]
+    },
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 11,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "External case marking",
+        "section": "15b",
+        "reference": "4-11-08",
+        "notes": "",
+        "sah": "Саргы Кэскили Айсен кэлиитин эрэннэрдэ.",
+        "en": "Sargy promised Keskil that Aisen will come.",
+        "tags": "Sargy Keskil-*ACC Aisen come-GER-3sP.ACC promise-PAST (Gerund)",
+        "skip": "true",
+        "id": 4,
+        "parses": [
+            {"pos": 1, "text": "Саргы", "type": "title", "fst": "voc", "root": "саргы+N"},
+            {"pos": 2, "text": "Кэскили", "type": "title", "fst": "voc", "root": "кэскил+N", "affixes": "+ACC"},
+            {"pos": 3, "text": "Айсен", "type": "title", "fst": "voc", "root": "айсен+N"},
+            {"pos": 4, "text": "кэлиитин", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+NMLZ#2+POSS.3SG.ACC"},
+            {"pos": 5, "text": "эрэннэрдэ", "type": "lowercase", "fst": "voc", "root": "эрэн+V", "affixes": "+CSTV+PST.3SG"},
+            {"pos": 6, "text": ".", "type": "period", "fst": null}
+        ]
+    },
+    {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 11,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "External case marking",
+      "section": "15c",
+      "reference": "",
+      "notes": "NV:367",
+      "sah": "Саргы Кэскили Айсен кэллэ диэн эрэннэрдэ.",
+      "en": "Sargy promised Keskil that Aisen will come.",
+      "tags": "Sargy Keskil-ACC Aisen come-FUT.3sS that promise-PAST",
+      "id": 5,
+      "parses": [
+         {"pos": 1, "text": "Саргы", "type": "title", "fst": "voc", "root": "саргы+N"},
+         {"pos": 2, "text": "Кэскили", "type": "title", "fst": "voc", "root": "кэскил+N", "affixes": "+ACC"},
+         {"pos": 3, "text": "Айсен", "type": "title", "fst": "voc", "root": "айсен+N"},
+         {"pos": 4, "text": "кэллэ", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+PST.3SG"},
+         {"pos": 5, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+         {"pos": 6, "text": "эрэннэрдэ", "type": "lowercase", "fst": "voc", "root": "эрэн+V", "affixes": "+CSTV+PST.3SG"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
+      ]
+   }    
+]

@@ -1,0 +1,39 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 13,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Nominalizations without the highest agreement bearing head",
+      "section": "18a",
+      "reference": "",
+      "notes": "The distribution of bare participle phrases is thus markedly different from the distribution of participle phrases that bear possessive agreement: the former occur systematically in nonargument positions (pace note 6); the latter systematically in argument positions. (18) further underlines this difference, by showing that participle phrases bearing possessive agreement are ungrammatical as relative clauses in Sakha (see also Kornfilt 2005, to appear on this fact).",
+      "sah": "ааҕаҕын кинигэ",
+      "en": "a book that you read",
+      "tags": "read-AOR-2sS book",
+      "skip": "yes",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "ааҕаҕын", "type": "lowercase", "fst": "voc", "root": "аах+V", "affixes": "+PART_PRES+2SG"},
+         {"pos": 2, "text": "кинигэ", "type": "lowercase", "fst": "voc", "root": "кинигэ+N"}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 13,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Nominalizations without the highest agreement bearing head",
+      "section": "18a",
+      "reference": "",
+      "notes": "The distribution of bare participle phrases is thus markedly different from the distribution of participle phrases that bear possessive agreement: the former occur systematically in nonargument positions (pace note 6); the latter systematically in argument positions. (18) further underlines this difference, by showing that participle phrases bearing possessive agreement are ungrammatical as relative clauses in Sakha (see also Kornfilt 2005, to appear on this fact).",
+      "sah": "Маша атыыласпыта ата",
+      "en": "the horse Masha bought",
+      "tags": "*Masha buy-PTPL-3sP horse-3sP",
+      "skip": "yes",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 2, "text": "атыыласпыта", "type": "lowercase", "fst": "voc", "root": "атыы+N", "affixes": "+VRBLZ#1+RECP+PART_PAST+POSS.3SG"},
+         {"pos": 3, "text": "ата", "type": "lowercase", "fst": "voc", "root": "ат+N", "affixes": "+POSS.3SG"}
+      ]
+   }    
+]

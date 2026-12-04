@@ -1,0 +1,63 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 34,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Control of subjects and its effect on extraction",
+      "section": "56a",
+      "reference": "",
+      "notes": "Since there is agreement with the embedded subject, and since Sakha is a pro-drop language, it is possible to think that the embedded subjects in (57) are pros that are “accidentally” coreferential with the matrix subject, not PROs in a syntactically special relationship of control. But there is clear evidence that something more than this is at work here. Surprisingly, in these structures that correspond to control complements in English, internal arguments can be extracted by relativization in Sakha. Thus, the examples in (56) are grammatical, in marked contrast to example (51c) in the previous section.",
+      "sah": "Мин миин буһарыахпын баҕарар киһим",
+      "en": "the person that I want to cook soup for",
+      "tags": "I -- soup cook-FUT-1sP.ACC want-AOR person-1sP",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "миин", "type": "lowercase", "fst": "voc", "root": "миин+N"},
+         {"pos": 3, "text": "буһарыахпын", "type": "lowercase", "fst": "voc", "root": "бус+V", "affixes": "+CSTV+PART_FUT+POSS.1SG.ACC"},
+         {"pos": 4, "text": "баҕарар", "type": "lowercase", "fst": "voc", "root": "баҕа+N", "affixes": "+VRBLZ#4+PART_PRES"},
+         {"pos": 5, "text": "киһим", "type": "lowercase", "fst": "voc", "root": "киһи+N", "affixes": "+POSS.1SG"}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 34,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Control of subjects and its effect on extraction",
+      "section": "56b",
+      "reference": "",
+      "notes": "Since there is agreement with the embedded subject, and since Sakha is a pro-drop language, it is possible to think that the embedded subjects in (57) are pros that are “accidentally” coreferential with the matrix subject, not PROs in a syntactically special relationship of control. But there is clear evidence that something more than this is at work here. Surprisingly, in these structures that correspond to control complements in English, internal arguments can be extracted by relativization in Sakha. Thus, the examples in (56) are grammatical, in marked contrast to example (51c) in the previous section.",
+      "sah": "Мин Мишаҕа буһарыахпын баҕарар мииним.",
+      "en": "the soup that I want to cook for Misha.",
+      "tags": "I Misha-DAT -- cook-FUT-1sP.ACC want-AOR soup-1sP",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "Мишаҕа", "type": "title", "fst": "aff", "root": "миша+N", "affixes": "+DAT"},
+         {"pos": 3, "text": "буһарыахпын", "type": "lowercase", "fst": "voc", "root": "бус+V", "affixes": "+CSTV+PART_FUT+POSS.1SG.ACC"},
+         {"pos": 4, "text": "баҕарар", "type": "lowercase", "fst": "voc", "root": "баҕа+N", "affixes": "+VRBLZ#4+PART_PRES"},
+         {"pos": 5, "text": "мииним", "type": "lowercase", "fst": "voc", "root": "миин+N", "affixes": "+POSS.1SG"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 34,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Control of subjects and its effect on extraction",
+      "section": "56c",
+      "reference": "",
+      "notes": "Since there is agreement with the embedded subject, and since Sakha is a pro-drop language, it is possible to think that the embedded subjects in (57) are pros that are “accidentally” coreferential with the matrix subject, not PROs in a syntactically special relationship of control. But there is clear evidence that something more than this is at work here. Surprisingly, in these structures that correspond to control complements in English, internal arguments can be extracted by relativization in Sakha. Thus, the examples in (56) are grammatical, in marked contrast to example (51c) in the previous section.",
+      "sah": "Маша ааҕарын астынар кинигэтэ.",
+      "en": "the/a book that Masha likes to read.",
+      "tags": "Masha -- read-AOR-3sP.ACC enjoy-AOR book-3sS",
+      "id": 3,
+      "parses": [
+         {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 2, "text": "ааҕарын", "type": "lowercase", "fst": "voc", "root": "аах+V", "affixes": "+PART_PRES+POSS.3SG.ACC"},
+         {"pos": 3, "text": "астынар", "type": "lowercase", "fst": "voc", "root": "астын+V", "affixes": "+PART_PRES"},
+         {"pos": 4, "text": "кинигэтэ", "type": "lowercase", "fst": "voc", "root": "кинигэ+N", "affixes": "+POSS.3SG"},
+         {"pos": 5, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

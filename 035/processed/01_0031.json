@@ -1,0 +1,45 @@
+[
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 18,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "The nature of DP in event nominals, compared to HP in participle clauses",
+        "section": "31a",
+        "reference": "9-4-07",
+        "notes": "But there is a difference in this domain between participial clauses and gerunds, shown in (31). Like finite CPs, participial clauses can have an NPI in their subject position licensed by negation in the lower verb; gerunds, however, cannot.",
+        "sah": "Мин ким даҕаны кыайбатаҕын иһиттим.",
+        "en": "I heard that nobody won.",
+        "tags": "I who PRT win-NEG.PTPL-3sP.ACC hear-PAST-1sS (Participial clause)",
+        "id": 1,
+        "parses": [
+            {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+            {"pos": 2, "text": "ким", "type": "lowercase", "fst": "voc", "root": "ким+Pron"},
+            {"pos": 3, "text": "даҕаны", "type": "lowercase", "fst": "voc", "root": "даҕаны+Part"},
+            {"pos": 4, "text": "кыайбатаҕын", "type": "lowercase", "fst": "voc", "root": "кыай+V", "affixes": "+NEG+PART_PAST+POSS.3SG.ACC"},
+            {"pos": 5, "text": "иһиттим", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.1SG"},
+            {"pos": 6, "text": ".", "type": "period", "fst": null}
+        ]
+    },    
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 18,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "The nature of DP in event nominals, compared to HP in participle clauses",
+        "section": "31b",
+        "reference": "",
+        "notes": "But there is a difference in this domain between participial clauses and gerunds, shown in (31). Like finite CPs, participial clauses can have an NPI in their subject position licensed by negation in the lower verb; gerunds, however, cannot.",
+        "sah": "Ким даҕаны Машаны итэҕэйимиитэ куһаҕан.",
+        "en": "Nobody’s believing Masha is bad.",
+        "tags": "who PRT Masha-ACC believe-NEG-GER-3sP bad (Gerund)",
+        "skip": true,
+        "id": 2,
+        "parses": [
+            {"pos": 1, "text": "Ким", "type": "title", "fst": "voc", "root": "ким+Pron"},
+            {"pos": 2, "text": "даҕаны", "type": "lowercase", "fst": "voc", "root": "даҕаны+Part"},
+            {"pos": 3, "text": "Машаны", "type": "title", "fst": "aff", "root": "маша+N", "affixes": "+ACC"},
+            {"pos": 4, "text": "итэҕэйимиитэ", "type": "lowercase", "fst": "voc", "root": "итэҕэй+V", "affixes": "+NEG+NMLZ#2+POSS.3SG"},
+            {"pos": 5, "text": "куһаҕан", "type": "lowercase", "fst": "voc", "root": "куһаҕан+Adj"},
+            {"pos": 6, "text": ".", "type": "period", "fst": null}
+        ]
+    }
+]

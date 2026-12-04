@@ -1,0 +1,65 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 22,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+      "section": "38a",
+      "reference": "4-2-08",
+      "notes": "One other type of scrambling that is relevant here concerns the scrambling of wh-phrases for the purposes of scope assignment. Any kind of clausal or nominal constituent --CP, HP, GerP, or simple NP—can undergo a certain amount of scrambling in Sakha. These constituents can scramble leftward, giving word orders like XP-Adv-V; they can also scramble rightward, such that they appear after the verb. (38) gives examples of rightward scrambling for the three constructions of primary interest here.",
+      "sah": "Биллэр Миша массыынаны атыыласта диэн.",
+      "en": "It is known that Misha bought a car.",
+      "tags": "know-PASS-AOR.3sS Misha car-ACC buy-PAST.3sS that (CP)",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Биллэр", "type": "title", "fst": "voc", "root": "бил+V", "affixes": "+PASS+PART_PRES"},
+         {"pos": 2, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
+         {"pos": 3, "text": "массыынаны", "type": "lowercase", "fst": "voc", "root": "массыына+N", "affixes": "+ACC"},
+         {"pos": 4, "text": "атыыласта", "type": "lowercase", "fst": "voc", "root": "атыы+N", "affixes": "+VRBLZ#1+RECP+PST.3SG"},
+         {"pos": 5, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 22,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+      "section": "38b",
+      "reference": "4-2-08",
+      "notes": "One other type of scrambling that is relevant here concerns the scrambling of wh-phrases for the purposes of scope assignment. Any kind of clausal or nominal constituent --CP, HP, GerP, or simple NP—can undergo a certain amount of scrambling in Sakha. These constituents can scramble leftward, giving word orders like XP-Adv-V; they can also scramble rightward, such that they appear after the verb. (38) gives examples of rightward scrambling for the three constructions of primary interest here.",
+      "sah": "Куһаҕан этэ Миша массыынаны атыылаһара.",
+      "en": "It was bad that Misha bought a car.",
+      "tags": "bad AUX-PAST-3sS Misha car-ACC buy-AOR-3sP (Ptpl clause)",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Куһаҕан", "type": "title", "fst": "voc", "root": "куһаҕан+Adj"},
+         {"pos": 2, "text": "этэ", "type": "lowercase", "fst": "voc", "root": "э+Aux", "affixes": "+PST.3SG"},
+         {"pos": 3, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
+         {"pos": 4, "text": "массыынаны", "type": "lowercase", "fst": "voc", "root": "массыына+N", "affixes": "+ACC"},
+         {"pos": 5, "text": "атыылаһара", "type": "lowercase", "fst": "voc", "root": "атыы+N", "affixes": "+VRBLZ#1+RECP+PART_PRES+POSS.3SG"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 22,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+      "section": "38c",
+      "reference": "4-2-08",
+      "notes": "One other type of scrambling that is relevant here concerns the scrambling of wh-phrases for the purposes of scope assignment. Any kind of clausal or nominal constituent --CP, HP, GerP, or simple NP—can undergo a certain amount of scrambling in Sakha. These constituents can scramble leftward, giving word orders like XP-Adv-V; they can also scramble rightward, such that they appear after the verb. (38) gives examples of rightward scrambling for the three constructions of primary interest here.",
+      "sah": "Куһаҕан этэ Миша массыынаны атыылаһыыта.",
+      "en": "It was bad Misha’s buying a car.",
+      "tags": "bad AUX-PAST-3sS Misha car-ACC buy-GER-3sP (Gerund)",
+      "id": 3,
+      "parses": [
+         {"pos": 1, "text": "Куһаҕан", "type": "title", "fst": "voc", "root": "куһаҕан+Adj"},
+         {"pos": 2, "text": "этэ", "type": "lowercase", "fst": "voc", "root": "э+Aux", "affixes": "+PST.3SG"},
+         {"pos": 3, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
+         {"pos": 4, "text": "массыынаны", "type": "lowercase", "fst": "voc", "root": "массыына+N", "affixes": "+ACC"},
+         {"pos": 5, "text": "атыылаһыыта", "type": "lowercase", "fst": "voc", "root": "атыы+N", "affixes": "+VRBLZ#1+RECP+NMLZ#2+POSS.3SG"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

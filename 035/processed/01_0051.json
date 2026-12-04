@@ -1,0 +1,69 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 30,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Extraction to form a relative clause: HP and DP versus CP",
+      "section": "51",
+      "reference": "RelC",
+      "notes": "Now for the surprise: relative clause formation from a participial clause shows the same pattern as relative clause extraction from a gerund—not not the pattern of extraction from a finite CP. In particular, the head of the relative clause can bind a gap that functions as the subject of a participial clause, but it cannot bind a gap that functions as its internal argument.",
+      "sah": "Мин куоска балыгы уоран сиэбитин билэбин.",
+      "en": "I know that the cat stole and ate the fish.",
+      "tags": "I [cat fish-ACC steal-CON eat-PTPL-3sP.ACC] know-AOR-1sS ",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "куоска", "type": "lowercase", "fst": "voc", "root": "куоска+N"},
+         {"pos": 3, "text": "балыгы", "type": "lowercase", "fst": "voc", "root": "балык+N", "affixes": "+ACC"},
+         {"pos": 4, "text": "уоран", "type": "lowercase", "fst": "voc", "root": "уор+V", "affixes": "+CONV#1"},
+         {"pos": 5, "text": "сиэбитин", "type": "lowercase", "fst": "voc", "root": "сиэ+V", "affixes": "+PART_PAST+POSS.3SG.ACC"},
+         {"pos": 6, "text": "билэбин", "type": "lowercase", "fst": "voc", "root": "бил+V", "affixes": "+PART_PRES+1SG"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
+      ]
+   },    
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 30,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Extraction to form a relative clause: HP and DP versus CP",
+      "section": "51",
+      "reference": "RelC",
+      "notes": "Now for the surprise: relative clause formation from a participial clause shows the same pattern as relative clause extraction from a gerund—not not the pattern of extraction from a finite CP. In particular, the head of the relative clause can bind a gap that functions as the subject of a participial clause, but it cannot bind a gap that functions as its internal argument.",
+      "sah": "Мин балыгы уоран сиэбитин билэр куоскам.",
+      "en": "the cat that I know stole and ate the fish.",
+      "tags": "I [fish-ACC steal-CON eat-PAST-3sP.ACC] know-AOR-1sS cat-1sP ",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "балыгы", "type": "lowercase", "fst": "voc", "root": "балык+N", "affixes": "+ACC"},
+         {"pos": 3, "text": "уоран", "type": "lowercase", "fst": "voc", "root": "уор+V", "affixes": "+CONV#1"},
+         {"pos": 4, "text": "сиэбитин", "type": "lowercase", "fst": "voc", "root": "сиэ+V", "affixes": "+PART_PAST+POSS.3SG.ACC"},
+         {"pos": 5, "text": "билэр", "type": "lowercase", "fst": "voc", "root": "бил+V", "affixes": "+PART_PRES"},
+         {"pos": 6, "text": "куоскам", "type": "lowercase", "fst": "voc", "root": "куоска+N", "affixes": "+POSS.1SG"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 30,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Extraction to form a relative clause: HP and DP versus CP",
+      "section": "51",
+      "reference": "RelC",
+      "notes": "Now for the surprise: relative clause formation from a participial clause shows the same pattern as relative clause extraction from a gerund—not not the pattern of extraction from a finite CP. In particular, the head of the relative clause can bind a gap that functions as the subject of a participial clause, but it cannot bind a gap that functions as its internal argument.",
+      "sah": "Мин куоска уоран сиэбитин билэр балыгым.",
+      "en": "the fish that I know that the cat stole and ate.",
+      "tags": "*I [cat steal-CON eat-PAST-3sP.ACC] know-AOR fish-1sP",
+      "skip": true,
+      "id": 3,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "куоска", "type": "lowercase", "fst": "voc", "root": "куоска+N"},
+         {"pos": 3, "text": "уоран", "type": "lowercase", "fst": "voc", "root": "уор+V", "affixes": "+CONV#1"},
+         {"pos": 4, "text": "сиэбитин", "type": "lowercase", "fst": "voc", "root": "сиэ+V", "affixes": "+PART_PAST+POSS.3SG.ACC"},
+         {"pos": 5, "text": "билэр", "type": "lowercase", "fst": "voc", "root": "бил+V", "affixes": "+PART_PRES"},
+         {"pos": 6, "text": "балыгым", "type": "lowercase", "fst": "voc", "root": "балык+N", "affixes": "+POSS.1SG"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

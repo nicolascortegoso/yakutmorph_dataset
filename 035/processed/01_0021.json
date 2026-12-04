@@ -1,0 +1,74 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 15,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "",
+      "section": "21a",
+      "reference": "",
+      "notes": "Quite apart from nominalizations, there is evidence that Sakha has a phonologically null, agreement-bearing possessive determiner. Like possessive determiners in other languages, this element selects an NP complement and theta-marks a possessor in Spec, DP. In Sakha, it also agrees with the possessor in person and number. Some examples are shown in (21a). (21b) shows that a possessor is not allowed in the nominal if the agreeing functional head suffixed onto the VP is not present. I assume this is because there is no theta-marker for the NP Masha. The structure for (21a) is schematized in (21c).",
+      "sah": "Маша ата.",
+      "en": "Masha’s horse.",
+      "tags": "Masha horse-3sP",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 2, "text": "ата", "type": "lowercase", "fst": "voc", "root": "ат+N", "affixes": "+POSS.3SG"},
+         {"pos": 3, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 15,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Nominalizations without the highest agreement bearing head",
+      "section": "21a",
+      "reference": "",
+      "notes": "Quite apart from nominalizations, there is evidence that Sakha has a phonologically null, agreement-bearing possessive determiner. Like possessive determiners in other languages, this element selects an NP complement and theta-marks a possessor in Spec, DP. In Sakha, it also agrees with the possessor in person and number. Some examples are shown in (21a). (21b) shows that a possessor is not allowed in the nominal if the agreeing functional head suffixed onto the VP is not present. I assume this is because there is no theta-marker for the NP Masha. The structure for (21a) is schematized in (21c).",
+      "sah": "Мин атым.",
+      "en": "my horse",
+      "tags": "I horse-1sP",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "атым", "type": "lowercase", "fst": "voc", "root": "ат+N", "affixes": "+POSS.1SG"},
+         {"pos": 3, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 15,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Nominalizations without the highest agreement bearing head",
+      "section": "21a",
+      "reference": "",
+      "notes": "Quite apart from nominalizations, there is evidence that Sakha has a phonologically null, agreement-bearing possessive determiner. Like possessive determiners in other languages, this element selects an NP complement and theta-marks a possessor in Spec, DP. In Sakha, it also agrees with the possessor in person and number. Some examples are shown in (21a). (21b) shows that a possessor is not allowed in the nominal if the agreeing functional head suffixed onto the VP is not present. I assume this is because there is no theta-marker for the NP Masha. The structure for (21a) is schematized in (21c).",
+      "sah": "Оҕолор аттара.",
+      "en": "the children’s horse",
+      "tags": "child-PL horse-3pP",
+      "id": 3,
+      "parses": [
+         {"pos": 1, "text": "Оҕолор", "type": "title", "fst": "voc", "root": "оҕо+N", "affixes": "+PL"},
+         {"pos": 2, "text": "аттара", "type": "lowercase", "fst": "voc", "root": "ат+N", "affixes": "+PL+POSS.3SG"},
+         {"pos": 3, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 15,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Nominalizations without the highest agreement bearing head",
+      "section": "21b",
+      "reference": "",
+      "notes": "Quite apart from nominalizations, there is evidence that Sakha has a phonologically null, agreement-bearing possessive determiner. Like possessive determiners in other languages, this element selects an NP complement and theta-marks a possessor in Spec, DP. In Sakha, it also agrees with the possessor in person and number. Some examples are shown in (21a). (21b) shows that a possessor is not allowed in the nominal if the agreeing functional head suffixed onto the VP is not present. I assume this is because there is no theta-marker for the NP Masha. The structure for (21a) is schematized in (21c).",
+      "sah": "Маша ат",
+      "en": "Masha horse",
+      "tags": "*Masha horse",
+      "skip": "true",
+      "id": 4,
+      "parses": [
+         {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 2, "text": "ат", "type": "lowercase", "fst": "voc", "root": "ат+N"}
+      ]
+   }
+]

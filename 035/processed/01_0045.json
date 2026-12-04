@@ -1,0 +1,68 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 27,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+      "section": "45a",
+      "reference": "4-11-08",
+      "notes": "Before going on, I mention one more empirical phenomenon that might form a natural class with the topics discussed in this section. This concerns indirect questions in Sakha. Sakha is a language with wh-in-situ, as many head-final languages are (although wh-phrases may undergo scrambling, as for example in (39)). So an indirect question is simply an embedded clause-like constituent with an in situ wh-phrase contained within it. But the sort of clause matters: a finite CP or a participial clause can function as an indirect question when it is the complement of a verb like ‘ask’, but a gerund cannot, as shown in (45).",
+      "sah": "Мин Машаттан Миша тугу атыыласта диэн ыйыттым.",
+      "en": "I asked Masha what Misha bought.",
+      "tags": "I Masha-ABL Misha what-ACC buy-PAST.3sS that ask-PAST-1sS (CP)",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "Машаттан", "type": "title", "fst": "aff", "root": "маша+N", "affixes": "+ABL"},
+         {"pos": 3, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
+         {"pos": 4, "text": "тугу", "type": "lowercase", "fst": "voc", "root": "туох+Pron", "affixes": "+ACC"},
+         {"pos": 5, "text": "атыыласта", "type": "lowercase", "fst": "voc", "root": "атыы+N", "affixes": "+VRBLZ#1+RECP+PST.3SG"},
+         {"pos": 6, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+         {"pos": 7, "text": "ыйыттым", "type": "lowercase", "fst": "voc", "root": "ыйыт+V", "affixes": "+PST.1SG"},
+         {"pos": 8, "text": ".", "type": "period", "fst": null}
+      ]
+   },    
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 27,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+      "section": "45b",
+      "reference": "9-19-07 (4-11-08)",
+      "notes": "Before going on, I mention one more empirical phenomenon that might form a natural class with the topics discussed in this section. This concerns indirect questions in Sakha. Sakha is a language with wh-in-situ, as many head-final languages are (although wh-phrases may undergo scrambling, as for example in (39)). So an indirect question is simply an embedded clause-like constituent with an in situ wh-phrase contained within it. But the sort of clause matters: a finite CP or a participial clause can function as an indirect question when it is the complement of a verb like ‘ask’, but a gerund cannot, as shown in (45).",
+      "sah": "Мин Машаттан тугу ааҕарбын ыйыттым.",
+      "en": "I asked Masha what I should read.",
+      "tags": "I Masha-ABL what-ACC read-AOR-1sP-ACC ask-PAST-1sS (Participial clause)",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "Машаттан", "type": "title", "fst": "aff", "root": "маша+N", "affixes": "+ABL"},
+         {"pos": 3, "text": "тугу", "type": "lowercase", "fst": "voc", "root": "туох+Pron", "affixes": "+ACC"},
+         {"pos": 4, "text": "ааҕарбын", "type": "lowercase", "fst": "voc", "root": "аах+V", "affixes": "+PART_PRES+POSS.1SG.ACC"},
+         {"pos": 5, "text": "ыйыттым", "type": "lowercase", "fst": "voc", "root": "ыйыт+V", "affixes": "+PST.1SG"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 27,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+      "section": "45c",
+      "reference": "9-19-07 (4-11-08)",
+      "notes": "Before going on, I mention one more empirical phenomenon that might form a natural class with the topics discussed in this section. This concerns indirect questions in Sakha. Sakha is a language with wh-in-situ, as many head-final languages are (although wh-phrases may undergo scrambling, as for example in (39)). So an indirect question is simply an embedded clause-like constituent with an in situ wh-phrase contained within it. But the sort of clause matters: a finite CP or a participial clause can function as an indirect question when it is the complement of a verb like ‘ask’, but a gerund cannot, as shown in (45).",
+      "sah": "Мин Машаттан тугу ааҕыыбын ыйыттым.",
+      "en": "I asked Masha what I read. (lit: what my reading)",
+      "tags": "*I Masha-ABL what-ACC read-GER-1sP-ACC ask-PAST-1sS",
+      "skip": true,
+      "id": 3,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "Машаттан", "type": "title", "fst": "aff", "root": "маша+N", "affixes": "+ABL"},
+         {"pos": 3, "text": "тугу", "type": "lowercase", "fst": "voc", "root": "туох+Pron", "affixes": "+ACC"},
+         {"pos": 4, "text": "ааҕыыбын", "type": "lowercase", "fst": "voc", "root": "аах+V", "affixes": "+NMLZ#2+POSS.1SG.ACC"},
+         {"pos": 5, "text": "ыйыттым", "type": "lowercase", "fst": "voc", "root": "ыйыт+V", "affixes": "+PST.1SG"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

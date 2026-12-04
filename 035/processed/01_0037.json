@@ -1,0 +1,47 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 21,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+      "section": "37a",
+      "reference": "re SS",
+      "notes": "Sakha also has more garden-variety scrambling. For example, (37a) shows scrambling out of an embedded finite CP into the matrix clause, the embedded object appearing separated from its clause and before the matrix subject and a matrix adverb. There is no change of case associated with this kind of movement; the object is already marked accusative in the embedded clause, and this marking is essentially indelible (see B&Vb for discussion). (37b) shows that the same kind of scrambling is also possible out of a participial clause.",
+      "sah": "Массыынаны Миша бэҕэһээ Маша хампырыппыт диэн иһиттэ.",
+      "en": "Misha heard yesterday that [Masha had crashed the car].",
+      "tags": "car-ACC Misha yesterday Masha crash-PTPL.3sS that hear-PAST.3sS (from CP)",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Массыынаны", "type": "title", "fst": "voc", "root": "массыына+N", "affixes": "+ACC"},
+         {"pos": 2, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
+         {"pos": 3, "text": "бэҕэһээ", "type": "lowercase", "fst": "voc", "root": "бэҕэһээ+Adv"},
+         {"pos": 4, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 5, "text": "хампырыппыт", "type": "lowercase", "fst": "voc", "root": "хампы+Adv", "affixes": "+VRBLZ#8+CSTV+PART_PAST"},
+         {"pos": 6, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+         {"pos": 7, "text": "иһиттэ", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.3SG"},
+         {"pos": 8, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 21,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+      "section": "37b",
+      "reference": "re SS",
+      "notes": "Sakha also has more garden-variety scrambling. For example, (37a) shows scrambling out of an embedded finite CP into the matrix clause, the embedded object appearing separated from its clause and before the matrix subject and a matrix adverb. There is no change of case associated with this kind of movement; the object is already marked accusative in the embedded clause, and this marking is essentially indelible (see B&Vb for discussion). (37b) shows that the same kind of scrambling is also possible out of a participial clause.",
+      "sah": "Массыынаны Миша бэҕэһээ Маша хампырыппытын иһиттэ.",
+      "en": "Misha heard yesterday that [Masha had crashed the car].",
+      "tags": "Car-ACC Misha yesterday Masha crash-PTPL-3sP.ACC hear-PAST.3sS (from PtplP)",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Массыынаны", "type": "title", "fst": "voc", "root": "массыына+N", "affixes": "+ACC"},
+         {"pos": 2, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
+         {"pos": 3, "text": "бэҕэһээ", "type": "lowercase", "fst": "voc", "root": "бэҕэһээ+Adv"},
+         {"pos": 4, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 5, "text": "хампырыппытын", "type": "lowercase", "fst": "voc", "root": "хампы+Adv", "affixes": "+VRBLZ#8+CSTV+PART_PAST+POSS.3SG.ACC"},
+         {"pos": 6, "text": "иһиттэ", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.3SG"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

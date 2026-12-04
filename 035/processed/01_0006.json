@@ -1,0 +1,85 @@
+[
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 6,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "The external distribution of clauses/nominalizations",
+        "section": "6a",
+        "reference": "NV:361",
+        "notes": "Participial clauses can also appear in any of these argument positions, as shown in (6).",
+        "sah": "Мин эһиги бүгүн кыайбыккытын иһиттим.",
+        "en": "I heard that you won today.",
+        "tags": "I you today win-PAST-2pP-ACC hear-PAST-1sS (object of verb)",
+        "id": 1,
+        "parses": [
+            {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+            {"pos": 2, "text": "эһиги", "type": "lowercase", "fst": "voc", "root": "эһиги+Pron"},
+            {"pos": 3, "text": "бүгүн", "type": "lowercase", "fst": "voc", "root": "бүгүн+Adv"},
+            {"pos": 4, "text": "кыайбыккытын", "type": "lowercase", "fst": "voc", "root": "кыай+V", "affixes": "+PART_PAST+POSS.2PL.ACC"},
+            {"pos": 5, "text": "иһиттим", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.1SG"},
+            {"pos": 6, "text": ".", "type": "period", "fst": null}
+        ]
+    },
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 6,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "The external distribution of clauses/nominalizations",
+        "section": "6b",
+        "reference": "8-20-07",
+        "notes": "Participial clauses can also appear in any of these argument positions, as shown in (6).",
+        "sah": "Маша кинигэ ааҕара аҕатын үөрдэр.",
+        "en": "Masha’s reading books makes her father glad.",
+        "tags": "Masha book read-AOR-3sP father-3sP.ACC make.glad-AOR.3sS (transitive subject)",
+        "id": 2,
+        "parses": [
+            {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+            {"pos": 2, "text": "кинигэ", "type": "lowercase", "fst": "voc", "root": "кинигэ+N"},
+            {"pos": 3, "text": "ааҕара", "type": "lowercase", "fst": "voc", "root": "аах+V", "affixes": "+PART_PRES+POSS.3SG"},
+            {"pos": 4, "text": "аҕатын", "type": "lowercase", "fst": "voc", "root": "аҕа+N", "affixes": "+POSS.3SG.ACC"},
+            {"pos": 5, "text": "үөрдэр", "type": "lowercase", "fst": "voc", "root": "үөр+V", "affixes": "+CSTV+PART_PRES"},
+            {"pos": 6, "text": ".", "type": "period", "fst": null}
+        ]
+    },    
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 6,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "The external distribution of clauses/nominalizations",
+        "section": "6c",
+        "reference": "9-4-07",
+        "notes": "Participial clauses can also appear in any of these argument positions, as shown in (6).",
+        "sah": "Маша Миша барарын кытта дьиэни хомуйда.",
+        "en": "Masha cleaned the house with (immediately after) Misha leaving.",
+        "tags": "Masha Misha leave-AOR-3sP.ACC with house-ACC clean-PAST.3sS (obj of P)",
+        "id": 3,
+        "parses": [
+            {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+            {"pos": 2, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
+            {"pos": 3, "text": "барарын", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+PART_PRES+POSS.3SG.ACC"},
+            {"pos": 4, "text": "кытта", "type": "lowercase", "fst": "voc", "root": "кытын+V", "affixes": "+CONV#2"},
+            {"pos": 5, "text": "дьиэни", "type": "lowercase", "fst": "voc", "root": "дьиэ+N", "affixes": "+ACC"},
+            {"pos": 6, "text": "хомуйда", "type": "lowercase", "fst": "voc", "root": "хомуй+V", "affixes": "+PST.3SG"},
+            {"pos": 7, "text": ".", "type": "period", "fst": null}
+        ]
+    },
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 7,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "The external distribution of clauses/nominalizations",
+        "section": "6d",
+        "reference": "9-10-08",
+        "notes": "Participial clauses can also appear in any of these argument positions, as shown in (6).",
+        "sah": "Миша кыайара чуолкайданна.",
+        "en": "It became clear that Misha will win.",
+        "tags": "Misha win-AOR-3sP become.clear-PAST-3sS (argument of unacc)",
+        "id": 4,
+        "parses": [
+            {"pos": 1, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
+            {"pos": 2, "text": "кыайара", "type": "lowercase", "fst": "voc", "root": "кыай+V", "affixes": "+PART_PRES+POSS.3SG"},
+            {"pos": 3, "text": "чуолкайданна", "type": "lowercase", "fst": "voc", "root": "чуолкай+Adj", "affixes": "+VRBLZ#1+REFL/PASS+PST.3SG"},
+            {"pos": 4, "text": ".", "type": "period", "fst": null}
+        ]
+    }
+]

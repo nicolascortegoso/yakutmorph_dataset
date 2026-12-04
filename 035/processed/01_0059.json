@@ -1,0 +1,43 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 35,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Control of subjects and its effect on extraction",
+      "section": "59",
+      "reference": "",
+      "notes": "As an additional piece of the puzzle, gerunds can have null subjects as well. In some instances, it even looks like there might be a control relationship between the matrix subject and the understood subject of the gerund—as in (59). (It is not clear if this is better glossed as “I know how I can make goblets” or “I know how goblets are made”.) But even in these most favorable circumstances, it remains impossible to extract the internal argument of the gerund.",
+      "sah": "Мин чороон оҥорууну сатыыбын.",
+      "en": "I know how to make goblets.",
+      "tags": "I goblet make-GER-ACC know.how-AOR-1sS",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "чороон", "type": "lowercase", "fst": "voc", "root": "чороон+N"},
+         {"pos": 3, "text": "оҥорууну", "type": "lowercase", "fst": "voc", "root": "оҥор+V", "affixes": "+NMLZ#2+ACC"},
+         {"pos": 4, "text": "сатыыбын", "type": "lowercase", "fst": "voc", "root": "сатаа+V", "affixes": "+PART_PRES+1SG"},
+         {"pos": 5, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 35,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Control of subjects and its effect on extraction",
+      "section": "59",
+      "reference": "",
+      "notes": "As an additional piece of the puzzle, gerunds can have null subjects as well. In some instances, it even looks like there might be a control relationship between the matrix subject and the understood subject of the gerund—as in (59). (It is not clear if this is better glossed as “I know how I can make goblets” or “I know how goblets are made”.) But even in these most favorable circumstances, it remains impossible to extract the internal argument of the gerund.",
+      "sah": "Мин оҥорууну сатыыр чороонун.",
+      "en": "the goblets that I know how to make.",
+      "tags": "*I -- make-GER-ACC know.how-AOR goblet-1sP",
+      "skip": true,
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "оҥорууну", "type": "lowercase", "fst": "voc", "root": "оҥор+V", "affixes": "+NMLZ#2+ACC"},
+         {"pos": 3, "text": "сатыыр", "type": "lowercase", "fst": "voc", "root": "сатаа+V", "affixes": "+PART_PRES"},
+         {"pos": 4, "text": "чороонун", "type": "lowercase", "fst": "voc", "root": "чороон+N", "affixes": "+POSS.3SG.ACC"},
+         {"pos": 5, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

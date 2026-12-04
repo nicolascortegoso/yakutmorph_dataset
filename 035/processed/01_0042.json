@@ -1,0 +1,44 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 25,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+      "section": "42",
+      "reference": "",
+      "notes": "This proposal is in line with the intuition, familiar from Chomsky 1986, that positions adjoined to a given phrase are in a kind of no-mans land, not fully inside the phrase, but not fully outside it either. Technically, we say that a phrase Y is dominated by a phrase X if and only if Y is contained in every segment of X, where adjoining something to X creates a two segment category (Chomsky 1986:7). In fact, we need this clarification anyway for the subject of participial clauses. These can be in either nominative or accusative case as shown in (42), with no obvious difference in position.",
+      "sah": "Мин эһиги бүгүн кыайбыккытын иһиттим.",
+      "en": "I heard you won today.",
+      "tags": "I you today win-PTPL-2pP-ACC heard-PAST-1sS (raised, Ptpl clause)",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "эһиги", "type": "lowercase", "fst": "voc", "root": "эһиги+Pron"},
+         {"pos": 3, "text": "бүгүн", "type": "lowercase", "fst": "voc", "root": "бүгүн+Adv"},
+         {"pos": 4, "text": "кыайбыккытын", "type": "lowercase", "fst": "voc", "root": "кыай+V", "affixes": "+PART_PAST+POSS.2PL.ACC"},
+         {"pos": 5, "text": "иһиттим", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.1SG"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 25,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+      "section": "42",
+      "reference": "",
+      "notes": "This proposal is in line with the intuition, familiar from Chomsky 1986, that positions adjoined to a given phrase are in a kind of no-mans land, not fully inside the phrase, but not fully outside it either. Technically, we say that a phrase Y is dominated by a phrase X if and only if Y is contained in every segment of X, where adjoining something to X creates a two segment category (Chomsky 1986:7). In fact, we need this clarification anyway for the subject of participial clauses. These can be in either nominative or accusative case as shown in (42), with no obvious difference in position.",
+      "sah": "Мин эһигини бүгүн кыайбыккытын иһиттим.",
+      "en": "I heard you won today.",
+      "tags": "I you-ACC today win-PTPL-2pP-ACC heard-PAST-1sS (raised, Ptpl clause)",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "эһигини", "type": "lowercase", "fst": "voc", "root": "эһиги+Pron", "affixes": "+ACC"},
+         {"pos": 3, "text": "бүгүн", "type": "lowercase", "fst": "voc", "root": "бүгүн+Adv"},
+         {"pos": 4, "text": "кыайбыккытын", "type": "lowercase", "fst": "voc", "root": "кыай+V", "affixes": "+PART_PAST+POSS.2PL.ACC"},
+         {"pos": 5, "text": "иһиттим", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.1SG"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

@@ -1,0 +1,91 @@
+[
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 20,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+        "section": "134a",
+        "reference": "",
+        "notes": "In fact, there is a family of descriptively different constructions that we can group together under the rubric of scrambling-type movement. The first is a kind of “raising to object” that can happen with finite clauses in Sakha. (There is a similar, though not identical, construction in some varieties of Turkish; see Moore 1998 and Sener to appear.) Starting with finite CPs, when the subject is unambiguously contained inside the clausal complement of a transitive matrix verb, it can only receive nominative case, as expected ((34a)). However, when it is at the left edge of the embedded clause, it can be marked with accusative case ((34b)).",
+        "sah": "Мин сарсын эһиги кэлиэххит диэн иһиттим.",
+        "en": "I heard that tomorrow you will come.",
+        "tags": "I(NOM) [tomorrow you come-FUT-2pS that] hear-PAST-1sS (unraised)",
+        "id": 1,
+        "parses": [
+            {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+            {"pos": 2, "text": "сарсын", "type": "lowercase", "fst": "voc", "root": "сарсын+Adv"},
+            {"pos": 3, "text": "эһиги", "type": "lowercase", "fst": "voc", "root": "эһиги+Pron"},
+            {"pos": 4, "text": "кэлиэххит", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+PART_FUT+POSS.2PL"},
+            {"pos": 5, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+            {"pos": 6, "text": "иһиттим", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.1SG"},
+            {"pos": 7, "text": ".", "type": "period", "fst": null}
+        ]
+    },
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 20,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+        "section": "134a",
+        "reference": "",
+        "notes": "In fact, there is a family of descriptively different constructions that we can group together under the rubric of scrambling-type movement. The first is a kind of “raising to object” that can happen with finite clauses in Sakha. (There is a similar, though not identical, construction in some varieties of Turkish; see Moore 1998 and Sener to appear.) Starting with finite CPs, when the subject is unambiguously contained inside the clausal complement of a transitive matrix verb, it can only receive nominative case, as expected ((34a)). However, when it is at the left edge of the embedded clause, it can be marked with accusative case ((34b)).",
+        "sah": "Мин сарсын эһигини кэлиэххит диэн иһиттим.",
+        "en": "I heard that tomorrow you will come.",
+        "tags": "I(NOM) [tomorrow you-(*ACC) come-FUT-2pS that] hear-PAST-1sS (unraised)",
+        "skip": true,
+        "id": 2,
+        "parses": [
+            {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+            {"pos": 2, "text": "сарсын", "type": "lowercase", "fst": "voc", "root": "сарсын+Adv"},
+            {"pos": 3, "text": "эһигини", "type": "lowercase", "fst": "voc", "root": "эһиги+Pron", "affixes": "+ACC"},
+            {"pos": 4, "text": "кэлиэххит", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+PART_FUT+POSS.2PL"},
+            {"pos": 5, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+            {"pos": 6, "text": "иһиттим", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.1SG"},
+            {"pos": 7, "text": ".", "type": "period", "fst": null}
+        ]
+    },
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 20,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+        "section": "34b",
+        "reference": "",
+        "notes": "In fact, there is a family of descriptively different constructions that we can group together under the rubric of scrambling-type movement. The first is a kind of “raising to object” that can happen with finite clauses in Sakha. (There is a similar, though not identical, construction in some varieties of Turkish; see Moore 1998 and Sener to appear.) Starting with finite CPs, when the subject is unambiguously contained inside the clausal complement of a transitive matrix verb, it can only receive nominative case, as expected ((34a)). However, when it is at the left edge of the embedded clause, it can be marked with accusative case ((34b)).",
+        "sah": "Мин эһиги бүгүн кыайыаххыт диэн эрэммитим.",
+        "en": "I hoped that you would win today.",
+        "tags": "I [you/you-ACC [today win-FUT-2pS that]] hope-PTPL-1sS (raised, CP)",
+        "id": 3,
+        "parses": [
+            {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+            {"pos": 2, "text": "эһиги", "type": "lowercase", "fst": "voc", "root": "эһиги+Pron"},
+            {"pos": 3, "text": "бүгүн", "type": "lowercase", "fst": "voc", "root": "бүгүн+Adv"},
+            {"pos": 4, "text": "кыайыаххыт", "type": "lowercase", "fst": "voc", "root": "кыай+V", "affixes": "+PART_FUT+POSS.2PL"},
+            {"pos": 5, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+            {"pos": 6, "text": "эрэммитим", "type": "lowercase", "fst": "voc", "root": "эрэн+V", "affixes": "+PART_PAST+POSS.1SG"},
+            {"pos": 7, "text": ".", "type": "period", "fst": null}
+        ]
+    },    
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 20,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "Scrambling out of CPs and Participial clause but not Gerunds",
+        "section": "34b",
+        "reference": "",
+        "notes": "In fact, there is a family of descriptively different constructions that we can group together under the rubric of scrambling-type movement. The first is a kind of “raising to object” that can happen with finite clauses in Sakha. (There is a similar, though not identical, construction in some varieties of Turkish; see Moore 1998 and Sener to appear.) Starting with finite CPs, when the subject is unambiguously contained inside the clausal complement of a transitive matrix verb, it can only receive nominative case, as expected ((34a)). However, when it is at the left edge of the embedded clause, it can be marked with accusative case ((34b)).",
+        "sah": "Мин эһигини бүгүн кыайыаххыт диэн эрэммитим.",
+        "en": "I hoped that you would win today.",
+        "tags": "I [you/you-ACC [today win-FUT-2pS that]] hope-PTPL-1sS (raised, CP)",
+        "id": 4,
+        "parses": [
+            {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+            {"pos": 2, "text": "эһигини", "type": "lowercase", "fst": "voc", "root": "эһиги+Pron", "affixes": "+ACC"},
+            {"pos": 3, "text": "бүгүн", "type": "lowercase", "fst": "voc", "root": "бүгүн+Adv"},
+            {"pos": 4, "text": "кыайыаххыт", "type": "lowercase", "fst": "voc", "root": "кыай+V", "affixes": "+PART_FUT+POSS.2PL"},
+            {"pos": 5, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+            {"pos": 6, "text": "эрэммитим", "type": "lowercase", "fst": "voc", "root": "эрэн+V", "affixes": "+PART_PAST+POSS.1SG"},
+            {"pos": 7, "text": ".", "type": "period", "fst": null}
+        ]
+    }
+]

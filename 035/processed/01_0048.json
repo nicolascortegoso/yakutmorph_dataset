@@ -1,0 +1,65 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 29,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Extraction to form a relative clause: HP and DP versus CP",
+      "section": "48a",
+      "reference": "",
+      "notes": "Consider now gerunds. The subject in Spec, DP can be extracted from these, but internal arguments cannot be, as shown in (48).",
+      "sah": "Миша киинэни көрдөрүүтэ биэскэ саҕаланар.",
+      "en": "Misha’s showing of the movie begins at five.",
+      "tags": "[Misha movie-ACC show-GER-3sP] five-DAT begin-AOR",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
+         {"pos": 2, "text": "киинэни", "type": "lowercase", "fst": "voc", "root": "киинэ+N", "affixes": "+ACC"},
+         {"pos": 3, "text": "көрдөрүүтэ", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+CAUS+NMLZ#2+POSS.3SG"},
+         {"pos": 4, "text": "биэскэ", "type": "lowercase", "fst": "voc", "root": "биэс+Num", "affixes": "+DAT"},
+         {"pos": 5, "text": "саҕаланар", "type": "lowercase", "fst": "voc", "root": "саҕалаа+V", "affixes": "+REFL/PASS+PART_PRES"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   },    
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 29,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Extraction to form a relative clause: HP and DP versus CP",
+      "section": "48b",
+      "reference": "",
+      "notes": "Consider now gerunds. The subject in Spec, DP can be extracted from these, but internal arguments cannot be, as shown in (48).",
+      "sah": "киинэни көрдөрүүтэ биэскэ саҕаланар уол",
+      "en": "the boy whose showing of the movie begins at five",
+      "tags": "[-- movie-ACC show-GER-3sP] five-DAT begin-AOR boy ",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "киинэни", "type": "lowercase", "fst": "voc", "root": "киинэ+N", "affixes": "+ACC"},
+         {"pos": 2, "text": "көрдөрүүтэ", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+CAUS+NMLZ#2+POSS.3SG"},
+         {"pos": 3, "text": "биэскэ", "type": "lowercase", "fst": "voc", "root": "биэс+Num", "affixes": "+DAT"},
+         {"pos": 4, "text": "саҕаланар", "type": "lowercase", "fst": "voc", "root": "саҕалаа+V", "affixes": "+REFL/PASS+PART_PRES"},
+         {"pos": 5, "text": "уол", "type": "lowercase", "fst": "voc", "root": "уол+N"}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 29,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Extraction to form a relative clause: HP and DP versus CP",
+      "section": "48c",
+      "reference": "",
+      "notes": "Consider now gerunds. The subject in Spec, DP can be extracted from these, but internal arguments cannot be, as shown in (48).",
+      "sah": "Миша көрдөрүүтэ биэскэ саҕаланар киинэ.",
+      "en": "the movie the showing of which by Misha begins at five",
+      "tags": "*[Misha -- show-GER-3sP] five-DAT begin-AOR movie",
+      "skip": true,
+      "id": 3,
+      "parses": [
+         {"pos": 1, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
+         {"pos": 2, "text": "көрдөрүүтэ", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+CAUS+NMLZ#2+POSS.3SG"},
+         {"pos": 3, "text": "биэскэ", "type": "lowercase", "fst": "voc", "root": "биэс+Num", "affixes": "+DAT"},
+         {"pos": 4, "text": "саҕаланар", "type": "lowercase", "fst": "voc", "root": "саҕалаа+V", "affixes": "+REFL/PASS+PART_PRES"},
+         {"pos": 5, "text": "киинэ", "type": "lowercase", "fst": "voc", "root": "киинэ+N"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

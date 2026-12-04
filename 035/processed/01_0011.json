@@ -1,0 +1,43 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 10,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "External case marking",
+      "section": "11a",
+      "reference": "NV: 361, 9-28-07",
+      "notes": "A second, rather similar way in which participial clauses pattern with gerunds rather than with finite CPs concerns the principles of Case assignment. Sakha is a nominative-accusative language, in which (definite or specific) NPs which are lower than the subject are marked overtly with accusative case, realized at PF as the affix –(n)I (plus special allomorphs after possessive agreement markers). This can be seen in many of the examples above. This also holds true for participial clauses and gerunds; they must be marked accusative when they are the internal argument of a transitive verb.",
+      "sah": "Мин эһиги кыайбыккытын иһиттим.",
+      "en": "I heard that you won.",
+      "tags": "I you win-PAST-2pP-ACC hear-PAST-1sS (Participial clause)",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "эһиги", "type": "lowercase", "fst": "voc", "root": "эһиги+Pron"},
+         {"pos": 3, "text": "кыайбыккытын", "type": "lowercase", "fst": "voc", "root": "кыай+V", "affixes": "+PART_PAST+POSS.2PL.ACC"},
+         {"pos": 4, "text": "иһиттим", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.1SG"},
+         {"pos": 5, "text": ".", "type": "period", "fst": null}
+      ]
+   },    
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 10,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "External case marking",
+      "section": "11b",
+      "reference": "9-28-07",
+      "notes": "A second, rather similar way in which participial clauses pattern with gerunds rather than with finite CPs concerns the principles of Case assignment. Sakha is a nominative-accusative language, in which (definite or specific) NPs which are lower than the subject are marked overtly with accusative case, realized at PF as the affix –(n)I (plus special allomorphs after possessive agreement markers). This can be seen in many of the examples above. This also holds true for participial clauses and gerunds; they must be marked accusative when they are the internal argument of a transitive verb.",
+      "sah": "Мин эһиги кыайыыгытын иһиттим.",
+      "en": "I heard of your winning, your victory.",
+      "tags": "?I you win-GER-2pP-*ACC hear-PAST-1sS (Gerund)",
+      "skip": "true",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "эһиги", "type": "lowercase", "fst": "voc", "root": "эһиги+Pron"},
+         {"pos": 3, "text": "кыайыыгытын", "type": "lowercase", "fst": "voc", "root": "кыай+V", "affixes": "+NMLZ#2+POSS.2PL.ACC"},
+         {"pos": 4, "text": "иһиттим", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.1SG"},
+         {"pos": 5, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

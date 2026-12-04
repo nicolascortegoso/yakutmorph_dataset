@@ -1,0 +1,85 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 6,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "The external distribution of clauses/nominalizations",
+      "section": "5a",
+      "reference": "9-19-07",
+      "notes": "With this theoretical background in hand, let us begin exploring the various syntactic properties that reveal differences among the different forms of complementation in Sakha. A first such difference concerns their external distribution—what positions they can occupy within a matrix clause, and what grammatical functions they can bear in that clause. In this respect, participial clauses clearly pattern with gerunds, and not with finite CPs. A gerund can occupy any position that a simple NP can occupy in Sakha: it can appear in direct object position ((5a)), in subject position of a transitive clause ((5b)), as the object of a postposition ((5c)), or as the sole argument of an unaccusative verb ((5d)).",
+      "sah": "Мин Маша чороону оҥоруутун көрдүм.",
+      "en": "I watched Masha’s making a goblet.",
+      "tags": "I Masha goblet-ACC make-GER-3sP.ACC watch-PAST-1sS (object of verb)",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 3, "text": "чороону", "type": "lowercase", "fst": "voc", "root": "чороон+N", "affixes": "+ACC"},
+         {"pos": 4, "text": "оҥоруутун", "type": "lowercase", "fst": "voc", "root": "оҥор+V", "affixes": "+NMLZ#2+POSS.3SG.ACC"},
+         {"pos": 5, "text": "көрдүм", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+PST.1SG"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   },   
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 6,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "The external distribution of clauses/nominalizations",
+      "section": "5",
+      "reference": "",
+      "notes": "With this theoretical background in hand, let us begin exploring the various syntactic properties that reveal differences among the different forms of complementation in Sakha. A first such difference concerns their external distribution—what positions they can occupy within a matrix clause, and what grammatical functions they can bear in that clause. In this respect, participial clauses clearly pattern with gerunds, and not with finite CPs. A gerund can occupy any position that a simple NP can occupy in Sakha: it can appear in direct object position ((5a)), in subject position of a transitive clause ((5b)), as the object of a postposition ((5c)), or as the sole argument of an unaccusative verb ((5d)).",
+      "sah": "Миша харчы сүттэриитэ эйигин хомотто.",
+      "en": "Masha’s losing money upset you.",
+      "tags": "Misha money lose-GER-3sP you.ACC upset-PAST.3sS (transitive subject)",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
+         {"pos": 2, "text": "харчы", "type": "lowercase", "fst": "voc", "root": "харчы+N"},
+         {"pos": 3, "text": "сүттэриитэ", "type": "lowercase", "fst": "voc", "root": "сүт+V", "affixes": "+CSTV+NMLZ#2+POSS.3SG"},
+         {"pos": 4, "text": "эйигин", "type": "lowercase", "fst": "voc", "root": "эн+Pron", "affixes": "+ACC"},
+         {"pos": 5, "text": "хомотто", "type": "lowercase", "fst": "voc", "root": "хомой+V", "affixes": "+CSTV+PST.3SG"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 6,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "The external distribution of clauses/nominalizations",
+      "section": "5c",
+      "reference": "9-28-07",
+      "notes": "With this theoretical background in hand, let us begin exploring the various syntactic properties that reveal differences among the different forms of complementation in Sakha. A first such difference concerns their external distribution—what positions they can occupy within a matrix clause, and what grammatical functions they can bear in that clause. In this respect, participial clauses clearly pattern with gerunds, and not with finite CPs. A gerund can occupy any position that a simple NP can occupy in Sakha: it can appear in direct object position ((5a)), in subject position of a transitive clause ((5b)), as the object of a postposition ((5c)), or as the sole argument of an unaccusative verb ((5d)).",
+      "sah": "Мин эһиги кыайыыгыт туһунан иһиттим.",
+      "en": "I heard about your winning.",
+      "tags": "I you win-GER-2pP about hear-PAST-1sS (about= side-3s-INST) (object of P)",
+      "id": 3,
+      "parses": [
+         {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+         {"pos": 2, "text": "эһиги", "type": "lowercase", "fst": "voc", "root": "эһиги+Pron"},
+         {"pos": 3, "text": "кыайыыгыт", "type": "lowercase", "fst": "voc", "root": "кыай+V", "affixes": "+NMLZ#2+POSS.2PL"},
+         {"pos": 4, "text": "туһунан", "type": "lowercase", "fst": "voc", "root": "тус+N", "affixes": "+POSS.3SG.INST"},
+         {"pos": 5, "text": "иһиттим", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.1SG"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 6,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "The external distribution of clauses/nominalizations",
+      "section": "5d",
+      "reference": "8-13-08",
+      "notes": "With this theoretical background in hand, let us begin exploring the various syntactic properties that reveal differences among the different forms of complementation in Sakha. A first such difference concerns their external distribution—what positions they can occupy within a matrix clause, and what grammatical functions they can bear in that clause. In this respect, participial clauses clearly pattern with gerunds, and not with finite CPs. A gerund can occupy any position that a simple NP can occupy in Sakha: it can appear in direct object position ((5a)), in subject position of a transitive clause ((5b)), as the object of a postposition ((5c)), or as the sole argument of an unaccusative verb ((5d)).",
+      "sah": "Маша массыынаны атыылаһыыта чуолкайданна.",
+      "en": "Masha’s buying a car became certain.",
+      "tags": "Masha car-ACC buy-GER-3sS become.clear-PAST.3sS (Arg of unacc)",
+      "id": 4,
+      "parses": [
+         {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 2, "text": "массыынаны", "type": "lowercase", "fst": "voc", "root": "массыына+N", "affixes": "+ACC"},
+         {"pos": 3, "text": "атыылаһыыта", "type": "lowercase", "fst": "voc", "root": "атыы+N", "affixes": "+VRBLZ#1+RECP+NMLZ#2+POSS.3SG"},
+         {"pos": 4, "text": "чуолкайданна", "type": "lowercase", "fst": "voc", "root": "чуолкай+Adj", "affixes": "+VRBLZ#1+REFL/PASS+PST.3SG"},
+         {"pos": 5, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

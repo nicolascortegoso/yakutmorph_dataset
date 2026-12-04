@@ -1,0 +1,94 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 7,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "The external distribution of clauses/nominalizations",
+      "section": "7a",
+      "reference": "NV:363",
+      "notes": "In contrast, finite CPs only appear in a subset of these positions, as shown in (7). They can function as the object of a verb ((7a)), or as the sole argument of an unaccusative predicate ((7d)), but not as the subject of a transitive clause ((7b)) or the argument of a postposition ((7c)).",
+      "sah": "Сардаана бүгүн Айсен кэлэр диэн иһиттэ.",
+      "en": "Sardaana heard that Aisen is coming today.",
+      "tags": "Sardaana today Aisen come-AOR.3sS that hear-PAST.3sS (object of verb)",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Сардаана", "type": "title", "fst": "voc", "root": "сардаана+N"},
+         {"pos": 2, "text": "бүгүн", "type": "lowercase", "fst": "voc", "root": "бүгүн+Adv"},
+         {"pos": 3, "text": "Айсен", "type": "title", "fst": "voc", "root": "айсен+N"},
+         {"pos": 4, "text": "кэлэр", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+PART_PRES"},
+         {"pos": 5, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+         {"pos": 6, "text": "иһиттэ", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.3SG"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
+      ]
+   },    
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 7,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "The external distribution of clauses/nominalizations",
+      "section": "7b",
+      "reference": "reconstructed",
+      "notes": "In contrast, finite CPs only appear in a subset of these positions, as shown in (7). They can function as the object of a verb ((7a)), or as the sole argument of an unaccusative predicate ((7d)), but not as the subject of a transitive clause ((7b)) or the argument of a postposition ((7c)).",
+      "sah": "Сааска Баасканы үөхтэ диэн биһигини сөхпүтэ.",
+      "en": "That Saaska scolded Baaska surprised us.",
+      "tags": "Saaska Baaska-ACC scold-PAST.3sS that us-ACC surprise-PTPL-3sS (subject)",
+      "skip": "true",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Сааска", "type": "title", "fst": "voc", "root": "саас+N", "affixes": "+DAT"},
+         {"pos": 2, "text": "Баасканы", "type": "title", "fst": "syl", "root": "бааска+N", "affixes": "+ACC"},
+         {"pos": 3, "text": "үөхтэ", "type": "lowercase", "fst": "voc", "root": "үөх+V", "affixes": "+PST.3SG"},
+         {"pos": 4, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+         {"pos": 5, "text": "биһигини", "type": "lowercase", "fst": "voc", "root": "биһиги+Pron", "affixes": "+ACC"},
+         {"pos": 6, "text": "сөхпүтэ", "type": "lowercase", "fst": "voc", "root": "сөх+V", "affixes": "+PART_PAST+POSS.3SG"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 7,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "The external distribution of clauses/nominalizations",
+      "section": "7c",
+      "reference": "9-4-07",
+      "notes": "In contrast, finite CPs only appear in a subset of these positions, as shown in (7). They can function as the object of a verb ((7a)), or as the sole argument of an unaccusative predicate ((7d)), but not as the subject of a transitive clause ((7b)) or the argument of a postposition ((7c)).",
+      "sah": "Маша Миша барда диэн кытта дьиэни хомуйда.",
+      "en": "Masha cleaned the house with (immediately after) Misha left.",
+      "tags": "Masha Misha leave-PAST.3sS that with house-ACC clean-PAST.3sS (object of P)",
+      "skip": "true",
+      "id": 3,
+      "parses": [
+         {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 2, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
+         {"pos": 3, "text": "барда", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+PST.3SG"},
+         {"pos": 4, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+         {"pos": 5, "text": "кытта", "type": "lowercase", "fst": "voc", "root": "кытын+V", "affixes": "+CONV#2"},
+         {"pos": 6, "text": "дьиэни", "type": "lowercase", "fst": "voc", "root": "дьиэ+N", "affixes": "+ACC"},
+         {"pos": 7, "text": "хомуйда", "type": "lowercase", "fst": "voc", "root": "хомуй+V", "affixes": "+PST.3SG"},
+         {"pos": 8, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 7,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "The external distribution of clauses/nominalizations",
+      "section": "7d",
+      "reference": "",
+      "notes": "In contrast, finite CPs only appear in a subset of these positions, as shown in (7). They can function as the object of a verb ((7a)), or as the sole argument of an unaccusative predicate ((7d)), but not as the subject of a transitive clause ((7b)) or the argument of a postposition ((7c)).",
+      "sah": "Маша эһиил Москваҕа барара диэн чуолкайданна.",
+      "en": "It became clear that Masha will go to Moscow next year.",
+      "tags": "Masha next.year Moscow-DAT go-FUT.3sS that become.certain-PAST.3sS (argument of unacc)",
+      "id": 4,
+      "parses": [
+         {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маш+N", "affixes": "+POSS.3SG"},
+         {"pos": 2, "text": "эһиил", "type": "lowercase", "fst": "voc", "root": "эһиил+Adv"},
+         {"pos": 3, "text": "Москваҕа", "type": "title", "fst": "aff", "root": "москва+N", "affixes": "+DAT"},
+         {"pos": 4, "text": "барара", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+PART_PRES+POSS.3SG"},
+         {"pos": 5, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
+         {"pos": 6, "text": "чуолкайданна", "type": "lowercase", "fst": "voc", "root": "чуолкай+Adj", "affixes": "+VRBLZ#1+REFL/PASS+PST.3SG"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

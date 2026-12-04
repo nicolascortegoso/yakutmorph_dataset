@@ -1,0 +1,44 @@
+[
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 16,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "The nature of DP in event nominals, compared to HP in participle clauses",
+      "section": "23a",
+      "reference": "10-10-07",
+      "notes": "Now consider then the subjects of participial clauses and gerunds. We do not observe any difference in case when the subject is a simple one, because of the loss of the nominative-genitive distinction on such NPs. But when the subject is a possessive DP, a different in case does appear: the subject of the gerund may be marked as genitive, whereas the subject is of the participial phrase cannot be.",
+      "sah": "Маша аҕатын тэрилтэни салайыыта.",
+      "en": "Masha’s father’s management of the company.",
+      "tags": "Masha father-3sP-GEN company-ACC manage-GER-3sS (Genitive in gerund)",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 2, "text": "аҕатын", "type": "lowercase", "fst": "voc", "root": "аҕа+N", "affixes": "+POSS.3SG.ACC"},
+         {"pos": 3, "text": "тэрилтэни", "type": "lowercase", "fst": "voc", "root": "тэрий+V", "affixes": "+NMLZ#8+ACC"},
+         {"pos": 4, "text": "салайыыта", "type": "lowercase", "fst": "voc", "root": "салай+V", "affixes": "+NMLZ#2+POSS.3SG"},
+         {"pos": 5, "text": ".", "type": "period", "fst": null}
+      ]
+   },    
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 16,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "The nature of DP in event nominals, compared to HP in participle clauses",
+      "section": "23b",
+      "reference": "",
+      "notes": "Now consider then the subjects of participial clauses and gerunds. We do not observe any difference in case when the subject is a simple one, because of the loss of the nominative-genitive distinction on such NPs. But when the subject is a possessive DP, a different in case does appear: the subject of the gerund may be marked as genitive, whereas the subject is of the participial phrase cannot be.",
+      "sah": "Маша аҕата бу миини сөбүлүүрэ үчүгэй.",
+      "en": "It is good that Masha’s father likes this soup.",
+      "tags": "Masha father-3sP this soup-ACC like-AOR-3sP good (Nominative in PtplP)",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 2, "text": "аҕата", "type": "lowercase", "fst": "voc", "root": "аҕа+N", "affixes": "+POSS.3SG"},
+         {"pos": 3, "text": "бу", "type": "lowercase", "fst": "voc", "root": "бу+Pron"},
+         {"pos": 4, "text": "миини", "type": "lowercase", "fst": "voc", "root": "миин+N", "affixes": "+ACC"},
+         {"pos": 5, "text": "сөбүлүүрэ", "type": "lowercase", "fst": "voc", "root": "сөбүлээ+V", "affixes": "+PART_PRES+POSS.3SG"},
+         {"pos": 6, "text": "үчүгэй", "type": "lowercase", "fst": "voc", "root": "үчүгэй+Adj"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

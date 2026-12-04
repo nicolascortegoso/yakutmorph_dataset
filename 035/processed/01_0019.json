@@ -1,0 +1,82 @@
+[
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 14,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "Nominalizations without the highest agreement bearing head",
+        "section": "19a",
+        "reference": "",
+        "notes": "Now let us consider gerund phrases that do not bear possessive agreement. These are quite different from bare participle phrases: gerund phrases without possessive agreement have essentially the same NP-like distribution as gerund phrases with possessive agreement. (19a) shows that the gerund form of a verb cannot be used as the main verb of a matrix clause, either on its own, or as the complement of a non-theta-marking auxiliary. (19b) shows that a relative clause modifier cannot be built out of a gerund form of the verb. (19c) shows that a gerund cannot be the basis of an adjunct modifier when it is uninflected, any more than it can be when it is inflected for the subject (compare (9b) above).",
+        "sah": "Маша миини буһарыы буолар.",
+        "en": "Masha is/was making soup.",
+        "tags": "Masha soup-ACC cook-GER be-AOR (not as main verb, not with aux)",
+        "id": 1,
+        "parses": [
+            {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+            {"pos": 2, "text": "миини", "type": "lowercase", "fst": "voc", "root": "миин+N", "affixes": "+ACC"},
+            {"pos": 3, "text": "буһарыы", "type": "lowercase", "fst": "voc", "root": "бус+V", "affixes": "+CSTV+CONV#2"},
+            {"pos": 4, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_PRES"},
+            {"pos": 5, "text": ".", "type": "period", "fst": null}
+        ]
+    },    
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 14,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "Nominalizations without the highest agreement bearing head",
+        "section": "19a",
+        "reference": "",
+        "notes": "Now let us consider gerund phrases that do not bear possessive agreement. These are quite different from bare participle phrases: gerund phrases without possessive agreement have essentially the same NP-like distribution as gerund phrases with possessive agreement. (19a) shows that the gerund form of a verb cannot be used as the main verb of a matrix clause, either on its own, or as the complement of a non-theta-marking auxiliary. (19b) shows that a relative clause modifier cannot be built out of a gerund form of the verb. (19c) shows that a gerund cannot be the basis of an adjunct modifier when it is uninflected, any more than it can be when it is inflected for the subject (compare (9b) above).",
+        "sah": "Маша миини буһарыы этэ.",
+        "en": "Masha is/was making soup.",
+        "tags": "Masha soup-ACC cook-GER be-AUX-PAST-3sS (not as main verb, not with aux)",
+        "id": 2,
+        "parses": [
+            {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+            {"pos": 2, "text": "миини", "type": "lowercase", "fst": "voc", "root": "миин+N", "affixes": "+ACC"},
+            {"pos": 3, "text": "буһарыы", "type": "lowercase", "fst": "voc", "root": "бус+V", "affixes": "+CSTV+CONV#2"},
+            {"pos": 4, "text": "этэ", "type": "lowercase", "fst": "voc", "root": "э+Aux", "affixes": "+PST.3SG"},
+            {"pos": 5, "text": ".", "type": "period", "fst": null}
+        ]
+    },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 14,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Nominalizations without the highest agreement bearing head",
+      "section": "19b",
+      "reference": "6-??-07",
+      "notes": "Now let us consider gerund phrases that do not bear possessive agreement. These are quite different from bare participle phrases: gerund phrases without possessive agreement have essentially the same NP-like distribution as gerund phrases with possessive agreement. (19a) shows that the gerund form of a verb cannot be used as the main verb of a matrix clause, either on its own, or as the complement of a non-theta-marking auxiliary. (19b) shows that a relative clause modifier cannot be built out of a gerund form of the verb. (19c) shows that a gerund cannot be the basis of an adjunct modifier when it is uninflected, any more than it can be when it is inflected for the subject (compare (9b) above).",
+      "sah": "Маша буһарыы миинэ.",
+      "en": "the soup that Masha made",
+      "tags": "Masha make-GER soup-3sP (not as relative clause)",
+      "id": 3,
+      "parses": [
+         {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 2, "text": "буһарыы", "type": "lowercase", "fst": "voc", "root": "бус+V", "affixes": "+CSTV+NMLZ#2"},
+         {"pos": 3, "text": "миинэ", "type": "lowercase", "fst": "voc", "root": "миин+N", "affixes": "+POSS.3SG"},
+         {"pos": 4, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+      "page": 14,
+      "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+      "topic": "Nominalizations without the highest agreement bearing head",
+      "section": "19c",
+      "reference": "6-??-07",
+      "notes": "Now let us consider gerund phrases that do not bear possessive agreement. These are quite different from bare participle phrases: gerund phrases without possessive agreement have essentially the same NP-like distribution as gerund phrases with possessive agreement. (19a) shows that the gerund form of a verb cannot be used as the main verb of a matrix clause, either on its own, or as the complement of a non-theta-marking auxiliary. (19b) shows that a relative clause modifier cannot be built out of a gerund form of the verb. (19c) shows that a gerund cannot be the basis of an adjunct modifier when it is uninflected, any more than it can be when it is inflected for the subject (compare (9b) above).",
+      "sah": "Маша эт атыылаһыы миин буһарда.",
+      "en": "Masha having bought meat made soup.",
+      "tags": "Masha meat buy-GER soup make-PAST.3sS (not as adjunct)",
+      "id": 4,
+      "parses": [
+         {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+         {"pos": 2, "text": "эт", "type": "lowercase", "fst": "voc", "root": "эт+N"},
+         {"pos": 3, "text": "атыылаһыы", "type": "lowercase", "fst": "voc", "root": "атыы+N", "affixes": "+VRBLZ#1+RECP+NMLZ#2"},
+         {"pos": 4, "text": "миин", "type": "lowercase", "fst": "voc", "root": "миин+N"},
+         {"pos": 5, "text": "буһарда", "type": "lowercase", "fst": "voc", "root": "бус+V", "affixes": "+CSTV+PST.3SG"},
+         {"pos": 6, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

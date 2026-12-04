@@ -1,0 +1,21 @@
+[
+    {
+        "source": "Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193",
+        "page": 17,
+        "chapter": "Degrees of Nominalization: Clause-like constituents in Sakha",
+        "topic": "The nature of DP in event nominals, compared to HP in participle clauses",
+        "section": "25",
+        "reference": "",
+        "notes": "When DP is present, then, there are two thematic positions, Spec, vP, assigned the agent role by v, and Spec, DP, assigned the highly underspecified theta-role that is characteristic of specifiers (Barker 1995). Thus, gerunds in Sakha with overt subjects are a kind of control structures, as shown in (25).",
+        "sah": "Маша тэрилтэни салайыыта.",
+        "en": "Masha’s managing the company.",
+        "tags": "Masha company-ACC manage-GER-3sP = [DP Masha[GEN] [NP [vP PRO [VP company manage ] v] –GER ] D+agr ]",
+        "id": 1,
+        "parses": [
+            {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
+            {"pos": 2, "text": "тэрилтэни", "type": "lowercase", "fst": "voc", "root": "тэрий+V", "affixes": "+NMLZ#8+ACC"},
+            {"pos": 3, "text": "салайыыта", "type": "lowercase", "fst": "voc", "root": "салай+V", "affixes": "+NMLZ#2+POSS.3SG"},
+            {"pos": 4, "text": ".", "type": "period", "fst": null}
+        ]
+    }    
+]

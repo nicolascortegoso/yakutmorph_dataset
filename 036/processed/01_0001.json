@@ -1,0 +1,38 @@
+[
+   {
+      "source": "Baker & Vinokurova 2021, in Bárány, Biberauer, Douglas & Vikner (eds.), Syntactic architecture and its consequences III: Inside syntax, pp. 51–67.",
+      "page": 52,
+      "chapter": "Partitive case in Sakha",
+      "topic": "Partitive case in Sakha",
+      "section": "1a",
+      "reference": "Stachowski & Menz 1998: 421, 429)",
+      "notes": "Within the generative program, Case theory has normally gotten started by making a sharp distinction between so-called structural cases, like nominative and accusative, and inherent or semantic cases, like locative, ablative or instrumental, syntactic theory being more integrally concerned with the structural cases. However, it is not clear that this distinction is so well-defined, or that the boundaries between the two phenomena have necessarily been drawn in the right place. As a case in point, consider the so called partitive case in Sakha, exponed by the suffix -tA. A relic of the Old Turkic locative case, in Sakha this is a very specialized case, used only on some objects of verbs in imperative sentences, as in (1).",
+      "sah": "Килиэптэ сиэ.",
+      "en": "Eat some bread or Eat some of the bread.",
+      "tags": "bread-part eat.imp",
+      "id": 1,
+      "parses": [
+         {"pos": 1, "text": "Килиэптэ", "type": "title", "fst": "voc", "root": "килиэп+N", "affixes": "+PRTV"},
+         {"pos": 2, "text": "сиэ", "type": "lowercase", "fst": "voc", "root": "сиэ+V"},
+         {"pos": 3, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Baker & Vinokurova 2021, in Bárány, Biberauer, Douglas & Vikner (eds.), Syntactic architecture and its consequences III: Inside syntax, pp. 51–67.",
+      "page": 52,
+      "chapter": "Partitive case in Sakha",
+      "topic": "Partitive case in Sakha",
+      "section": "1b",
+      "reference": "",
+      "notes": "Within the generative program, Case theory has normally gotten started by making a sharp distinction between so-called structural cases, like nominative and accusative, and inherent or semantic cases, like locative, ablative or instrumental, syntactic theory being more integrally concerned with the structural cases. However, it is not clear that this distinction is so well-defined, or that the boundaries between the two phenomena have necessarily been drawn in the right place. As a case in point, consider the so called partitive case in Sakha, exponed by the suffix -tA. A relic of the Old Turkic locative case, in Sakha this is a very specialized case, used only on some objects of verbs in imperative sentences, as in (1).",
+      "sah": "Кинигэтэ атыылас.",
+      "en": "Buy any book. (Not: #Buy some of the book).",
+      "tags": "book-part buy.imp",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Кинигэтэ", "type": "title", "fst": "voc", "root": "кинигэ+N", "affixes": "+PRTV"},
+         {"pos": 2, "text": "атыылас", "type": "lowercase", "fst": "voc", "root": "атыы+N", "affixes": "+VRBLZ#1+RECP"}
+         {"pos": 3, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

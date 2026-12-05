@@ -64,10 +64,10 @@
     "ru": "Река Лена впадает в Северный Ледовитый океан.",
     "id": 4,
     "parses": [
-      {"pos": 1, "text": "Лена", "type": "title", "fst": "aff", "root": "лена+PN"},
+      {"pos": 1, "text": "Лена", "type": "title", "fst": "aff", "root": "лена+N"},
       {"pos": 2, "text": "өрүс", "type": "lowercase", "fst": "voc", "root": "өрүс+N"},
-      {"pos": 3, "text": "Хотугу", "type": "title", "fst": "voc", "root": "хоту+PN", "affixes": "+ADJZ#4"},
-      {"pos": 4, "text": "Муустаах", "type": "title", "fst": "voc", "root": "муус+PN", "affixes": "+ADJZ#1"},
+      {"pos": 3, "text": "Хотугу", "type": "title", "fst": "voc", "root": "хоту+N", "affixes": "+ADJZ#4"},
+      {"pos": 4, "text": "Муустаах", "type": "title", "fst": "voc", "root": "муус+N", "affixes": "+ADJZ#1"},
       {"pos": 5, "text": "океаҥҥа", "type": "lowercase", "fst": "voc", "root": "океан+N", "affixes": "+DAT"},
       {"pos": 6, "text": "түһэр", "type": "lowercase", "fst": "voc", "root": "түс+V", "affixes": "+PART_PRES"},
       {"pos": 7, "text": ".", "type": "period", "fst": null}
@@ -146,7 +146,7 @@
     "id": 8,
     "parses": [
       {"pos": 1, "text": "Эн", "type": "title", "fst": "voc", "root": "эн+Pron"},
-      {"pos": 2, "text": "Мэхээлэни", "type": "title", "fst": "aff", "root": "мэхээлэ+PN", "affixes": "+ACC"},
+      {"pos": 2, "text": "Мэхээлэни", "type": "title", "fst": "aff", "root": "мэхээлэ+N", "affixes": "+ACC"},
       {"pos": 3, "text": "тоҕо", "type": "lowercase", "fst": "voc", "root": "тоҕо+Adv"},
       {"pos": 4, "text": "куруук", "type": "lowercase", "fst": "voc", "root": "куруук+Adv"},
       {"pos": 5, "text": "үтүрүйэҕин", "type": "lowercase", "fst": "voc", "root": "үтүрүй+V", "affixes": "+PART_PRES+2SG"},
@@ -233,7 +233,7 @@
       {"pos": 9, "text": "ини", "type": "lowercase", "fst": "voc", "root": "ини+N"},
       {"pos": 10, "text": "-", "type": "hyphen", "fst": null},
       {"pos": 11, "text": "бии", "type": "lowercase", "fst": "voc", "root": "бии+N"},
-      {"pos": 12, "text": "Дьөгүөрэптэр", "type": "title", "fst": "aff", "root": "дьөгүөрэп+PN", "affixes": "+PL"},
+      {"pos": 12, "text": "Дьөгүөрэптэр", "type": "title", "fst": "aff", "root": "дьөгүөрэп+N", "affixes": "+PL"},
       {"pos": 13, "text": "олороллор", "type": "lowercase", "fst": "voc", "root": "олор+V", "affixes": "+PART_PRES+PL"},
       {"pos": 14, "text": ".", "type": "period", "fst": null}
     ]
@@ -253,7 +253,7 @@
       {"pos": 2, "text": "илин", "type": "lowercase", "fst": "voc", "root": "илин+N"},
       {"pos": 3, "text": "уһугар", "type": "lowercase", "fst": "voc", "root": "уһук+N", "affixes": "+POSS.3SG.DAT"},
       {"pos": 4, "text": "убайдара", "type": "lowercase", "fst": "voc", "root": "убай+N", "affixes": "+PL+POSS.3SG"},
-      {"pos": 5, "text": "Мэхээлэ", "type": "title", "fst": "aff", "root": "мэхээлэ+PN"},
+      {"pos": 5, "text": "Мэхээлэ", "type": "title", "fst": "aff", "root": "мэхээлэ+N"},
       {"pos": 6, "text": "олорор", "type": "lowercase", "fst": "voc", "root": "олор+V", "affixes": "+PART_PRES"},
       {"pos": 7, "text": ".", "type": "period", "fst": null}
     ]
@@ -271,7 +271,7 @@
     "parses": [
       {"pos": 1, "text": "Орто", "type": "title", "fst": "voc", "root": "орто+N"},
       {"pos": 2, "text": "быраат", "type": "lowercase", "fst": "voc", "root": "быраат+N"},
-      {"pos": 3, "text": "Киргиэлэй", "type": "title", "fst": "aff", "root": "киргиэлэй+PN"},
+      {"pos": 3, "text": "Киргиэлэй", "type": "title", "fst": "aff", "root": "киргиэлэй+N"},
       {"pos": 4, "text": "кырдал", "type": "lowercase", "fst": "voc", "root": "кырдал+N"},
       {"pos": 5, "text": "кутуругар", "type": "lowercase", "fst": "voc", "root": "кутурук+N", "affixes": "+POSS.3SG.DAT"},
       {"pos": 6, "text": "олорор", "type": "lowercase", "fst": "voc", "root": "олор+V", "affixes": "+PART_PRES"},
@@ -314,12 +314,12 @@
     "ru": "Старик Николай сегодня с самого рассвета мелет (и продолжает молоть в момент речи) зерно старухе Мавре к Рождеству.",
     "id": 16,
     "parses": [
-      {"pos": 1, "text": "Ньукулай", "type": "title", "fst": "voc", "root": "ньукулай+PN"},
+      {"pos": 1, "text": "Ньукулай", "type": "title", "fst": "voc", "root": "ньукулай+N"},
       {"pos": 2, "text": "оҕонньор", "type": "lowercase", "fst": "voc", "root": "оҕонньор+N"},
       {"pos": 3, "text": "бүгүн", "type": "lowercase", "fst": "voc", "root": "бүгүн+Adv"},
       {"pos": 4, "text": "халлаан", "type": "lowercase", "fst": "voc", "root": "халлаан+N"},
       {"pos": 5, "text": "сырдыаҕыттан", "type": "lowercase", "fst": "voc", "root": "сырдаа+V", "affixes": "+PART_FUT+POSS.3SG.ABL"},
-      {"pos": 6, "text": "Маабыра", "type": "title", "fst": "aff", "root": "маабыра+PN"},
+      {"pos": 6, "text": "Маабыра", "type": "title", "fst": "aff", "root": "маабыра+N"},
       {"pos": 7, "text": "эмээхсин", "type": "lowercase", "fst": "voc", "root": "эмээхсин+N"},
       {"pos": 8, "text": "ороһуостубаҕа", "type": "lowercase", "fst": "voc", "root": "ороһуостуба+N", "affixes": "+DAT"},
       {"pos": 9, "text": "сиир", "type": "lowercase", "fst": "voc", "root": "сиэ+V", "affixes": "+PART_PRES"},
@@ -340,7 +340,7 @@
     "id": 17,
     "parses": [
       {"pos": 1, "text": "Сэбирдэх", "type": "title", "fst": "voc", "root": "сэбирдэх+N"},
-      {"pos": 2, "text": "Уйбаан", "type": "title", "fst": "aff", "root": "уйбаан+PN"},
+      {"pos": 2, "text": "Уйбаан", "type": "title", "fst": "aff", "root": "уйбаан+N"},
       {"pos": 3, "text": "...", "type": "ellipsis", "fst": null},
       {"pos": 4, "text": "куйуурун", "type": "lowercase", "fst": "voc", "root": "куйуур+N", "affixes": "+POSS.3SG.ACC"},
       {"pos": 5, "text": "абырахтана", "type": "lowercase", "fst": "voc", "root": "абырах+N", "affixes": "+VRBLZ#1+REFL/PASS+CONV#2"},

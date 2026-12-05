@@ -10,9 +10,9 @@
       "ru": "Иван и Петр (Иван с Петром) уехали на охоту.",
       "id": 1,
       "parses": [
-         {"pos": 1, "text": "Иван", "type": "title", "fst": "aff", "root": "иван+PN"},
+         {"pos": 1, "text": "Иван", "type": "title", "fst": "aff", "root": "иван+N"},
          {"pos": 2, "text": ",", "type": "comma", "fst": null},
-         {"pos": 3, "text": "Петр", "type": "title", "fst": "aff", "root": "петр+PN"},
+         {"pos": 3, "text": "Петр", "type": "title", "fst": "aff", "root": "петр+N"},
          {"pos": 4, "text": "буолан", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV#1"},
          {"pos": 5, "text": "бултуу", "type": "lowercase", "fst": "voc", "root": "булт+N", "affixes": "+VRBLZ#1+NMLZ#2"},
          {"pos": 6, "text": "таҕыстылар", "type": "lowercase", "fst": "voc", "root": "таҕыс+V", "affixes": "+PST.3PL"},
@@ -30,9 +30,9 @@
       "ru": "Иван и Петр (Иван с Петром) уехали на охоту.",
       "id": 2,
       "parses": [
-         {"pos": 1, "text": "Иван", "type": "title", "fst": "aff", "root": "иван+PN"},
+         {"pos": 1, "text": "Иван", "type": "title", "fst": "aff", "root": "иван+N"},
          {"pos": 2, "text": ",", "type": "comma", "fst": null},
-         {"pos": 3, "text": "Петр", "type": "title", "fst": "aff", "root": "петр+PN"},
+         {"pos": 3, "text": "Петр", "type": "title", "fst": "aff", "root": "петр+N"},
          {"pos": 4, "text": "буоланнар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV#1+PL"},
          {"pos": 5, "text": "бултуу", "type": "lowercase", "fst": "voc", "root": "булт+N", "affixes": "+VRBLZ#1+NMLZ#2"},
          {"pos": 6, "text": "таҕыстылар", "type": "lowercase", "fst": "voc", "root": "таҕыс+V", "affixes": "+PST.3PL"},
@@ -197,7 +197,7 @@
     "id": 11,
     "parses": [
       {"pos": 1, "text": "Иннокентий", "type": "title", "fst": "aff", "root": "иннокентий+N"},
-      {"pos": 2, "text": "Михайлович", "type": "title", "fst": "aff", "root": "михайлович+PN"},
+      {"pos": 2, "text": "Михайлович", "type": "title", "fst": "aff", "root": "михайлович+N"},
       {"pos": 3, "text": "сааһын", "type": "lowercase", "fst": "voc", "root": "саас+N", "affixes": "+POSS.3SG.ACC"},
       {"pos": 4, "text": "тухары", "type": "lowercase", "fst": "voc", "root": "тухары+POST"},
       {"pos": 5, "text": "бастаан", "type": "lowercase", "fst": "voc", "root": "бас+N", "affixes": "+VRBLZ#1+CONV#1"},

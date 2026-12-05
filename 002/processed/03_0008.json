@@ -38,9 +38,9 @@
     "ru": "Меня восторженно встретили Клавдия Ивановна Кирсанова и Ярославский, обняли, расцеловали.",
     "id": 2,
     "parses": [
-      {"pos": 1, "text": "Клавдия", "type": "title", "fst": "aff", "root": "клавдия+PN"},
-      {"pos": 2, "text": "Ивановна", "type": "title", "fst": "aff", "root": "ивановна+PN"},
-      {"pos": 3, "text": "Кирсанова", "type": "title", "fst": "aff", "root": "кирсанова+PN"},
+      {"pos": 1, "text": "Клавдия", "type": "title", "fst": "aff", "root": "клавдия+N"},
+      {"pos": 2, "text": "Ивановна", "type": "title", "fst": "aff", "root": "ивановна+N"},
+      {"pos": 3, "text": "Кирсанова", "type": "title", "fst": "aff", "root": "кирсанова+N"},
       {"pos": 4, "text": "уонна", "type": "lowercase", "fst": "voc", "root": "уонна+CONJ"},
       {"pos": 5, "text": "Ярославскай", "type": "title", "fst": "voc", "root": "ярославскай+Adj"},
       {"pos": 6, "text": "миигин", "type": "lowercase", "fst": "voc", "root": "мин+Pron", "affixes": "+ACC"},
@@ -68,7 +68,7 @@
     "id": 4,
     "parses": [
       {"pos": 1, "text": "Биирдэ", "type": "title", "fst": "voc", "root": "биир+Num", "affixes": "+ADVZ#8"},
-      {"pos": 2, "text": "Микиитэ", "type": "title", "fst": "aff", "root": "микиитэ+PN"},
+      {"pos": 2, "text": "Микиитэ", "type": "title", "fst": "aff", "root": "микиитэ+N"},
       {"pos": 3, "text": "эһэтэ", "type": "lowercase", "fst": "voc", "root": "эһэ+N", "affixes": "+POSS.3SG"},
       {"pos": 4, "text": "дьиэ", "type": "lowercase", "fst": "voc", "root": "дьиэ+N"},
       {"pos": 5, "text": "таһыттан", "type": "lowercase", "fst": "voc", "root": "тас+N", "affixes": "+POSS.3SG.ABL"},

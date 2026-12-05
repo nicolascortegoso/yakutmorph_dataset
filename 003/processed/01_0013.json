@@ -32,7 +32,7 @@
     "parses": [
         {"pos": 1, "text": "Ой", "type": "title", "fst": "voc", "root": "ой+INJ"},
         {"pos": 2, "text": ",", "type": "comma", "fst": null},
-        {"pos": 3, "text": "Сергей", "type": "title", "fst": "voc", "root": "сергей+PN"},
+        {"pos": 3, "text": "Сергей", "type": "title", "fst": "voc", "root": "сергей+N"},
         {"pos": 4, "text": ",", "type": "comma", "fst": null},
         {"pos": 5, "text": "эн", "type": "lowercase", "fst": "voc", "root": "эн+Pron"},
         {"pos": 6, "text": "манна", "type": "lowercase", "fst": "voc", "root": "бу+Pron", "affixes": "+LOC"},
@@ -350,7 +350,7 @@
       {"pos": 4, "text": "аҕабыт", "type": "lowercase", "fst": "voc", "root": "аҕа+N", "affixes": "+POSS.1PL"},
       {"pos": 5, "text": "кыыһыгар", "type": "lowercase", "fst": "voc", "root": "кыыс+N", "affixes": "+POSS.3SG.DAT"},
       {"pos": 6, "text": ",", "type": "comma", "fst": null},
-      {"pos": 7, "text": "Таня", "type": "title", "fst": "aff", "root": "таня+PN"},
+      {"pos": 7, "text": "Таня", "type": "title", "fst": "aff", "root": "таня+N"},
       {"pos": 8, "text": "итини", "type": "lowercase", "fst": "voc", "root": "ити+Pron", "affixes": "+ACC"},
       {"pos": 9, "text": "этэн", "type": "lowercase", "fst": "voc", "root": "эт+V", "affixes": "+CONV#1"},
       {"pos": 10, "text": "бэрт", "type": "lowercase", "fst": "voc", "root": "бэрт+Adj"},
@@ -372,7 +372,7 @@
     "ru": "Саргылана шибко позволит себя обидеть.",
     "id": 21,
     "parses": [
-      {"pos": 1, "text": "Саргылаана", "type": "title", "fst": "aff", "root": "саргылаана+PN"},
+      {"pos": 1, "text": "Саргылаана", "type": "title", "fst": "aff", "root": "саргылаана+N"},
       {"pos": 2, "text": "атаҕастатан", "type": "lowercase", "fst": "voc", "root": "атаҕастаа+V", "affixes": "+CAUS+CONV#1"},
       {"pos": 3, "text": "бэрт", "type": "lowercase", "fst": "voc", "root": "бэрт+Adj"},
       {"pos": 4, "text": ".", "type": "period", "fst": null}

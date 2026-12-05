@@ -43,7 +43,7 @@
       "ru": "Петя слушает музыку.",
       "id": 3,
       "parses": [
-         {"pos": 1,"text": "Петя","type": "title","fst": "aff","root": "петя+PN"},
+         {"pos": 1,"text": "Петя","type": "title","fst": "aff","root": "петя+N"},
          {"pos": 2,"text": "музыка","type": "lowercase","fst": "voc","root": "музыка+N"},
          {"pos": 3,"text": "истэр","type": "lowercase","fst": "voc","root": "иһит+V","affixes": "+PART_PRES"},
          {"pos": 4,"text": ".","type": "period","fst": null}
@@ -77,7 +77,7 @@
       "id": 5,
       "parses": [
          {"pos": 1,"text": "Сельсовет","type": "title","fst": "voc","root": "сельсовет+N"},
-         {"pos": 2,"text": "Потаповы","type": "title","fst": "aff","root": "потапов+PN","affixes": "+ACC"},
+         {"pos": 2,"text": "Потаповы","type": "title","fst": "aff","root": "потапов+N","affixes": "+ACC"},
          {"pos": 3,"text": "киномеханигынан","type": "lowercase","fst": "voc","root": "киномеханик+N","affixes": "+POSS.3SG.INST"},
          {"pos": 4,"text": "анаабыт","type": "lowercase","fst": "voc","root": "анаа+V","affixes": "+PART_PAST"},
          {"pos": 5,"text": ".","type": "period","fst": null}
@@ -94,7 +94,7 @@
       "ru": "Потапов назначен киномехаником.",
       "id": 6,
       "parses": [
-         {"pos": 1,"text": "Потапов","type": "title","fst": "aff","root": "потапов+PN"},
+         {"pos": 1,"text": "Потапов","type": "title","fst": "aff","root": "потапов+N"},
          {"pos": 2,"text": "киномеханигынан","type": "lowercase","fst": "voc","root": "киномеханик+N","affixes": "+POSS.3SG.INST"},
          {"pos": 3,"text": "анаммыт","type": "lowercase","fst": "voc","root": "анаа+V","affixes": "+REFL/PASS+PART_PAST"},
          {"pos": 4,"text": ".","type": "period","fst": null}

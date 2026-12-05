@@ -12,7 +12,7 @@
     "parses": [
       {"pos": 1, "text": "Ээ", "type": "title", "fst": "voc", "root": "ээ+MOD"},
       {"pos": 2, "text": ",", "type": "comma", "fst": null},
-      {"pos": 3, "text": "Сөдүөччүйэ", "type": "title", "fst": "aff", "root": "сөдүөччүйэ+PN"},
+      {"pos": 3, "text": "Сөдүөччүйэ", "type": "title", "fst": "aff", "root": "сөдүөччүйэ+N"},
       {"pos": 4, "text": ",", "type": "comma", "fst": null},
       {"pos": 5, "text": "кэбис", "type": "lowercase", "fst": "voc", "root": "кэбис+V"},
       {"pos": 6, "text": "доҕор", "type": "lowercase", "fst": "voc", "root": "доҕор+N"},
@@ -52,7 +52,7 @@
     "parses": [
       {"pos": 1, "text": "Эн", "type": "title", "fst": "voc", "root": "эн+Pron"},
       {"pos": 2, "text": "ити", "type": "lowercase", "fst": "voc", "root": "ити+Pron"},
-      {"pos": 3, "text": "Машаны", "type": "title", "fst": "aff", "root": "маша+PN", "affixes": "+ACC"},
+      {"pos": 3, "text": "Машаны", "type": "title", "fst": "aff", "root": "маша+N", "affixes": "+ACC"},
       {"pos": 4, "text": "кытта", "type": "lowercase", "fst": "voc", "root": "кытын+V", "affixes": "+CONV#2"},
       {"pos": 5, "text": "сылдьаҕын", "type": "lowercase", "fst": "voc", "root": "сырыт+V", "affixes": "+PART_PRES+2SG"},
       {"pos": 6, "text": "даҕаны", "type": "lowercase", "fst": "voc", "root": "даҕаны+Part"},
@@ -221,8 +221,8 @@
     "ru": "Егоров с Адамовым выбрались в поселок, чтобы добыть немного «продуктов для военных товарищей».",
     "id": 12,
     "parses": [
-      {"pos": 1, "text": "Егоров", "type": "title", "fst": "aff", "root": "егоров+PN"},
-      {"pos": 2, "text": "Адамовтыын", "type": "title", "fst": "aff", "root": "адамов+PN", "affixes": "+COMIT"},
+      {"pos": 1, "text": "Егоров", "type": "title", "fst": "aff", "root": "егоров+N"},
+      {"pos": 2, "text": "Адамовтыын", "type": "title", "fst": "aff", "root": "адамов+N", "affixes": "+COMIT"},
       {"pos": 3, "text": "«", "type": "quotation", "fst": null},
       {"pos": 4, "text": "байыаннай", "type": "lowercase", "fst": "voc", "root": "байыаннай+Adj"},
       {"pos": 5, "text": "табаарыстарга", "type": "lowercase", "fst": "voc", "root": "табаарыс+N", "affixes": "+PL+DAT"},
@@ -641,7 +641,7 @@
       {"pos": 5, "text": ",", "type": "comma", "fst": null},
       {"pos": 6, "text": "―", "type": "dash", "fst": null},
       {"pos": 7, "text": "диэтэ", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+PST.3SG"},
-      {"pos": 8, "text": "Дьөгүөрдээн", "type": "title", "fst": "voc", "root": "дьөгүөрдээн+PN"},
+      {"pos": 8, "text": "Дьөгүөрдээн", "type": "title", "fst": "voc", "root": "дьөгүөрдээн+N"},
       {"pos": 9, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -685,7 +685,7 @@
       {"pos": 5, "text": "...", "type": "ellipsis", "fst": null},
       {"pos": 6, "text": "Ярославскайы", "type": "title", "fst": "voc", "root": "ярославскай+Adj", "affixes": "+ACC"},
       {"pos": 7, "text": "уонна", "type": "lowercase", "fst": "voc", "root": "уонна+CONJ"},
-      {"pos": 8, "text": "Орджоникидзены", "type": "title", "fst": "aff", "root": "орджоникидзены+PN"},
+      {"pos": 8, "text": "Орджоникидзены", "type": "title", "fst": "aff", "root": "орджоникидзены+N"},
       {"pos": 9, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -975,7 +975,7 @@
       {"pos": 4, "text": "этэ", "type": "lowercase", "fst": "voc", "root": "э+V", "affixes": "+PST.3SG"},
       {"pos": 5, "text": ",", "type": "comma", "fst": null},
       {"pos": 6, "text": "мин", "type": "lowercase", "fst": "voc", "root": "мин+Pron"},
-      {"pos": 7, "text": "Баасабын", "type": "title", "fst": "voc", "root": "бааса+PN", "affixes": "+POSS.1SG.ACC"},
+      {"pos": 7, "text": "Баасабын", "type": "title", "fst": "voc", "root": "бааса+N", "affixes": "+POSS.1SG.ACC"},
       {"pos": 8, "text": "кырбаабыт", "type": "lowercase", "fst": "voc", "root": "кырбаа+V", "affixes": "+PART_PAST"},
       {"pos": 9, "text": "этэ", "type": "lowercase", "fst": "voc", "root": "э+V", "affixes": "+PST.3SG"},
       {"pos": 10, "text": "»", "type": "quotation", "fst": null},

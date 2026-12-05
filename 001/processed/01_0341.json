@@ -31,8 +31,8 @@
     "ru": "Иван Егорович что-то многое говорил о пользе денег.",
     "id": 2,
     "parses": [
-      {"pos": 1, "text": "Иван", "type": "title", "fst": "aff", "root": "иван+PN"},
-      {"pos": 2, "text": "Егорович", "type": "title", "fst": "aff", "root": "егорович+PN"},
+      {"pos": 1, "text": "Иван", "type": "title", "fst": "aff", "root": "иван+N"},
+      {"pos": 2, "text": "Егорович", "type": "title", "fst": "aff", "root": "егорович+N"},
       {"pos": 3, "text": "харчы", "type": "lowercase", "fst": "voc", "root": "харчы+N"},
       {"pos": 4, "text": "туһатын", "type": "lowercase", "fst": "voc", "root": "туһа+N", "affixes": "+POSS.3SG.ACC"},
       {"pos": 5, "text": "туһунан", "type": "lowercase", "fst": "voc", "root": "тус+N", "affixes": "+POSS.3SG.INST"},
@@ -188,7 +188,7 @@
     "ru": "Туманов почему-то глубоко вздохнул.",
     "id": 10,
     "parses": [
-      {"pos": 1, "text": "Туманов", "type": "title", "fst": "aff", "root": "туманов+PN"},
+      {"pos": 1, "text": "Туманов", "type": "title", "fst": "aff", "root": "туманов+N"},
       {"pos": 2, "text": "тоҕо", "type": "lowercase", "fst": "voc", "root": "тоҕо+Adv"},
       {"pos": 3, "text": "эрэ", "type": "lowercase", "fst": "voc", "root": "эрэ+Part"},
       {"pos": 4, "text": "дириҥник", "type": "lowercase", "fst": "voc", "root": "дириҥ+Adj", "affixes": "+ADVZ#5"},

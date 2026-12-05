@@ -113,9 +113,9 @@
       {"pos": 2, "text": ",", "type": "comma", "fst": null},
       {"pos": 3, "text": "дьэ", "type": "lowercase", "fst": "voc", "root": "дьэ+MOD"},
       {"pos": 4, "text": "билигин", "type": "lowercase", "fst": "voc", "root": "билигин+Adv"},
-      {"pos": 5, "text": "Сөдүөччүйэ", "type": "title", "fst": "aff", "root": "сөдүөччүйэ+PN"},
+      {"pos": 5, "text": "Сөдүөччүйэ", "type": "title", "fst": "aff", "root": "сөдүөччүйэ+N"},
       {"pos": 6, "text": "уола", "type": "lowercase", "fst": "voc", "root": "уол+N", "affixes": "+POSS.3SG"},
-      {"pos": 7, "text": "Микиитэ", "type": "title", "fst": "aff", "root": "микиитэ+PN"},
+      {"pos": 7, "text": "Микиитэ", "type": "title", "fst": "aff", "root": "микиитэ+N"},
       {"pos": 8, "text": "эһигини", "type": "lowercase", "fst": "voc", "root": "эһиги+Pron", "affixes": "+ACC"},
       {"pos": 9, "text": "кытта", "type": "lowercase", "fst": "voc", "root": "кытын+V", "affixes": "+CONV#2"},
       {"pos": 10, "text": "кэпсэтэрэ", "type": "lowercase", "fst": "voc", "root": "кэпсээ+V", "affixes": "+CAUS+PART_PRES+POSS.3SG"},
@@ -261,7 +261,7 @@
       "ru": "Гаврила ты, наверное, не сможешь прогнать из колхоза!",
       "id": 14,
       "parses": [
-         {"pos": 1, "text": "Хабырылланы", "type": "title", "fst": "voc", "root": "хабырылла+PN", "affixes": "+ACC"},
+         {"pos": 1, "text": "Хабырылланы", "type": "title", "fst": "voc", "root": "хабырылла+N", "affixes": "+ACC"},
          {"pos": 2, "text": "эн", "type": "lowercase", "fst": "voc", "root": "эн+Pron"},
          {"pos": 3, "text": "колхозтан", "type": "lowercase", "fst": "aff", "root": "колхоз+N", "affixes": "+ABL"},
          {"pos": 4, "text": ",", "type": "comma", "fst": null},
@@ -405,7 +405,7 @@
     "ru": "Позвать что ли Михаила Семеновича (Не позвать ли нам Михаила Семеновича).",
     "id": 21,
     "parses": [
-      {"pos": 1, "text": "Михаил", "type": "title", "fst": "aff", "root": "михаил+PN"},
+      {"pos": 1, "text": "Михаил", "type": "title", "fst": "aff", "root": "михаил+N"},
       {"pos": 2, "text": "Семеновиһы", "type": "title", "fst": "aff", "root": "семенович+N", "affixes": "+ACC"},
       {"pos": 3, "text": "ыҥыран", "type": "lowercase", "fst": "voc", "root": "ыҥыр+V", "affixes": "+CONV#1"},
       {"pos": 4, "text": "көрөрбүт", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+PART_PRES+POSS.1PL"},
@@ -501,8 +501,8 @@
     "parses": [
       {"pos": 1, "text": "Баҕар", "type": "title", "fst": "voc", "root": "баҕар+MOD"},
       {"pos": 2, "text": ",", "type": "comma", "fst": null},
-      {"pos": 3, "text": "Сааба", "type": "title", "fst": "aff", "root": "сааба+PN"},
-      {"pos": 4, "text": "Уоһукабы", "type": "title", "fst": "aff", "root": "уоһукап+PN", "affixes": "+ACC"},
+      {"pos": 3, "text": "Сааба", "type": "title", "fst": "aff", "root": "сааба+N"},
+      {"pos": 4, "text": "Уоһукабы", "type": "title", "fst": "aff", "root": "уоһукап+N", "affixes": "+ACC"},
       {"pos": 5, "text": "билэргит", "type": "lowercase", "fst": "voc", "root": "бил+V", "affixes": "+PART_PRES+POSS.2PL"},
       {"pos": 6, "text": "буолаарай", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+POT"},
       {"pos": 7, "text": "?", "type": "question", "fst": null}
@@ -693,7 +693,7 @@
     "id": 38,
     "parses": [
       {"pos": 1, "text": "Эн", "type": "title", "fst": "voc", "root": "эн+Pron"},
-      {"pos": 2, "text": "Нинаны", "type": "title", "fst": "aff", "root": "нина+PN", "affixes": "+ACC"},
+      {"pos": 2, "text": "Нинаны", "type": "title", "fst": "aff", "root": "нина+N", "affixes": "+ACC"},
       {"pos": 3, "text": "билбэтиҥ", "type": "lowercase", "fst": "voc", "root": "бил+V", "affixes": "+NEG+PART_PRES+POSS.2SG"},
       {"pos": 4, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV_COND#1"},
       {"pos": 5, "text": ",", "type": "comma", "fst": null},

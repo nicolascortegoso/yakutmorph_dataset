@@ -28,7 +28,7 @@
     "id": 2,
     "parses": [
       {"pos": 1, "text": "Билигин", "type": "title", "fst": "voc", "root": "билигин+Adv"},
-      {"pos": 2, "text": "Москваҕа", "type": "title", "fst": "aff", "root": "москва+PN", "affixes": "+DAT"},
+      {"pos": 2, "text": "Москваҕа", "type": "title", "fst": "aff", "root": "москва+N", "affixes": "+DAT"},
       {"pos": 3, "text": "ханнык", "type": "lowercase", "fst": "voc", "root": "ханнык+Pron"},
       {"pos": 4, "text": "юбканы", "type": "lowercase", "fst": "aff", "root": "юбка+N", "affixes": "+ACC"},
       {"pos": 5, "text": "кэтэллэрий", "type": "lowercase", "fst": "voc", "root": "кэт+V", "affixes": "+PART_PRES+PL+INT"},
@@ -49,9 +49,9 @@
     "parses": [
       {"pos": 1, "text": "Арааһы", "type": "title", "fst": "voc", "root": "араас+Adj", "affixes": "+ACC"},
       {"pos": 2, "text": "кэтэллэр", "type": "lowercase", "fst": "voc", "root": "кэт+V", "affixes": "+PART_PRES+PL"},
-      {"pos": 3, "text": "Москваҕа", "type": "title", "fst": "aff", "root": "москва+PN", "affixes": "+DAT"},
+      {"pos": 3, "text": "Москваҕа", "type": "title", "fst": "aff", "root": "москва+N", "affixes": "+DAT"},
       {"pos": 4, "text": ",", "type": "comma", "fst": null},
-      {"pos": 5, "text": "Ася", "type": "title", "fst": "aff", "root": "ася+PN"},
+      {"pos": 5, "text": "Ася", "type": "title", "fst": "aff", "root": "ася+N"},
       {"pos": 6, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -146,7 +146,7 @@
     "id": 8,
     "parses": [
       {"pos": 1, "text": "Кинини", "type": "title", "fst": "voc", "root": "кини+Pron", "affixes": "+ACC"},
-      {"pos": 2, "text": "Сеня", "type": "title", "fst": "aff", "root": "сеня+PN"},
+      {"pos": 2, "text": "Сеня", "type": "title", "fst": "aff", "root": "сеня+N"},
       {"pos": 3, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
       {"pos": 4, "text": "ааттыыллара", "type": "lowercase", "fst": "voc", "root": "аат+N", "affixes": "+VRBLZ#1+PART_PRES+PL+POSS.3SG"},
       {"pos": 5, "text": ".", "type": "period", "fst": null}

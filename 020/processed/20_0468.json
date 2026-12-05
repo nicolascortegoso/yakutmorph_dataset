@@ -12,7 +12,7 @@
     "id": 1,
     "parses": [
       {"pos": 1, "text": "Эн", "type": "title", "fst": "voc", "root": "эн+Pron"},
-      {"pos": 2, "text": "Татыйыкка", "type": "title", "fst": "voc", "root": "татыйык+PN", "affixes": "+DAT"},
+      {"pos": 2, "text": "Татыйыкка", "type": "title", "fst": "voc", "root": "татыйык+N", "affixes": "+DAT"},
       {"pos": 3, "text": ",", "type": "comma", "fst": null},
       {"pos": 4, "text": "мин", "type": "lowercase", "fst": "voc", "root": "мин+Pron"},
       {"pos": 5, "text": "суохпар", "type": "lowercase", "fst": "voc", "root": "суох+N", "affixes": "+POSS.1SG.DAT"},
@@ -35,8 +35,8 @@
     "ru": "К тому моменту, когда Мария Ивановна встала, чай закипел, стол был накрыт.",
     "id": 2,
     "parses": [
-      {"pos": 1, "text": "Мария", "type": "title", "fst": "aff", "root": "мария+PN"},
-      {"pos": 2, "text": "Ивановна", "type": "title", "fst": "aff", "root": "ивановна+PN"},
+      {"pos": 1, "text": "Мария", "type": "title", "fst": "aff", "root": "мария+N"},
+      {"pos": 2, "text": "Ивановна", "type": "title", "fst": "aff", "root": "ивановна+N"},
       {"pos": 3, "text": "турарыгар", "type": "lowercase", "fst": "voc", "root": "тур+V", "affixes": "+PART_PRES+POSS.3SG.DAT"},
       {"pos": 4, "text": "чэй", "type": "lowercase", "fst": "voc", "root": "чэй+N"},
       {"pos": 5, "text": "оргуйан", "type": "lowercase", "fst": "voc", "root": "оргуй+V", "affixes": "+CONV#1"},
@@ -62,7 +62,7 @@
     "parses": [
       {"pos": 1, "text": "Эн", "type": "title", "fst": "voc", "root": "эн+Pron"},
       {"pos": 2, "text": "суоххар", "type": "lowercase", "fst": "voc", "root": "суох+N", "affixes": "+POSS.2SG.DAT"},
-      {"pos": 3, "text": "Уйбаанныын", "type": "title", "fst": "voc", "root": "уйбаан+PN", "affixes": "+COMIT"},
+      {"pos": 3, "text": "Уйбаанныын", "type": "title", "fst": "voc", "root": "уйбаан+N", "affixes": "+COMIT"},
       {"pos": 4, "text": "хаартыскаҕа", "type": "lowercase", "fst": "voc", "root": "хаартыска+N", "affixes": "+DAT"},
       {"pos": 5, "text": "түспүттэрэ", "type": "lowercase", "fst": "voc", "root": "түс+V", "affixes": "+PART_PAST+PL+POSS.3SG"},
       {"pos": 6, "text": ".", "type": "period", "fst": null}

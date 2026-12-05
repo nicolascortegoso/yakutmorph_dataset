@@ -32,8 +32,8 @@
     "ru": "Батурин тяжело уселся на принесенный Галей стул.",
     "id": 2,
     "parses": [
-      {"pos": 1, "text": "Батурин", "type": "title", "fst": "aff", "root": "батурин+PN"},
-      {"pos": 2, "text": "Галя", "type": "title", "fst": "aff", "root": "галя+PN"},
+      {"pos": 1, "text": "Батурин", "type": "title", "fst": "aff", "root": "батурин+N"},
+      {"pos": 2, "text": "Галя", "type": "title", "fst": "aff", "root": "галя+N"},
       {"pos": 3, "text": "аҕалан", "type": "lowercase", "fst": "voc", "root": "аҕал+V", "affixes": "+CONV#1"},
       {"pos": 4, "text": "биэрбит", "type": "lowercase", "fst": "voc", "root": "биэр+V", "affixes": "+PART_PAST"},
       {"pos": 5, "text": "олоппоһугар", "type": "lowercase", "fst": "voc", "root": "олоппос+N", "affixes": "+POSS.3SG.DAT"},
@@ -80,7 +80,7 @@
     "ru": "Аня, как только прочла письмо, начала плакать.",
     "id": 4,
     "parses": [
-      {"pos": 1, "text": "Аня", "type": "title", "fst": "aff", "root": "аня+PN"},
+      {"pos": 1, "text": "Аня", "type": "title", "fst": "aff", "root": "аня+N"},
       {"pos": 2, "text": ",", "type": "comma", "fst": null},
       {"pos": 3, "text": "суругу", "type": "lowercase", "fst": "voc", "root": "суруй+V", "affixes": "+NMLZ#5+ACC"},
       {"pos": 4, "text": "ааҕаат", "type": "lowercase", "fst": "voc", "root": "аах+V", "affixes": "+CONV#6"},
@@ -380,7 +380,7 @@
       {"pos": 2, "text": "кэллэ", "type": "lowercase", "fst": "aff", "root": "кэл+V", "affixes": "+PST.3SG"},
       {"pos": 3, "text": "дуо", "type": "lowercase", "fst": "voc", "root": "дуо+Part"},
       {"pos": 4, "text": ",", "type": "comma", "fst": null},
-      {"pos": 5, "text": "Бүөтүр", "type": "title", "fst": "voc", "root": "бүөтүр+PN"},
+      {"pos": 5, "text": "Бүөтүр", "type": "title", "fst": "voc", "root": "бүөтүр+N"},
       {"pos": 6, "text": "?", "type": "question", "fst": null}
     ]
   },
@@ -481,7 +481,7 @@
       {"pos": 4, "text": "кэпсээ", "type": "lowercase", "fst": "voc", "root": "кэпсээ+V"},
       {"pos": 5, "text": "эрэ", "type": "lowercase", "fst": "voc", "root": "эрэ+Part"},
       {"pos": 6, "text": ",", "type": "comma", "fst": null},
-      {"pos": 7, "text": "Уйбаан", "type": "title", "fst": "aff", "root": "уйбаан+PN"},
+      {"pos": 7, "text": "Уйбаан", "type": "title", "fst": "aff", "root": "уйбаан+N"},
       {"pos": 8, "text": "!", "type": "exclamation", "fst": null}
     ]
   },
@@ -592,7 +592,7 @@
     "ru": "Маша, испугавшись собаки, заплакала.",
     "id": 30,
     "parses": [
-      {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+PN"},
+      {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
       {"pos": 2, "text": "ыттан", "type": "lowercase", "fst": "voc", "root": "ыт+N", "affixes": "+ABL"},
       {"pos": 3, "text": "куттанан", "type": "lowercase", "fst": "voc", "root": "куттаа+V", "affixes": "+REFL/PASS+CONV#1"},
       {"pos": 4, "text": "ытаабыт", "type": "lowercase", "fst": "voc", "root": "ытаа+V", "affixes": "+PART_PAST"},
@@ -666,7 +666,7 @@
     "parses": [
       {"pos": 1, "text": "Ол", "type": "title", "fst": "voc", "root": "ол+Pron"},
       {"pos": 2, "text": "сылдьан", "type": "lowercase", "fst": "voc", "root": "сырыт+V", "affixes": "+CONV#1"},
-      {"pos": 3, "text": "Бүөтүрү", "type": "title", "fst": "voc", "root": "бүөтүр+PN", "affixes": "+ACC"},
+      {"pos": 3, "text": "Бүөтүрү", "type": "title", "fst": "voc", "root": "бүөтүр+N", "affixes": "+ACC"},
       {"pos": 4, "text": "көрсүбүт", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+RECP+PART_PAST"},
       {"pos": 5, "text": ".", "type": "period", "fst": null}
     ]

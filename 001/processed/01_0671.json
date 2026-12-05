@@ -10,7 +10,7 @@
     "ru": "Валя, видимо, дошла до дому.",
     "id": 1,
     "parses": [
-      {"pos": 1, "text": "Валя", "type": "title", "fst": "aff", "root": "валя+PN"},
+      {"pos": 1, "text": "Валя", "type": "title", "fst": "aff", "root": "валя+N"},
       {"pos": 2, "text": "дьиэтигэр", "type": "lowercase", "fst": "voc", "root": "дьиэ+N", "affixes": "+POSS.3SG.DAT"},
       {"pos": 3, "text": "тиийдэҕэ", "type": "lowercase", "fst": "voc", "root": "тиий+V", "affixes": "+CONV_COND#2+POSS.3SG"},
       {"pos": 4, "text": ".", "type": "period", "fst": null}
@@ -123,8 +123,8 @@
       {"pos": 9, "text": "сарсыарда", "type": "lowercase", "fst": "voc", "root": "сарсыарда+Adv"},
       {"pos": 10, "text": "туран", "type": "lowercase", "fst": "voc", "root": "тур+V", "affixes": "+CONV#1"},
       {"pos": 11, "text": ",", "type": "comma", "fst": null},
-      {"pos": 12, "text": "Хаан", "type": "title", "fst": "voc", "root": "хаан+PN"},
-      {"pos": 13, "text": "Дьаргыстай", "type": "title", "fst": "voc", "root": "дьаргыстай+PN"},
+      {"pos": 12, "text": "Хаан", "type": "title", "fst": "voc", "root": "хаан+N"},
+      {"pos": 13, "text": "Дьаргыстай", "type": "title", "fst": "voc", "root": "дьаргыстай+N"},
       {"pos": 14, "text": "доҕоругар", "type": "lowercase", "fst": "voc", "root": "доҕор+N", "affixes": "+POSS.3SG.DAT"},
       {"pos": 15, "text": ",", "type": "comma", "fst": null},
       {"pos": 16, "text": "Өксөкүлээх", "type": "title", "fst": "aff", "root": "өксө+Adv", "affixes": "+ADJZ#4+ADJZ#1"},
@@ -464,7 +464,7 @@
       {"pos": 3, "text": "оттон", "type": "lowercase", "fst": "voc", "root": "оттон+CONJ"},
       {"pos": 4, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
       {"pos": 5, "text": ",", "type": "comma", "fst": null},
-      {"pos": 6, "text": "Балаҕаннаахха", "type": "title", "fst": "voc", "root": "балаҕан+PN", "affixes": "+ADJZ#1+DAT"},
+      {"pos": 6, "text": "Балаҕаннаахха", "type": "title", "fst": "voc", "root": "балаҕан+N", "affixes": "+ADJZ#1+DAT"},
       {"pos": 7, "text": ",", "type": "comma", "fst": null},
       {"pos": 8, "text": "сыттаҕа", "type": "lowercase", "fst": "voc", "root": "сыт+V", "affixes": "+CONV_COND#2+POSS.3SG"},
       {"pos": 9, "text": "дии", "type": "lowercase", "fst": "voc", "root": "дии+Part"},

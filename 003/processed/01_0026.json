@@ -30,13 +30,13 @@
     "parses": [
       {"pos": 1, "text": "Байи", "type": "title", "fst": "aff", "root": "байи+N"},
       {"pos": 2, "text": ",", "type": "comma", "fst": null},
-      {"pos": 3, "text": "Костя", "type": "title", "fst": "aff", "root": "костя+PN"},
+      {"pos": 3, "text": "Костя", "type": "title", "fst": "aff", "root": "костя+N"},
       {"pos": 4, "text": "тэһийбэтэ", "type": "lowercase", "fst": "voc", "root": "тэһий+V", "affixes": "+NEG+PART_PRES+POSS.3SG"},
       {"pos": 5, "text": "быһыылаах", "type": "lowercase", "fst": "voc", "root": "быһыы+N", "affixes": "+ADJZ#1"},
       {"pos": 6, "text": ",", "type": "comma", "fst": null},
       {"pos": 7, "text": "—", "type": "dash", "fst": null},
       {"pos": 8, "text": "диэт", "type": "lowercase", "fst": "aff", "root": "диэт+N"},
-      {"pos": 9, "text": "Роза", "type": "title", "fst": "voc", "root": "роза+PN"},
+      {"pos": 9, "text": "Роза", "type": "title", "fst": "voc", "root": "роза+N"},
       {"pos": 10, "text": "тура", "type": "lowercase", "fst": "voc", "root": "тур+V", "affixes": "+CONV#2"},
       {"pos": 11, "text": "эккирээтэ", "type": "lowercase", "fst": "voc", "root": "эккирээ+V", "affixes": "+PST.3SG"},
       {"pos": 12, "text": ".", "type": "period", "fst": null}
@@ -249,7 +249,7 @@
     "parses": [
       {"pos": 1, "text": "Сүр", "type": "title", "fst": "voc", "root": "сүр+N"},
       {"pos": 2, "text": "тиэтэлинэн", "type": "lowercase", "fst": "voc", "root": "тиэтэл+N", "affixes": "+POSS.3SG+INST"},
-      {"pos": 3, "text": "Арамаан", "type": "title", "fst": "aff", "root": "арамаан+PN"},
+      {"pos": 3, "text": "Арамаан", "type": "title", "fst": "aff", "root": "арамаан+N"},
       {"pos": 4, "text": "тахса", "type": "lowercase", "fst": "voc", "root": "таҕыс+V", "affixes": "+CONV#2"},
       {"pos": 5, "text": "ойдо", "type": "lowercase", "fst": "voc", "root": "ой+V", "affixes": "+PST.3SG"},
       {"pos": 6, "text": ".", "type": "period", "fst": null}
@@ -266,8 +266,8 @@
     "ru": "Затем Надежда Алексеевна распахнула шифоньер.",
     "id": 17,
     "parses": [
-      {"pos": 1, "text": "Надежда", "type": "title", "fst": "aff", "root": "надежда+PN"},
-      {"pos": 2, "text": "Алексеевна", "type": "title", "fst": "aff", "root": "алексеевна+PN"},
+      {"pos": 1, "text": "Надежда", "type": "title", "fst": "aff", "root": "надежда+N"},
+      {"pos": 2, "text": "Алексеевна", "type": "title", "fst": "aff", "root": "алексеевна+N"},
       {"pos": 3, "text": "аны", "type": "lowercase", "fst": "voc", "root": "аны+Adv"},
       {"pos": 4, "text": "шифоньерын", "type": "lowercase", "fst": "aff", "root": "шифоньер+N", "affixes": "+POSS.3SG+ACC"},
       {"pos": 5, "text": "аһа", "type": "lowercase", "fst": "voc", "root": "ас+V", "affixes": "+CONV#2"},
@@ -287,7 +287,7 @@
     "id": 18,
     "parses": [
       {"pos": 1, "text": "Долбууртан", "type": "title", "fst": "voc", "root": "долбуур+N", "affixes": "+ABL"},
-      {"pos": 2, "text": "Некрасов", "type": "title", "fst": "aff", "root": "некрасов+PN"},
+      {"pos": 2, "text": "Некрасов", "type": "title", "fst": "aff", "root": "некрасов+N"},
       {"pos": 3, "text": "кинигэтин", "type": "lowercase", "fst": "voc", "root": "кинигэ+N", "affixes": "+POSS.3SG.ACC"},
       {"pos": 4, "text": "ылан", "type": "lowercase", "fst": "voc", "root": "ыл+V", "affixes": "+CONV#1"},
       {"pos": 5, "text": "аһа", "type": "lowercase", "fst": "voc", "root": "ас+V", "affixes": "+CONV#2"},
@@ -306,7 +306,7 @@
     "ru": "Егор, перегнав их и доехав первым, с лошади с силой открыв дверь, крикнул.",
     "id": 19,
     "parses": [
-      {"pos": 1, "text": "Дьөгүөр", "type": "title", "fst": "aff", "root": "дьөгүөр+PN"},
+      {"pos": 1, "text": "Дьөгүөр", "type": "title", "fst": "aff", "root": "дьөгүөр+N"},
       {"pos": 2, "text": "куота", "type": "lowercase", "fst": "voc", "root": "куот+V", "affixes": "+CONV#2"},
       {"pos": 3, "text": "көтүтэн", "type": "lowercase", "fst": "voc", "root": "көт+V", "affixes": "+CSTV+CONV#1"},
       {"pos": 4, "text": "тиийэн", "type": "lowercase", "fst": "voc", "root": "тиий+V", "affixes": "+CONV#1"},
@@ -435,7 +435,7 @@
     "ru": "Максим, услышав это известие, стал тормошить своих родителей: Я бы учился, отпустите меня учиться.",
     "id": 28,
     "parses": [
-      {"pos": 1, "text": "Максим", "type": "title", "fst": "aff", "root": "максим+PN"},
+      {"pos": 1, "text": "Максим", "type": "title", "fst": "aff", "root": "максим+N"},
       {"pos": 2, "text": ",", "type": "comma", "fst": null},
       {"pos": 3, "text": "ол", "type": "lowercase", "fst": "voc", "root": "ол+Pron"},
       {"pos": 4, "text": "сураҕы", "type": "lowercase", "fst": "voc", "root": "сураа+V", "affixes": "+NMLZ#6+ACC"},
@@ -517,7 +517,7 @@
     "ru": "Александра стали волновать когда-то возникшие и (букв.: возникнув) потухшие мысли.",
     "id": 31,
     "parses": [
-      {"pos": 1, "text": "Александры", "type": "title", "fst": "aff", "root": "александр+PN", "affixes": "+ACC"},
+      {"pos": 1, "text": "Александры", "type": "title", "fst": "aff", "root": "александр+N", "affixes": "+ACC"},
       {"pos": 2, "text": "хаһан", "type": "lowercase", "fst": "voc", "root": "хаһан+Pron"},
       {"pos": 3, "text": "эрэ", "type": "lowercase", "fst": "voc", "root": "эрэ+Part"},
       {"pos": 4, "text": "күөдьүйэн", "type": "lowercase", "fst": "voc", "root": "күөдьүй+V", "affixes": "+CONV#1"},
@@ -643,7 +643,7 @@
       {"pos": 13, "text": "һо", "type": "lowercase", "fst": "voc", "root": "һо+IMIT"},
       {"pos": 14, "text": "!", "type": "exclamation", "fst": null},
       {"pos": 15, "text": "—", "type": "dash", "fst": null},
-      {"pos": 16, "text": "Уйбаан", "type": "title", "fst": "aff", "root": "уйбаан+PN"},
+      {"pos": 16, "text": "Уйбаан", "type": "title", "fst": "aff", "root": "уйбаан+N"},
       {"pos": 17, "text": "уҥа", "type": "lowercase", "fst": "voc", "root": "уҥ+V", "affixes": "+CONV#2"},
       {"pos": 18, "text": "-", "type": "hyphen", "fst": null},
       {"pos": 19, "text": "таала", "type": "lowercase", "fst": "voc", "root": "таал+V", "affixes": "+CONV#2"},
@@ -741,7 +741,7 @@
     "ru": "Лиза умолкла на полуслове.",
     "id": 41,
     "parses": [
-      {"pos": 1, "text": "Лиза", "type": "title", "fst": "aff", "root": "лиза+PN"},
+      {"pos": 1, "text": "Лиза", "type": "title", "fst": "aff", "root": "лиза+N"},
       {"pos": 2, "text": "бөтө", "type": "lowercase", "fst": "voc", "root": "бөт+V", "affixes": "+CONV#2"},
       {"pos": 3, "text": "бэрдэрдэ", "type": "lowercase", "fst": "voc", "root": "биэр+V", "affixes": "+CAUS+PST.3SG"},
       {"pos": 4, "text": ".", "type": "period", "fst": null}
@@ -758,7 +758,7 @@
     "ru": "Кеша, хотя и услышал это слово, но как-то умолк на полуслове.",
     "id": 42,
     "parses": [
-        {"pos": 1, "text": "Кеша", "type": "title", "fst": "aff", "root": "кеша+PN"},
+        {"pos": 1, "text": "Кеша", "type": "title", "fst": "aff", "root": "кеша+N"},
         {"pos": 2, "text": "ити", "type": "lowercase", "fst": "voc", "root": "ити+Pron"},
         {"pos": 3, "text": "тылы", "type": "lowercase", "fst": "voc", "root": "тыл+N", "affixes": "+ACC"},
         {"pos": 4, "text": "иһиттэ", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.3SG"},

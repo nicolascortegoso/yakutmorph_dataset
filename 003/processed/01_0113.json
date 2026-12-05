@@ -29,7 +29,7 @@
     "id": 2,
     "parses": [
       {"pos": 1, "text": "Арай", "type": "title", "fst": "voc", "root": "арай+MOD"},
-      {"pos": 2, "text": "Михаил", "type": "title", "fst": "aff", "root": "михаил+PN"},
+      {"pos": 2, "text": "Михаил", "type": "title", "fst": "aff", "root": "михаил+N"},
       {"pos": 3, "text": "бокуонньуга", "type": "lowercase", "fst": "voc", "root": "бокуонньук+N", "affixes": "+POSS.3SG"},
       {"pos": 4, "text": "өрүү", "type": "lowercase", "fst": "voc", "root": "өрөө+V", "affixes": "+CONV#2"},
       {"pos": 5, "text": "итинник", "type": "lowercase", "fst": "voc", "root": "ити+Pron", "affixes": "+DEF"},
@@ -49,7 +49,7 @@
     "id": 4,
     "parses": [
       {"pos": 1, "text": "Бииктэр", "type": "title", "fst": "aff", "root": "бииктэр+N"},
-      {"pos": 2, "text": "Тыаһыттыын", "type": "title", "fst": "voc", "root": "тыа+PN", "affixes": "+NMLZ#1+COMIT"},
+      {"pos": 2, "text": "Тыаһыттыын", "type": "title", "fst": "voc", "root": "тыа+N", "affixes": "+NMLZ#1+COMIT"},
       {"pos": 3, "text": "өрүү", "type": "lowercase", "fst": "voc", "root": "өрөө+V", "affixes": "+CONV#2"},
       {"pos": 4, "text": "бииргэ", "type": "lowercase", "fst": "voc", "root": "биир+Num", "affixes": "+DAT"},
       {"pos": 5, "text": "оонньууллара", "type": "lowercase", "fst": "voc", "root": "оонньоо+V", "affixes": "+PART_PRES+PL+POSS.3SG"},
@@ -106,7 +106,7 @@
     "ru": "Хотя Лука и постарался изо всех сил, чтобы найти виновников, но оказалось, что ни один солдат совершенно не знает, кто избил хозяина.",
     "id": 8,
     "parses": [
-      {"pos": 1, "text": "Луха", "type": "title", "fst": "aff", "root": "луха+PN"},
+      {"pos": 1, "text": "Луха", "type": "title", "fst": "aff", "root": "луха+N"},
       {"pos": 2, "text": "буруйдаахтары", "type": "lowercase", "fst": "voc", "root": "буруй+N", "affixes": "+ADJZ#1+PL+ACC"},
       {"pos": 3, "text": "булаары", "type": "lowercase", "fst": "voc", "root": "бул+V", "affixes": "+CONV#5"},
       {"pos": 4, "text": "муҥнана", "type": "lowercase", "fst": "voc", "root": "муҥ+N", "affixes": "+VRBLZ#1+REFL/PASS+CONV#2"},
@@ -161,8 +161,8 @@
     "ru": "Сергей Петрович направился прямо в свою комнату.",
     "id": 10,
     "parses": [
-      {"pos": 1, "text": "Сергей", "type": "title", "fst": "voc", "root": "сергей+PN"},
-      {"pos": 2, "text": "Петрович", "type": "title", "fst": "aff", "root": "петрович+PN"},
+      {"pos": 1, "text": "Сергей", "type": "title", "fst": "voc", "root": "сергей+N"},
+      {"pos": 2, "text": "Петрович", "type": "title", "fst": "aff", "root": "петрович+N"},
       {"pos": 3, "text": "быһа", "type": "lowercase", "fst": "voc", "root": "быс+V", "affixes": "+CONV#2"},
       {"pos": 4, "text": "хоһугар", "type": "lowercase", "fst": "voc", "root": "хос+N", "affixes": "+POSS.3SG.DAT"},
       {"pos": 5, "text": "ааста", "type": "lowercase", "fst": "voc", "root": "аас+V", "affixes": "+PST.3SG"},
@@ -249,7 +249,7 @@
     "id": 14,
     "parses": [
       {"pos": 1, "text": "Уонна", "type": "title", "fst": "voc", "root": "уонна+CONJ"},
-      {"pos": 2, "text": "Өлөксөй", "type": "title", "fst": "voc", "root": "өлөксөй+PN"},
+      {"pos": 2, "text": "Өлөксөй", "type": "title", "fst": "voc", "root": "өлөксөй+N"},
       {"pos": 3, "text": "туоһунан", "type": "lowercase", "fst": "voc", "root": "туос+N", "affixes": "+POSS.3SG.INST"},
       {"pos": 4, "text": "быһан", "type": "lowercase", "fst": "voc", "root": "быс+V", "affixes": "+CONV#1"},
       {"pos": 5, "text": "арааһынай", "type": "lowercase", "fst": "voc", "root": "арый+V", "affixes": "+NMLZ#3+POSS.3SG+INT"},
@@ -392,8 +392,8 @@
     "ru": "Иван Иванович, стиснув зубы, внезапно приподнял голову вверх.",
     "id": 19,
     "parses": [
-      {"pos": 1, "text": "Иван", "type": "title", "fst": "aff", "root": "иван+PN"},
-      {"pos": 2, "text": "Иванович", "type": "title", "fst": "aff", "root": "иванович+PN"},
+      {"pos": 1, "text": "Иван", "type": "title", "fst": "aff", "root": "иван+N"},
+      {"pos": 2, "text": "Иванович", "type": "title", "fst": "aff", "root": "иванович+N"},
       {"pos": 3, "text": ",", "type": "comma", "fst": null},
       {"pos": 4, "text": "сымыһаҕын", "type": "lowercase", "fst": "voc", "root": "сымыһах+N", "affixes": "+POSS.3SG.ACC"},
       {"pos": 5, "text": "быһа", "type": "lowercase", "fst": "voc", "root": "быс+V", "affixes": "+CONV#2"},
@@ -486,7 +486,7 @@
     "id": 26,
     "parses": [
       {"pos": 1, "text": "'", "type": "quotation", "fst": null},
-      {"pos": 2, "text": "Аласовкар", "type": "title", "fst": "aff", "root": "аласов+PN", "affixes": "+POSS.2SG.DAT"},
+      {"pos": 2, "text": "Аласовкар", "type": "title", "fst": "aff", "root": "аласов+N", "affixes": "+POSS.2SG.DAT"},
       {"pos": 3, "text": "'", "type": "quotation", "fst": null},
       {"pos": 4, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
       {"pos": 5, "text": "күнүүлээн", "type": "lowercase", "fst": "voc", "root": "күнүү+N", "affixes": "+VRBLZ#1+CONV#1"},
@@ -759,7 +759,7 @@
       {"pos": 4, "text": ",", "type": "comma", "fst": null},
       {"pos": 5, "text": "кинээс", "type": "lowercase", "fst": "voc", "root": "кинээс+N"},
       {"pos": 6, "text": "кыыһа", "type": "lowercase", "fst": "voc", "root": "кыыс+N", "affixes": "+POSS.3SG"},
-      {"pos": 7, "text": "Хобороос", "type": "title", "fst": "voc", "root": "хобороос+PN"},
+      {"pos": 7, "text": "Хобороос", "type": "title", "fst": "voc", "root": "хобороос+N"},
       {"pos": 8, "text": ",", "type": "comma", "fst": null},
       {"pos": 9, "text": "быһа", "type": "lowercase", "fst": "voc", "root": "быс+V", "affixes": "+CONV#2"},
       {"pos": 10, "text": "түстэ", "type": "lowercase", "fst": "voc", "root": "түс+V", "affixes": "+PST.3SG"},
@@ -778,11 +778,11 @@
     "id": 44,
     "parses": [
       {"pos": 1, "text": "Управляющай", "type": "title", "fst": "voc", "root": "управляющай+Adj"},
-      {"pos": 2, "text": "Григорий", "type": "title", "fst": "voc", "root": "григорий+PN"},
-      {"pos": 3, "text": "Иванович", "type": "title", "fst": "aff", "root": "иванович+PN"},
+      {"pos": 2, "text": "Григорий", "type": "title", "fst": "voc", "root": "григорий+N"},
+      {"pos": 3, "text": "Иванович", "type": "title", "fst": "aff", "root": "иванович+N"},
       {"pos": 4, "text": ",", "type": "comma", "fst": null},
-      {"pos": 5, "text": "Татьяна", "type": "title", "fst": "aff", "root": "татьяна+PN"},
-      {"pos": 6, "text": "Гаврильевна", "type": "title", "fst": "aff", "root": "гаврильевна+PN"},
+      {"pos": 5, "text": "Татьяна", "type": "title", "fst": "aff", "root": "татьяна+N"},
+      {"pos": 6, "text": "Гаврильевна", "type": "title", "fst": "aff", "root": "гаврильевна+N"},
       {"pos": 7, "text": "быһа", "type": "lowercase", "fst": "voc", "root": "быс+V", "affixes": "+CONV#2"},
       {"pos": 8, "text": "түһэн", "type": "lowercase", "fst": "voc", "root": "түс+V", "affixes": "+CONV#1"},
       {"pos": 9, "text": "билсиһиннэрэн", "type": "lowercase", "fst": "voc", "root": "бил+V", "affixes": "+RECP+RECP+REFL+CAUS+CONV#1"},
@@ -1273,8 +1273,8 @@
     "ru": "Отношение Надежды Алексеевны как к людям, так и к работе, незаметно для нее самой явно изменилось в лучшую сторону.",
     "id": 78,
     "parses": [
-      {"pos": 1, "text": "Надежда", "type": "title", "fst": "aff", "root": "надежда+PN"},
-      {"pos": 2, "text": "Алексеевна", "type": "title", "fst": "aff", "root": "алексеевна+PN"},
+      {"pos": 1, "text": "Надежда", "type": "title", "fst": "aff", "root": "надежда+N"},
+      {"pos": 2, "text": "Алексеевна", "type": "title", "fst": "aff", "root": "алексеевна+N"},
       {"pos": 3, "text": "бэйэтэ", "type": "lowercase", "fst": "voc", "root": "бэйэ+Pron", "affixes": "+POSS.3SG"},
       {"pos": 4, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
       {"pos": 5, "text": "билбэтинэн", "type": "lowercase", "fst": "voc", "root": "бил+V", "affixes": "+NEG+PART_PRES+POSS.3SG.INST"},
@@ -1424,7 +1424,7 @@
     "parses": [
       {"pos": 1, "text": "Кини", "type": "title", "fst": "voc", "root": "кини+Pron"},
       {"pos": 2, "text": "санаатын", "type": "lowercase", "fst": "voc", "root": "санаа+N", "affixes": "+POSS.3SG.ACC"},
-      {"pos": 3, "text": "Иванов", "type": "title", "fst": "aff", "root": "иванов+PN"},
+      {"pos": 3, "text": "Иванов", "type": "title", "fst": "aff", "root": "иванов+N"},
       {"pos": 4, "text": "өтө", "type": "lowercase", "fst": "voc", "root": "өт+V", "affixes": "+CONV#2"},
       {"pos": 5, "text": "таайда", "type": "lowercase", "fst": "voc", "root": "таай+V", "affixes": "+PST.3SG"},
       {"pos": 6, "text": ".", "type": "period", "fst": null}
@@ -1459,7 +1459,7 @@
     "ru": "Иван сильно разгневан.",
     "id": 90,
     "parses": [
-      {"pos": 1, "text": "Уйбаан", "type": "title", "fst": "aff", "root": "уйбаан+PN"},
+      {"pos": 1, "text": "Уйбаан", "type": "title", "fst": "aff", "root": "уйбаан+N"},
       {"pos": 2, "text": "өлө", "type": "lowercase", "fst": "voc", "root": "өл+V", "affixes": "+CONV#2"},
       {"pos": 3, "text": "уордайбыт", "type": "lowercase", "fst": "voc", "root": "уордай+V", "affixes": "+PART_PAST"},
       {"pos": 4, "text": ".", "type": "period", "fst": null}
@@ -1541,7 +1541,7 @@
     "ru": "Саша кинул мимо.",
     "id": 94,
     "parses": [
-      {"pos": 1, "text": "Саша", "type": "title", "fst": "aff", "root": "саша+PN"},
+      {"pos": 1, "text": "Саша", "type": "title", "fst": "aff", "root": "саша+N"},
       {"pos": 2, "text": "сыыһа", "type": "lowercase", "fst": "voc", "root": "сыыс+V", "affixes": "+CONV#2"},
       {"pos": 3, "text": "бырахпыт", "type": "lowercase", "fst": "voc", "root": "бырах+V", "affixes": "+PART_PAST"},
       {"pos": 4, "text": ".", "type": "period", "fst": null}
@@ -1576,10 +1576,10 @@
     "ru": "Маша ты Кустурову ошибочно защищаешь.",
     "id": 96,
     "parses": [
-      {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+PN"},
+      {"pos": 1, "text": "Маша", "type": "title", "fst": "aff", "root": "маша+N"},
       {"pos": 2, "text": ",", "type": "comma", "fst": null},
       {"pos": 3, "text": "эн", "type": "lowercase", "fst": "voc", "root": "эн+Pron"},
-      {"pos": 4, "text": "Кустурованы", "type": "title", "fst": "aff", "root": "кустурова+PN", "affixes": "+ACC"},
+      {"pos": 4, "text": "Кустурованы", "type": "title", "fst": "aff", "root": "кустурова+N", "affixes": "+ACC"},
       {"pos": 5, "text": "сыыһа", "type": "lowercase", "fst": "voc", "root": "сыыс+V", "affixes": "+CONV#2"},
       {"pos": 6, "text": "көмүскэһэҕин", "type": "lowercase", "fst": "voc", "root": "көмүскээ+V", "affixes": "+RECP+PART_PRES+2SG"},
       {"pos": 7, "text": ".", "type": "period", "fst": null}
@@ -1658,7 +1658,7 @@
     "parses": [
       {"pos": 1, "text": "Г", "type": "uppercase", "fst": "voc"},
       {"pos": 2, "text": ".", "type": "period", "fst": null},
-      {"pos": 3, "text": "Петров", "type": "title", "fst": "aff", "root": "петров+PN"},
+      {"pos": 3, "text": "Петров", "type": "title", "fst": "aff", "root": "петров+N"},
       {"pos": 4, "text": "этэрээтэ", "type": "lowercase", "fst": "voc", "root": "этэрээт+N", "affixes": "+POSS.3SG"},
       {"pos": 5, "text": "бандьыыттары", "type": "lowercase", "fst": "voc", "root": "бандьыыт+N", "affixes": "+PL+ACC"},
       {"pos": 6, "text": "салгыы", "type": "lowercase", "fst": "voc", "root": "салгыы+Adv"},
@@ -1763,8 +1763,8 @@
       {"pos": 8, "text": "көрсөн", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+RECP+CONV#1"},
       {"pos": 9, "text": "баран", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+CONV#1"},
       {"pos": 10, "text": ",", "type": "comma", "fst": null},
-      {"pos": 11, "text": "Сережалаах", "type": "title", "fst": "aff", "root": "сережа+PN", "affixes": "+ADJZ#1"},
-      {"pos": 12, "text": "Надя", "type": "title", "fst": "aff", "root": "надя+PN"},
+      {"pos": 11, "text": "Сережалаах", "type": "title", "fst": "aff", "root": "сережа+N", "affixes": "+ADJZ#1"},
+      {"pos": 12, "text": "Надя", "type": "title", "fst": "aff", "root": "надя+N"},
       {"pos": 13, "text": ",", "type": "comma", "fst": null},
       {"pos": 14, "text": "килбигиспит", "type": "lowercase", "fst": "voc", "root": "килбик+Adj", "affixes": "+VRBLZ#2+RECP+PART_PAST"},
       {"pos": 15, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+POST"},
@@ -1785,7 +1785,7 @@
     "ru": "Никита, посмотрев (на него) некоторое время, подвинулся в сторону.",
     "id": 105,
     "parses": [
-      {"pos": 1, "text": "Микиитэ", "type": "title", "fst": "aff", "root": "микиитэ+PN"},
+      {"pos": 1, "text": "Микиитэ", "type": "title", "fst": "aff", "root": "микиитэ+N"},
       {"pos": 2, "text": "утары", "type": "lowercase", "fst": "voc", "root": "утар+V", "affixes": "+ADVZ#1"},
       {"pos": 3, "text": "одуулаһан", "type": "lowercase", "fst": "voc", "root": "одуу+N", "affixes": "+VRBLZ#1+RECP+CONV#1"},
       {"pos": 4, "text": "олорбохтоон", "type": "lowercase", "fst": "voc", "root": "олор+V", "affixes": "+ACCE#1+CONV#1"},
@@ -1940,7 +1940,7 @@
       {"pos": 4, "text": "сиэтэн", "type": "lowercase", "fst": "voc", "root": "сиэ+V", "affixes": "+CAUS+CONV#1"},
       {"pos": 5, "text": "кэлээр", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+IMP#2.2SG"},
       {"pos": 6, "text": ",", "type": "comma", "fst": null},
-      {"pos": 7, "text": "Коля", "type": "title", "fst": "aff", "root": "коля+PN"},
+      {"pos": 7, "text": "Коля", "type": "title", "fst": "aff", "root": "коля+N"},
       {"pos": 8, "text": "!", "type": "exclamation", "fst": null}
     ]
   },
@@ -2052,7 +2052,7 @@
     "id": 120,
     "parses": [
       {"pos": 1, "text": "Кини", "type": "title", "fst": "voc", "root": "кини+Pron"},
-      {"pos": 2, "text": "Маргарита", "type": "title", "fst": "aff", "root": "маргарита+PN"},
+      {"pos": 2, "text": "Маргарита", "type": "title", "fst": "aff", "root": "маргарита+N"},
       {"pos": 3, "text": "диэки", "type": "lowercase", "fst": "voc", "root": "диэки+POST"},
       {"pos": 4, "text": "утары", "type": "lowercase", "fst": "voc", "root": "утар+V", "affixes": "+ADVZ#1"},
       {"pos": 5, "text": "көрбөт", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+NEG+PART_PRES"},
@@ -2453,7 +2453,7 @@
       {"pos": 1, "text": "Саҥа", "type": "title", "fst": "voc", "root": "саҥа+Adj"},
       {"pos": 2, "text": "дьыллааҕы", "type": "lowercase", "fst": "voc", "root": "дьыл+N", "affixes": "+ADJZ#1+ACC"},
       {"pos": 3, "text": "маскараадка", "type": "lowercase", "fst": "aff", "root": "маскараад+N", "affixes": "+DAT"},
-      {"pos": 4, "text": "Саша", "type": "title", "fst": "aff", "root": "саша+PN"},
+      {"pos": 4, "text": "Саша", "type": "title", "fst": "aff", "root": "саша+N"},
       {"pos": 5, "text": "уол", "type": "lowercase", "fst": "voc", "root": "уол+N"},
       {"pos": 6, "text": "бараан", "type": "lowercase", "fst": "voc", "root": "бараан+N"},
       {"pos": 7, "text": "сону", "type": "lowercase", "fst": "voc", "root": "сон+N", "affixes": "+ACC"},
@@ -2476,7 +2476,7 @@
     "id": 141,
     "parses": [
       {"pos": 1, "text": "Соҕотох", "type": "title", "fst": "voc", "root": "соҕотох+Adj"},
-      {"pos": 2, "text": "Уулатар", "type": "title", "fst": "voc", "root": "уу+PN", "affixes": "+VRBLZ#1+CAUS+PART_PRES"},
+      {"pos": 2, "text": "Уулатар", "type": "title", "fst": "voc", "root": "уу+N", "affixes": "+VRBLZ#1+CAUS+PART_PRES"},
       {"pos": 3, "text": "бөһүөлэгэр", "type": "lowercase", "fst": "voc", "root": "бөһүөлэк+N", "affixes": "+POSS.3SG.DAT"},
       {"pos": 4, "text": "умса", "type": "lowercase", "fst": "voc", "root": "умус+V", "affixes": "+CONV#2"},
       {"pos": 5, "text": "уур", "type": "lowercase", "fst": "voc", "root": "уур+V"},
@@ -2484,7 +2484,7 @@
       {"pos": 7, "text": "тиэрэ", "type": "lowercase", "fst": "voc", "root": "тиэр+V", "affixes": "+CONV#2"},
       {"pos": 8, "text": "уур", "type": "lowercase", "fst": "voc", "root": "уур+V"},
       {"pos": 9, "text": ",", "type": "comma", "fst": null},
-      {"pos": 10, "text": "Владик", "type": "title", "fst": "aff", "root": "владик+PN"},
+      {"pos": 10, "text": "Владик", "type": "title", "fst": "aff", "root": "владик+N"},
       {"pos": 11, "text": "'", "type": "quotation", "fst": null},
       {"pos": 12, "text": "хаартыската", "type": "lowercase", "fst": "voc", "root": "хаартыска+N", "affixes": "+POSS.3SG"},
       {"pos": 13, "text": "'", "type": "quotation", "fst": null},
@@ -2512,7 +2512,7 @@
       {"pos": 3, "text": "тиэрэ", "type": "lowercase", "fst": "voc", "root": "тиэр+V", "affixes": "+CONV#2"},
       {"pos": 4, "text": "байан", "type": "lowercase", "fst": "voc", "root": "бай+V", "affixes": "+CONV#1"},
       {"pos": 5, "text": "эрэр", "type": "lowercase", "fst": "voc", "root": "эр+V", "affixes": "+PART_PRES"},
-      {"pos": 6, "text": "Семенов", "type": "title", "fst": "aff", "root": "семенов+PN"},
+      {"pos": 6, "text": "Семенов", "type": "title", "fst": "aff", "root": "семенов+N"},
       {"pos": 7, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -2612,8 +2612,8 @@
     "ru": "Иван Иванович внезапно встал, опрокинув вверх тормашками стул.",
     "id": 148,
     "parses": [
-      {"pos": 1, "text": "Иван", "type": "title", "fst": "aff", "root": "иван+PN"},
-      {"pos": 2, "text": "Иванович", "type": "title", "fst": "aff", "root": "иванович+PN"},
+      {"pos": 1, "text": "Иван", "type": "title", "fst": "aff", "root": "иван+N"},
+      {"pos": 2, "text": "Иванович", "type": "title", "fst": "aff", "root": "иванович+N"},
       {"pos": 3, "text": ",", "type": "comma", "fst": null},
       {"pos": 4, "text": "олоппоһун", "type": "lowercase", "fst": "voc", "root": "олоппос+N", "affixes": "+POSS.3SG.ACC"},
       {"pos": 5, "text": "түөрэ", "type": "lowercase", "fst": "voc", "root": "түөр+V", "affixes": "+CONV#2"},
@@ -2700,7 +2700,7 @@
     "ru": "Тамара рассказала почти незнакомому человеку все детали своей жизни, ничего не тая.",
     "id": 152,
     "parses": [
-      {"pos": 1, "text": "Тамара", "type": "title", "fst": "aff", "root": "тамара+PN"},
+      {"pos": 1, "text": "Тамара", "type": "title", "fst": "aff", "root": "тамара+N"},
       {"pos": 2, "text": "билбэт", "type": "lowercase", "fst": "voc", "root": "бил+V", "affixes": "+NEG+PART_PRES"},
       {"pos": 3, "text": "кэриэтэ", "type": "lowercase", "fst": "voc", "root": "кэриэтэ+POST"},
       {"pos": 4, "text": "киһитигэр", "type": "lowercase", "fst": "voc", "root": "киһи+N", "affixes": "+POSS.3SG.DAT"},
@@ -2990,7 +2990,7 @@
       {"pos": 10, "text": "саба", "type": "lowercase", "fst": "voc", "root": "сап+V", "affixes": "+CONV#2"},
       {"pos": 11, "text": "түһэн", "type": "lowercase", "fst": "voc", "root": "түс+V", "affixes": "+CONV#1"},
       {"pos": 12, "text": ",", "type": "comma", "fst": null},
-      {"pos": 13, "text": "Харыйалааҕы", "type": "title", "fst": "voc", "root": "харыйа+PN", "affixes": "+ADJZ#1+ACC"},
+      {"pos": 13, "text": "Харыйалааҕы", "type": "title", "fst": "voc", "root": "харыйа+N", "affixes": "+ADJZ#1+ACC"},
       {"pos": 14, "text": "босхолообуттара", "type": "lowercase", "fst": "voc", "root": "босхо+Adv", "affixes": "+VRBLZ#1+PART_PAST+PL+POSS.3SG"},
       {"pos": 15, "text": ".", "type": "period", "fst": null}
     ]
@@ -3049,7 +3049,7 @@
     "ru": "Иван сурово прикрикнул.",
     "id": 175,
     "parses": [
-      {"pos": 1, "text": "Уйбаан", "type": "title", "fst": "aff", "root": "уйбаан+PN"},
+      {"pos": 1, "text": "Уйбаан", "type": "title", "fst": "aff", "root": "уйбаан+N"},
       {"pos": 2, "text": "тыйыстык", "type": "lowercase", "fst": "voc", "root": "тыйыс+Adj", "affixes": "+ADVZ#5"},
       {"pos": 3, "text": "саба", "type": "lowercase", "fst": "voc", "root": "сап+V", "affixes": "+CONV#2"},
       {"pos": 4, "text": "саҥарда", "type": "lowercase", "fst": "voc", "root": "саҥа+N", "affixes": "+VRBLZ#4+PST.3SG"},
@@ -3134,7 +3134,7 @@
     "id": 179,
     "parses": [
       {"pos": 1, "text": "Ону", "type": "title", "fst": "voc", "root": "ол+Pron", "affixes": "+ACC"},
-      {"pos": 2, "text": "Чуура", "type": "title", "fst": "aff", "root": "чуура+PN"},
+      {"pos": 2, "text": "Чуура", "type": "title", "fst": "aff", "root": "чуура+N"},
       {"pos": 3, "text": "саба", "type": "lowercase", "fst": "voc", "root": "сап+V", "affixes": "+CONV#2"},
       {"pos": 4, "text": "үрэн", "type": "lowercase", "fst": "voc", "root": "үр+V", "affixes": "+CONV#1"},
       {"pos": 5, "text": "кэбистэ", "type": "lowercase", "fst": "voc", "root": "кэбис+V", "affixes": "+PST.3SG"},
@@ -3152,7 +3152,7 @@
     "ru": "Никита, задув свечу, поставил ее на стол и подсел к камельку.",
     "id": 180,
     "parses": [
-      {"pos": 1, "text": "Микиитэ", "type": "title", "fst": "aff", "root": "микиитэ+PN"},
+      {"pos": 1, "text": "Микиитэ", "type": "title", "fst": "aff", "root": "микиитэ+N"},
       {"pos": 2, "text": "чүмэчини", "type": "lowercase", "fst": "voc", "root": "чүмэчи+N", "affixes": "+ACC"},
       {"pos": 3, "text": "саба", "type": "lowercase", "fst": "voc", "root": "сап+V", "affixes": "+CONV#2"},
       {"pos": 4, "text": "үрэн", "type": "lowercase", "fst": "voc", "root": "үр+V", "affixes": "+CONV#1"},
@@ -3199,7 +3199,7 @@
     "ru": "В нос Никите ударил дурной запах, похожий на запах чеснока.",
     "id": 185,
     "parses": [
-      {"pos": 1, "text": "Микиитэ", "type": "title", "fst": "aff", "root": "микиитэ+PN"},
+      {"pos": 1, "text": "Микиитэ", "type": "title", "fst": "aff", "root": "микиитэ+N"},
       {"pos": 2, "text": "муннугар", "type": "lowercase", "fst": "voc", "root": "муннук+N", "affixes": "+POSS.3SG.DAT"},
       {"pos": 3, "text": ",", "type": "comma", "fst": null},
       {"pos": 4, "text": "чочунаах", "type": "lowercase", "fst": "aff", "root": "чочунаах+N"},
@@ -3526,7 +3526,7 @@
     "id": 199,
     "parses": [
       {"pos": 1, "text": "Аркадий", "type": "title", "fst": "aff", "root": "аркади+N", "affixes": "+VRBLZ#2"},
-      {"pos": 2, "text": "Валя", "type": "title", "fst": "aff", "root": "валя+PN"},
+      {"pos": 2, "text": "Валя", "type": "title", "fst": "aff", "root": "валя+N"},
       {"pos": 3, "text": "сөрүүн", "type": "lowercase", "fst": "voc", "root": "сөрүүн+Adj"},
       {"pos": 4, "text": "тарбахтарын", "type": "lowercase", "fst": "voc", "root": "тарбах+N", "affixes": "+PL+POSS.3SG.ACC"},
       {"pos": 5, "text": "ытыһын", "type": "lowercase", "fst": "voc", "root": "ытыс+N", "affixes": "+POSS.3SG.ACC"},
@@ -3665,7 +3665,7 @@
       {"pos": 6, "text": "тотосиэн", "type": "lowercase", "fst": "aff", "root": "тотосиэн+N"},
       {"pos": 7, "text": "баран", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+CONV#1"},
       {"pos": 8, "text": ",", "type": "comma", "fst": null},
-      {"pos": 9, "text": "Александрдаах", "type": "title", "fst": "aff", "root": "александр+PN", "affixes": "+ADJZ#1"},
+      {"pos": 9, "text": "Александрдаах", "type": "title", "fst": "aff", "root": "александр+N", "affixes": "+ADJZ#1"},
       {"pos": 10, "text": "утуйарга", "type": "lowercase", "fst": "voc", "root": "утуй+V", "affixes": "+PART_PRES+DAT"},
       {"pos": 11, "text": "тэриннилэр", "type": "lowercase", "fst": "voc", "root": "тэрий+V", "affixes": "+REFL/PASS+PST.3PL"},
       {"pos": 12, "text": ".", "type": "period", "fst": null}
@@ -3820,7 +3820,7 @@
       {"pos": 2, "text": "кинилэри", "type": "lowercase", "fst": "voc", "root": "кини+Pron", "affixes": "+PL+ACC"},
       {"pos": 3, "text": "кытта", "type": "lowercase", "fst": "voc", "root": "кытын+V", "affixes": "+CONV#2"},
       {"pos": 4, "text": "наллаһа", "type": "lowercase", "fst": "aff", "root": "наллаа+V", "affixes": "+RECP+CONV#2"},
-      {"pos": 5, "text": "Биэрэ", "type": "title", "fst": "voc", "root": "биэрэ+PN"},
+      {"pos": 5, "text": "Биэрэ", "type": "title", "fst": "voc", "root": "биэрэ+N"},
       {"pos": 6, "text": "эмээхсин", "type": "lowercase", "fst": "voc", "root": "эмээхсин+N"},
       {"pos": 7, "text": "диэн", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#1"},
       {"pos": 8, "text": "олорор", "type": "lowercase", "fst": "voc", "root": "олор+V", "affixes": "+PART_PRES"},
@@ -4130,7 +4130,7 @@
       {"pos": 1, "text": "Уон", "type": "title", "fst": "voc", "root": "уон+Num"},
       {"pos": 2, "text": "сэттэтин", "type": "lowercase", "fst": "voc", "root": "сэттэ+Num", "affixes": "+POSS.3SG.ACC"},
       {"pos": 3, "text": "туолбут", "type": "lowercase", "fst": "voc", "root": "туол+V", "affixes": "+PART_PAST"},
-      {"pos": 4, "text": "Чырыыда", "type": "title", "fst": "aff", "root": "чырыыда+PN"},
+      {"pos": 4, "text": "Чырыыда", "type": "title", "fst": "aff", "root": "чырыыда+N"},
       {"pos": 5, "text": "эт", "type": "lowercase", "fst": "voc", "root": "эт+N"},
       {"pos": 6, "text": "тутан", "type": "lowercase", "fst": "voc", "root": "тут+V", "affixes": "+CONV#1"},
       {"pos": 7, "text": "урукку", "type": "lowercase", "fst": "voc", "root": "урут+Adv", "affixes": "+ADJZ#4"},
@@ -4200,7 +4200,7 @@
       {"pos": 2, "text": "ити", "type": "lowercase", "fst": "voc", "root": "ити+Pron"},
       {"pos": 3, "text": "бурдук", "type": "lowercase", "fst": "voc", "root": "бурдук+N"},
       {"pos": 4, "text": "быһыытыгар", "type": "lowercase", "fst": "voc", "root": "быһыы+N", "affixes": "+POSS.3SG.DAT"},
-      {"pos": 5, "text": "Ааныс", "type": "title", "fst": "voc", "root": "аан+PN", "affixes": "+VRBLZ#2+RECP"},
+      {"pos": 5, "text": "Ааныс", "type": "title", "fst": "voc", "root": "аан+N", "affixes": "+VRBLZ#2+RECP"},
       {"pos": 6, "text": "муҥ", "type": "lowercase", "fst": "voc", "root": "муҥ+N"},
       {"pos": 7, "text": "бөҕөнү", "type": "lowercase", "fst": "voc", "root": "бөҕө+Adj", "affixes": "+ACC"},
       {"pos": 8, "text": "көрбүтэ", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+PART_PAST+POSS.3SG"},
@@ -4227,8 +4227,8 @@
       {"pos": 2, "text": "дьылга", "type": "lowercase", "fst": "voc", "root": "дьыл+N", "affixes": "+DAT"},
       {"pos": 3, "text": "киирэн", "type": "lowercase", "fst": "voc", "root": "киир+V", "affixes": "+CONV#1"},
       {"pos": 4, "text": "баран", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+CONV#1"},
-      {"pos": 5, "text": "Үөһээ", "type": "title", "fst": "voc", "root": "үөһээ+PN"},
-      {"pos": 6, "text": "Бүлүүгэ", "type": "title", "fst": "aff", "root": "бүлүү+PN", "affixes": "+DAT"},
+      {"pos": 5, "text": "Үөһээ", "type": "title", "fst": "voc", "root": "үөһээ+N"},
+      {"pos": 6, "text": "Бүлүүгэ", "type": "title", "fst": "aff", "root": "бүлүү+N", "affixes": "+DAT"},
       {"pos": 7, "text": "ноһуом", "type": "lowercase", "fst": "voc", "root": "ноһуом+N"},
       {"pos": 8, "text": "таһыытын", "type": "lowercase", "fst": "voc", "root": "тас+V", "affixes": "+NMLZ#2+POSS.3SG.ACC"},
       {"pos": 9, "text": "тэтимэ", "type": "lowercase", "fst": "voc", "root": "тэй+V", "affixes": "+CSTV+NEG"},
@@ -4251,7 +4251,7 @@
       {"pos": 1, "text": "Чуура", "type": "title", "fst": "aff", "root": "чуура+N"},
       {"pos": 2, "text": "ол", "type": "lowercase", "fst": "voc", "root": "ол+Pron"},
       {"pos": 3, "text": "эрээри", "type": "lowercase", "fst": "voc", "root": "эрээри+CONJ"},
-      {"pos": 4, "text": "Чооху", "type": "title", "fst": "aff", "root": "чооху+PN"},
+      {"pos": 4, "text": "Чооху", "type": "title", "fst": "aff", "root": "чооху+N"},
       {"pos": 5, "text": "үс", "type": "lowercase", "fst": "voc", "root": "үс+Num"},
       {"pos": 6, "text": "уол", "type": "lowercase", "fst": "voc", "root": "уол+N"},
       {"pos": 7, "text": "оҕотун", "type": "lowercase", "fst": "voc", "root": "оҕо+N", "affixes": "+POSS.3SG.ACC"},
@@ -4371,7 +4371,7 @@
       {"pos": 9, "text": "-", "type": "hyphen", "fst": null},
       {"pos": 10, "text": "ботугуруу", "type": "lowercase", "fst": "voc", "root": "бот+IMIT", "affixes": "+VRBLZ#12+CONV#2"},
       {"pos": 11, "text": ",", "type": "comma", "fst": null},
-      {"pos": 12, "text": "Хулархаа", "type": "title", "fst": "aff", "root": "хулархаа+PN"},
+      {"pos": 12, "text": "Хулархаа", "type": "title", "fst": "aff", "root": "хулархаа+N"},
       {"pos": 13, "text": "сыыры", "type": "lowercase", "fst": "voc", "root": "сыыр+N", "affixes": "+ACC"},
       {"pos": 14, "text": "нэһиилэ", "type": "lowercase", "fst": "voc", "root": "нэһиилэ+Adv"},
       {"pos": 15, "text": "тахсан", "type": "lowercase", "fst": "voc", "root": "таҕыс+V", "affixes": "+CONV#1"},
@@ -4700,7 +4700,7 @@
     "ru": "Вдруг порозовели высохшие до худобы щеки старухи Марфы.",
     "id": 273,
     "parses": [
-      {"pos": 1, "text": "Мааппа", "type": "title", "fst": "aff", "root": "мааппа+PN"},
+      {"pos": 1, "text": "Мааппа", "type": "title", "fst": "aff", "root": "мааппа+N"},
       {"pos": 2, "text": "эмээхсин", "type": "lowercase", "fst": "voc", "root": "эмээхсин+N"},
       {"pos": 3, "text": "куура", "type": "lowercase", "fst": "voc", "root": "куур+V", "affixes": "+CONV#2"},
       {"pos": 4, "text": "хаппыт", "type": "lowercase", "fst": "voc", "root": "хат+V", "affixes": "+PART_PAST"},
@@ -4901,7 +4901,7 @@
     "ru": "Миша, держа в руках свой дробовик, выбежал, на ходу пинком ноги настежь открыл входную дверь.",
     "id": 286,
     "parses": [
-      {"pos": 1, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+PN"},
+      {"pos": 1, "text": "Миша", "type": "title", "fst": "aff", "root": "миша+N"},
       {"pos": 2, "text": "доруобун", "type": "lowercase", "fst": "voc", "root": "доруоп+N", "affixes": "+POSS.3SG.ACC"},
       {"pos": 3, "text": "туппутунан", "type": "lowercase", "fst": "voc", "root": "тут+V", "affixes": "+PART_PAST+POSS.3SG.INST"},
       {"pos": 4, "text": "сүүрэн", "type": "lowercase", "fst": "voc", "root": "сүүр+V", "affixes": "+CONV#1"},
@@ -4976,7 +4976,7 @@
     "ru": "Егордан широкими шагами заходил кругом.",
     "id": 289,
     "parses": [
-      {"pos": 1, "text": "Дьөгүөрдээн", "type": "title", "fst": "voc", "root": "дьөгүөрдээн+PN"},
+      {"pos": 1, "text": "Дьөгүөрдээн", "type": "title", "fst": "voc", "root": "дьөгүөрдээн+N"},
       {"pos": 2, "text": "киэҥник", "type": "lowercase", "fst": "voc", "root": "киэҥ+Adj", "affixes": "+ADVZ#5"},
       {"pos": 3, "text": "атыллаталаан", "type": "lowercase", "fst": "voc", "root": "атыл+N", "affixes": "+VRBLZ#1+CAUS+FREC#4+CONV#1"},
       {"pos": 4, "text": "эргийэ", "type": "lowercase", "fst": "voc", "root": "эргий+V", "affixes": "+CONV#2"},
@@ -5131,7 +5131,7 @@
       {"pos": 8, "text": "турбахтаан", "type": "lowercase", "fst": "voc", "root": "тур+V", "affixes": "+ACCE#1+CONV#1"},
       {"pos": 9, "text": "баран", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+CONV#1"},
       {"pos": 10, "text": ",", "type": "comma", "fst": null},
-      {"pos": 11, "text": "Луха", "type": "title", "fst": "aff", "root": "луха+PN"},
+      {"pos": 11, "text": "Луха", "type": "title", "fst": "aff", "root": "луха+N"},
       {"pos": 12, "text": "уйадыйбыт", "type": "lowercase", "fst": "voc", "root": "уйадый+V", "affixes": "+PART_PAST"},
       {"pos": 13, "text": "куолаһынан", "type": "lowercase", "fst": "voc", "root": "куолас+N", "affixes": "+POSS.3SG.INST"},
       {"pos": 14, "text": "эттэ", "type": "lowercase", "fst": "voc", "root": "эт+V", "affixes": "+PST.3SG"},
@@ -5179,7 +5179,7 @@
     "id": 300,
     "parses": [
       {"pos": 1, "text": "—", "type": "dash", "fst": null},
-      {"pos": 2, "text": "Дьөгүөрдээн", "type": "title", "fst": "voc", "root": "дьөгүөрдээн+PN"},
+      {"pos": 2, "text": "Дьөгүөрдээн", "type": "title", "fst": "voc", "root": "дьөгүөрдээн+N"},
       {"pos": 3, "text": "хардаҕаһы", "type": "lowercase", "fst": "voc", "root": "хардаҕас+N", "affixes": "+ACC"},
       {"pos": 4, "text": "туппутунан", "type": "lowercase", "fst": "voc", "root": "тут+V", "affixes": "+PART_PAST+POSS.3SG.INST"},
       {"pos": 5, "text": "батыһыннара", "type": "lowercase", "fst": "voc", "root": "бат+V", "affixes": "+RECP+REFL+CAUS+CONV#2"},
@@ -5475,7 +5475,7 @@
     "id": 330,
     "parses": [
       {"pos": 1, "text": "Николай", "type": "title", "fst": "aff", "root": "николай+Adj"},
-      {"pos": 2, "text": "Нилович", "type": "title", "fst": "aff", "root": "нилович+PN"},
+      {"pos": 2, "text": "Нилович", "type": "title", "fst": "aff", "root": "нилович+N"},
       {"pos": 3, "text": "тылын", "type": "lowercase", "fst": "voc", "root": "тыл+N", "affixes": "+POSS.3SG.ACC"},
       {"pos": 4, "text": "мустубут", "type": "lowercase", "fst": "voc", "root": "мус+V", "affixes": "+REFL+PART_PAST"},
       {"pos": 5, "text": "дьон", "type": "lowercase", "fst": "voc", "root": "дьон+N"},
@@ -5546,7 +5546,7 @@
     "parses": [
       {"pos": 1, "text": "Ити", "type": "title", "fst": "voc", "root": "ити+Pron"},
       {"pos": 2, "text": "киэһэ", "type": "lowercase", "fst": "voc", "root": "киэһэ+N"},
-      {"pos": 3, "text": "Туркулаах", "type": "title", "fst": "aff", "root": "турку+PN", "affixes": "+ADJZ#1"},
+      {"pos": 3, "text": "Туркулаах", "type": "title", "fst": "aff", "root": "турку+N", "affixes": "+ADJZ#1"},
       {"pos": 4, "text": "кистэлэҥнэрин", "type": "lowercase", "fst": "voc", "root": "кистээ+V", "affixes": "+NMLZ#7+PL+POSS.3SG.ACC"},
       {"pos": 5, "text": "арыйбыт", "type": "lowercase", "fst": "voc", "root": "арый+V", "affixes": "+PART_PAST"},
       {"pos": 6, "text": "дьон", "type": "lowercase", "fst": "voc", "root": "дьон+N"},
@@ -5609,8 +5609,8 @@
     "ru": "Никита Иванович выслушал весьма заинте- ресованно, радостно.",
     "id": 342,
     "parses": [
-      {"pos": 1, "text": "Никита", "type": "title", "fst": "aff", "root": "никита+PN"},
-      {"pos": 2, "text": "Иванович", "type": "title", "fst": "aff", "root": "иванович+PN"},
+      {"pos": 1, "text": "Никита", "type": "title", "fst": "aff", "root": "никита+N"},
+      {"pos": 2, "text": "Иванович", "type": "title", "fst": "aff", "root": "иванович+N"},
       {"pos": 3, "text": "олус", "type": "lowercase", "fst": "voc", "root": "олус+Adv"},
       {"pos": 4, "text": "сэргии", "type": "lowercase", "fst": "voc", "root": "сэргээ+V", "affixes": "+CONV#2"},
       {"pos": 5, "text": ",", "type": "comma", "fst": null},
@@ -5670,7 +5670,7 @@
     "ru": "Туров очень удивленно выслушал.",
     "id": 345,
     "parses": [
-      {"pos": 1, "text": "Туров", "type": "title", "fst": "aff", "root": "туров+PN"},
+      {"pos": 1, "text": "Туров", "type": "title", "fst": "aff", "root": "туров+N"},
       {"pos": 2, "text": "улаханнык", "type": "lowercase", "fst": "voc", "root": "улахан+Adj", "affixes": "+ADVZ#5"},
       {"pos": 3, "text": "соһуйа", "type": "lowercase", "fst": "voc", "root": "соһуй+V", "affixes": "+CONV#2"},
       {"pos": 4, "text": "истибитэ", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PART_PAST+POSS.3SG"},
@@ -5773,7 +5773,7 @@
     "id": 354,
     "parses": [
       {"pos": 1, "text": "Советскай", "type": "title", "fst": "voc", "root": "советскай+Adj"},
-      {"pos": 2, "text": "Союз", "type": "title", "fst": "voc", "root": "союз+PN"},
+      {"pos": 2, "text": "Союз", "type": "title", "fst": "voc", "root": "союз+N"},
       {"pos": 3, "text": "бырааттыы", "type": "lowercase", "fst": "voc", "root": "быраат+N", "affixes": "+ADVZ#6"},
       {"pos": 4, "text": "норуоттара", "type": "lowercase", "fst": "voc", "root": "норуот+N", "affixes": "+PL+POSS.3SG"},
       {"pos": 5, "text": "коммунизмы", "type": "lowercase", "fst": "aff", "root": "коммунизмы+N"},
@@ -5862,7 +5862,7 @@
     "parses": [
       {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
       {"pos": 2, "text": "кинилэр", "type": "lowercase", "fst": "voc", "root": "кини+Pron", "affixes": "+PL"},
-      {"pos": 3, "text": "Москваҕа", "type": "title", "fst": "aff", "root": "москва+PN", "affixes": "+DAT"},
+      {"pos": 3, "text": "Москваҕа", "type": "title", "fst": "aff", "root": "москва+N", "affixes": "+DAT"},
       {"pos": 4, "text": "күннүү", "type": "lowercase", "fst": "voc", "root": "күн+N", "affixes": "+ADVZ#6"},
       {"pos": 5, "text": "сылдьалларын", "type": "lowercase", "fst": "voc", "root": "сырыт+V", "affixes": "+PART_PRES+PL+POSS.3SG.ACC"},
       {"pos": 6, "text": "ыраахтан", "type": "lowercase", "fst": "voc", "root": "ыраах+Adj", "affixes": "+ABL"},
@@ -5891,7 +5891,7 @@
       {"pos": 7, "text": "сулбу", "type": "lowercase", "fst": "voc", "root": "сулбу+Adv"},
       {"pos": 8, "text": "ойутан", "type": "lowercase", "fst": "voc", "root": "ой+V", "affixes": "+CSTV+CONV#1"},
       {"pos": 9, "text": "таһаарбытын", "type": "lowercase", "fst": "voc", "root": "таһаар+V", "affixes": "+PART_PAST+POSS.3SG.ACC"},
-      {"pos": 10, "text": "Квидер", "type": "title", "fst": "aff", "root": "квидер+PN"},
+      {"pos": 10, "text": "Квидер", "type": "title", "fst": "aff", "root": "квидер+N"},
       {"pos": 11, "text": "ымсыыра", "type": "lowercase", "fst": "voc", "root": "ымсыы+N", "affixes": "+VRBLZ#4+CONV#2"},
       {"pos": 12, "text": "көрдө", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+PST.3SG"},
       {"pos": 13, "text": ".", "type": "period", "fst": null}
@@ -5955,7 +5955,7 @@
     "parses": [
       {"pos": 1, "text": "Үҥкүүлүү", "type": "title", "fst": "voc", "root": "үҥкүү+N", "affixes": "+VRBLZ#1+CONV#2"},
       {"pos": 2, "text": "сылдьар", "type": "lowercase", "fst": "voc", "root": "сырыт+V", "affixes": "+PART_PRES"},
-      {"pos": 3, "text": "Уйбааны", "type": "title", "fst": "aff", "root": "уйбаан+PN", "affixes": "+ACC"},
+      {"pos": 3, "text": "Уйбааны", "type": "title", "fst": "aff", "root": "уйбаан+N", "affixes": "+ACC"},
       {"pos": 4, "text": "халыҥ", "type": "lowercase", "fst": "voc", "root": "халыҥ+Adj"},
       {"pos": 5, "text": "иэстээх", "type": "lowercase", "fst": "voc", "root": "иэс+N", "affixes": "+ADJZ#1"},
       {"pos": 6, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+POST"},
@@ -5995,8 +5995,8 @@
     "id": 370,
     "parses": [
       {"pos": 1, "text": "Кини", "type": "title", "fst": "voc", "root": "кини+Pron"},
-      {"pos": 2, "text": "Сергей", "type": "title", "fst": "voc", "root": "сергей+PN"},
-      {"pos": 3, "text": "Ивановиһы", "type": "title", "fst": "aff", "root": "иванович+PN", "affixes": "+ACC"},
+      {"pos": 2, "text": "Сергей", "type": "title", "fst": "voc", "root": "сергей+N"},
+      {"pos": 3, "text": "Ивановиһы", "type": "title", "fst": "aff", "root": "иванович+N", "affixes": "+ACC"},
       {"pos": 4, "text": "кыыһыра", "type": "lowercase", "fst": "voc", "root": "кыыһыр+V", "affixes": "+CONV#2"},
       {"pos": 5, "text": "көрсүбүтэ", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+RECP+PART_PAST+POSS.3SG"},
       {"pos": 6, "text": ".", "type": "period", "fst": null}
@@ -6069,7 +6069,7 @@
     "ru": "Маныс это выслушала опасливо.",
     "id": 373,
     "parses": [
-      {"pos": 1, "text": "Маайыс", "type": "title", "fst": "voc", "root": "маайыс+PN"},
+      {"pos": 1, "text": "Маайыс", "type": "title", "fst": "voc", "root": "маайыс+N"},
       {"pos": 2, "text": "итини", "type": "lowercase", "fst": "voc", "root": "ити+Pron", "affixes": "+ACC"},
       {"pos": 3, "text": "дьулайа", "type": "lowercase", "fst": "voc", "root": "дьулай+V", "affixes": "+CONV#2"},
       {"pos": 4, "text": "иһиттэ", "type": "lowercase", "fst": "voc", "root": "иһит+V", "affixes": "+PST.3SG"},

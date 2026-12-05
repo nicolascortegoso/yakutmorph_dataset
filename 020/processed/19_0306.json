@@ -11,7 +11,7 @@
     "ru": "Никита лечь-то лег, но сон к нему не пришел.",
     "id": 1,
     "parses": [
-      {"pos": 1, "text": "Микиитэ", "type": "title", "fst": "voc", "root": "микиитэ+PN"},
+      {"pos": 1, "text": "Микиитэ", "type": "title", "fst": "voc", "root": "микиитэ+N"},
       {"pos": 2, "text": "сытарын", "type": "lowercase", "fst": "voc", "root": "сыт+V", "affixes": "+PART_PRES+POSS.3SG.ACC"},
       {"pos": 3, "text": "сытта", "type": "lowercase", "fst": "voc", "root": "сыт+V", "affixes": "+PST.3SG"},
       {"pos": 4, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
@@ -473,7 +473,7 @@
       {"pos": 4, "text": "сытыытын", "type": "lowercase", "fst": "voc", "root": "сытыы+Adj", "affixes": "+POSS.3SG.ACC"},
       {"pos": 5, "text": "сытыы", "type": "lowercase", "fst": "voc", "root": "сытыы+Adj"},
       {"pos": 6, "text": ",", "type": "comma", "fst": null},
-      {"pos": 7, "text": "Лаврентий", "type": "title", "fst": "aff", "root": "лавренти+PN", "affixes": "+VRBLZ#2"},
+      {"pos": 7, "text": "Лаврентий", "type": "title", "fst": "aff", "root": "лавренти+N", "affixes": "+VRBLZ#2"},
       {"pos": 8, "text": "уол", "type": "lowercase", "fst": "voc", "root": "уол+N"},
       {"pos": 9, "text": "этэр", "type": "lowercase", "fst": "voc", "root": "эт+V", "affixes": "+PART_PRES"},
       {"pos": 10, "text": ".", "type": "period", "fst": null}
@@ -577,9 +577,9 @@
     "ru": "Федор Васильевич Кубаров, обычно привыкший спать и спать, в эту ночь ни разу не сомкнул глаз.",
     "id": 31,
     "parses": [
-      {"pos": 1, "text": "Федор", "type": "title", "fst": "aff", "root": "федор+PN"},
-      {"pos": 2, "text": "Васильевич", "type": "title", "fst": "aff", "root": "васильевич+PN"},
-      {"pos": 3, "text": "Кубаров", "type": "title", "fst": "aff", "root": "кубаров+PN"},
+      {"pos": 1, "text": "Федор", "type": "title", "fst": "aff", "root": "федор+N"},
+      {"pos": 2, "text": "Васильевич", "type": "title", "fst": "aff", "root": "васильевич+N"},
+      {"pos": 3, "text": "Кубаров", "type": "title", "fst": "aff", "root": "кубаров+N"},
       {"pos": 4, "text": ",", "type": "comma", "fst": null},
       {"pos": 5, "text": "утуйары", "type": "lowercase", "fst": "voc", "root": "утуй+V", "affixes": "+PART_PRES+ACC"},
       {"pos": 6, "text": "баҕас", "type": "lowercase", "fst": "voc", "root": "баҕас+Part"},
@@ -627,14 +627,14 @@
       {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
       {"pos": 2, "text": "көрдүм", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+PST.1SG"},
       {"pos": 3, "text": "сураҕырбыт", "type": "lowercase", "fst": "voc", "root": "сураа+V", "affixes": "+NMLZ#6+VRBLZ#4+PART_PAST"},
-      {"pos": 4, "text": "Волгам", "type": "title", "fst": "aff", "root": "волга+PN", "affixes": "+POSS.1SG"},
+      {"pos": 4, "text": "Волгам", "type": "title", "fst": "aff", "root": "волга+N", "affixes": "+POSS.1SG"},
       {"pos": 5, "text": "көмүс", "type": "lowercase", "fst": "voc", "root": "көмүс+N"},
       {"pos": 6, "text": "долгунун", "type": "lowercase", "fst": "voc", "root": "долгун+N", "affixes": "+POSS.3SG.ACC"},
       {"pos": 7, "text": ",", "type": "comma", "fst": null},
       {"pos": 8, "text": "аатырыан", "type": "lowercase", "fst": "voc", "root": "аат+N", "affixes": "+VRBLZ#4+PART_FUT+CONV#1"},
       {"pos": 9, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
       {"pos": 10, "text": "аатырбыт", "type": "lowercase", "fst": "voc", "root": "аат+N", "affixes": "+VRBLZ#4+PART_PAST"},
-      {"pos": 11, "text": "Арассыыйа", "type": "title", "fst": "aff", "root": "арассыыйа+PN"},
+      {"pos": 11, "text": "Арассыыйа", "type": "title", "fst": "aff", "root": "арассыыйа+N"},
       {"pos": 12, "text": "хотуну", "type": "lowercase", "fst": "voc", "root": "хотун+N", "affixes": "+ACC"},
       {"pos": 13, "text": ".", "type": "period", "fst": null}
     ]
@@ -651,7 +651,7 @@
     "ru": "Нина, ты имела основание так спросить.",
     "id": 36,
     "parses": [
-      {"pos": 1, "text": "Нина", "type": "title", "fst": "aff", "root": "нина+PN"},
+      {"pos": 1, "text": "Нина", "type": "title", "fst": "aff", "root": "нина+N"},
       {"pos": 2, "text": ",", "type": "comma", "fst": null},
       {"pos": 3, "text": "эн", "type": "lowercase", "fst": "voc", "root": "эн+Pron"},
       {"pos": 4, "text": "итинник", "type": "lowercase", "fst": "voc", "root": "ити+Pron", "affixes": "+DEF"},
@@ -677,7 +677,7 @@
       {"pos": 3, "text": "дьиктиргиигин", "type": "lowercase", "fst": "voc", "root": "дьикти+Adj", "affixes": "+VRBLZ#7+PART_PRES+2SG"},
       {"pos": 4, "text": "»", "type": "quotation", "fst": null},
       {"pos": 5, "text": "—", "type": "dash", "fst": null},
-      {"pos": 6, "text": "Аласов", "type": "title", "fst": "aff", "root": "аласов+PN"},
+      {"pos": 6, "text": "Аласов", "type": "title", "fst": "aff", "root": "аласов+N"},
       {"pos": 7, "text": "сонньуйда", "type": "lowercase", "fst": "voc", "root": "сонньуй+V", "affixes": "+PST.3SG"},
       {"pos": 8, "text": ".", "type": "period", "fst": null}
     ]

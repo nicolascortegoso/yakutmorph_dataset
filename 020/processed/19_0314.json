@@ -60,7 +60,7 @@
       {"pos": 8, "text": "олус", "type": "lowercase", "fst": "voc", "root": "олус+Adj"},
       {"pos": 9, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
       {"pos": 10, "text": "ахтылҕаннаах", "type": "lowercase", "fst": "voc", "root": "ахтылҕан+N", "affixes": "+ADJZ#1"},
-      {"pos": 11, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_PRES"},
+      {"pos": 11, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_PRES"},
       {"pos": 12, "text": "эбит", "type": "lowercase", "fst": "voc", "root": "эбит+Part"},
       {"pos": 13, "text": "төрөөбүт", "type": "lowercase", "fst": "voc", "root": "төрөө+V", "affixes": "+PART_PAST"},
       {"pos": 14, "text": "төрүт", "type": "lowercase", "fst": "voc", "root": "төрүт+N"},
@@ -147,7 +147,7 @@
       {"pos": 1, "text": "Хайа", "type": "title", "fst": "voc", "root": "хайа+Pron"},
       {"pos": 2, "text": "саллаат", "type": "lowercase", "fst": "voc", "root": "саллаат+N"},
       {"pos": 3, "text": "санаабат", "type": "lowercase", "fst": "voc", "root": "санаа+V", "affixes": "+NEG+PART_PRES"},
-      {"pos": 4, "text": "буолуой", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT+INT"},
+      {"pos": 4, "text": "буолуой", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT+INT"},
       {"pos": 5, "text": "төрүс", "type": "lowercase", "fst": "voc", "root": "түөр+V", "affixes": "+RECP"},
       {"pos": 6, "text": "-", "type": "hyphen", "fst": null},
       {"pos": 7, "text": "үүс", "type": "lowercase", "fst": "voc", "root": "үүй+V", "affixes": "+RECP"},
@@ -192,7 +192,7 @@
     "ru": "Будет так!",
     "id": 12,
     "parses": [
-      {"pos": 1, "text": "Буолуо", "type": "title", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT"},
+      {"pos": 1, "text": "Буолуо", "type": "title", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT"},
       {"pos": 2, "text": "оннук", "type": "lowercase", "fst": "voc", "root": "ол+Pron", "affixes": "+DEF"},
       {"pos": 3, "text": "!", "type": "exclamation", "fst": null}
     ]

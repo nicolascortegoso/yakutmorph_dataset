@@ -34,7 +34,7 @@
     "parses": [
       {"pos": 1, "text": "Ол", "type": "title", "fst": "voc", "root": "ол+Pron"},
       {"pos": 2, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
-      {"pos": 3, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV_COND#1"},
+      {"pos": 3, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV_COND#1"},
       {"pos": 4, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини+Pron"},
       {"pos": 5, "text": "бастыҥ", "type": "lowercase", "fst": "voc", "root": "бастыҥ+Adj"},
       {"pos": 6, "text": "булчут", "type": "lowercase", "fst": "voc", "root": "булт+N", "affixes": "+NMLZ#1"},
@@ -59,7 +59,7 @@
     "parses": [
       {"pos": 1, "text": "Ол", "type": "title", "fst": "voc", "root": "ол+Pron"},
       {"pos": 2, "text": "бу", "type": "lowercase", "fst": "voc", "root": "бу+Pron"},
-      {"pos": 3, "text": "буолума", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+NEG"},
+      {"pos": 3, "text": "буолума", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+NEG"},
       {"pos": 4, "text": "!", "type": "exclamation", "fst": null}
     ]
   },
@@ -163,7 +163,7 @@
     "id": 9,
     "parses": [
       {"pos": 1, "text": "Революция", "type": "title", "fst": "voc", "root": "революция+N"},
-      {"pos": 2, "text": "буолбутун", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_PAST+POSS.3SG.ACC"},
+      {"pos": 2, "text": "буолбутун", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_PAST+POSS.3SG.ACC"},
       {"pos": 3, "text": "?", "type": "question", "fst": null}
     ]
   },

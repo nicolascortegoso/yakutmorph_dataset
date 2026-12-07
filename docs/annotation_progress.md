@@ -23,7 +23,7 @@
 | 017 | Category of pretense and simulativeness | 106 | 93 | 87.74% | Филиппов, Г. Г. 2023. Категория притворства и симулятивности в якутском языке. Вестник Северо-Восточного федерального университета им. М. К. Аммосова. Серия: Алтаистика 1: 37–51. |
 | 018 | Verbs of speech | 10 | 9 | 90.00% | Куличкина, М. Д. 2015. Глаголы речи подгруппы общения в современном якутском языке. Филологические науки. Вопросы теории и практики 6(2): 110–112. |
 | 019 | Auxiliary nouns and postpositions | 57 | 57 | 100.00% | Петров, Н. Е. 1963. Служебные имена и послелоги в якутском языке. Автореферат дисс. … канд. филол. наук. Ленинград: Ленинградское отделение Ин-та языкознания АН СССР. 16 с. |
-| 020 | Syntax | 5067 | 3846 | 75.90% | Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. |
+| 020 | Syntax | 5067 | 3845 | 75.88% | Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. |
 | 021 | Verbal moods | 71 | 69 | 97.18% | Винокурова, Н. И., Винокуров, И. П. 2012. Наклонения в якутском и английском языках: сравнительный анализ. Северо-Восточный гуманитарный вестник 2(5): 98–107. |
 | 022 | Voice with participles | 30 | 25 | 83.33% | Попова, Н. И. 1983. Залоги в якутских причастиях. Советская тюркология 5: 73–76. |
 | 023 | Postpositions | 8 | 8 | 100.00% | Pakendorf, Brigitte. 2022. Copying form without content: Relexification in ordinary contact-induced change. Diachronica 39(4): 525–564. |
@@ -41,4 +41,4 @@
 | 035 | Nominalization | 109 | 109 | 100.00% | Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193. DOI: 10.1016/j.lingua.2011.01.012. |
 | 036 | Partitive case | 32 | 32 | 100.00% | Baker, Mark C. & Nadezhda Vinokurova. 2021. Rethinking structural case: Partitive case in Sakha. In András Bárány, Theresa Biberauer, Jamie Douglas & Sten Vikner (eds.), Syntactic architecture and its consequences III: Inside syntax (Open Generative Syntax 11), 51–67. Berlin: Language Science Press. DOI: 10.5281/zenodo.4680300. |
 | 102 | Dataset from Universal Dependencies | 299 | 299 | 100.00% | Merzhevich, Tatiana & Fabrício Ferraz Gerardi. 2021. UD_Yakut-YKTDT. Universal Dependencies treebank. CC BY-SA 4.0. https://github.com/UniversalDependencies/UD_Yakut-YKTDT (commit 05dd5ff, 2023-04-30). |
-|  | TOTAL | 22219 | 19320 | 86.95% |  |
+|  | TOTAL | 22219 | 19319 | 86.95% |  |

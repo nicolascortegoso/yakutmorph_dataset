@@ -219,6 +219,30 @@
     "topic": "Частица *баҕас*",
     "section": 12,
     "notes": "Частица *баҕас* при именах, глаголах и наречиях иногда может иметь заметный оттенок пренебрежения.",
+    "sah": "Баламаттык хамсаннахха, балаҕан сууллара баҕас баалаах дьыала буоллаҕай?!",
+    "ru": "При нерасчетливых движениях ведь не осудительно именно то, что валится юрта.",
+    "id": 12,
+    "parses": [
+        {"pos": 1, "text": "Баламаттык", "type": "title", "fst": "voc", "root": "баламат+Adj", "affixes": "+ADVZ#5"},
+        {"pos": 2, "text": "хамсаннахха", "type": "lowercase", "fst": "voc", "root": "хамсан+V", "affixes": "+CONV_COND#2+DAT"},
+        {"pos": 3, "text": ",", "type": "comma", "fst": null},
+        {"pos": 4, "text": "балаҕан", "type": "lowercase", "fst": "voc", "root": "балаҕан+N"},
+        {"pos": 5, "text": "сууллара", "type": "lowercase", "fst": "voc", "root": "суулун+V", "affixes": "+PART_PRES+POSS.3SG"},
+        {"pos": 6, "text": "баҕас", "type": "lowercase", "fst": "voc", "root": "баҕас+Part"},
+        {"pos": 7, "text": "баалаах", "type": "lowercase", "fst": "syl", "root": "баалаах+N"},
+        {"pos": 8, "text": "дьыала", "type": "lowercase", "fst": "voc", "root": "дьыала+N"},
+        {"pos": 9, "text": "буоллаҕай", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV_COND#2+POSS.3SG+INT"},
+        {"pos": 10, "text": "?", "type": "question", "fst": null},
+        {"pos": 11, "text": "!", "type": "exclamation", "fst": null}
+    ]
+  },
+  {
+    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+    "page": 89,
+    "chapter": "Собственно частицы",
+    "topic": "Частица *баҕас*",
+    "section": 12,
+    "notes": "Частица *баҕас* при именах, глаголах и наречиях иногда может иметь заметный оттенок пренебрежения.",
     "sah": "Чэ, ол баҕас харыһыга суох таҥас буолуохтаах.",
     "ru": "Ну, та-то одежда, конечно, ненужная.",
     "id": 13,
@@ -352,6 +376,31 @@
       {"pos": 4, "text": "баҕас", "type": "lowercase", "fst": "voc", "root": "баҕас+Part"},
       {"pos": 5, "text": "күүстээҕин", "type": "lowercase", "fst": "voc", "root": "күүс+N", "affixes": "+ADJZ#1+POSS.3SG.ACC"},
       {"pos": 6, "text": "!", "type": "exclamation", "fst": null}
+    ]
+  },
+  {
+    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+    "page": 89,
+    "chapter": "Собственно частицы",
+    "topic": "Частица *баҕас*",
+    "section": 12,
+    "notes": "В составе аналитических форм желательного наклонения более отчетливо выражается усилительное значение *баҕас*.",
+    "sah": "Кини хараҕар аһыныы кыыма буолбакка, таптал уота көстөрө баҕас буоллар!",
+    "ru": "Эх, показались бы в ее глазах не искорки жалости, а огонь любви!",
+    "id": 20,
+    "parses": [
+        {"pos": 1, "text": "Кини", "type": "title", "fst": "voc", "root": "кини+Pron"},
+        {"pos": 2, "text": "хараҕар", "type": "lowercase", "fst": "voc", "root": "харах+N", "affixes": "+POSS.3SG.DAT"},
+        {"pos": 3, "text": "аһыныы", "type": "lowercase", "fst": "voc", "root": "аһын+V", "affixes": "+NMLZ#2"},
+        {"pos": 4, "text": "кыыма", "type": "lowercase", "fst": "voc", "root": "кыым+N", "affixes": "+POSS.3SG"},
+        {"pos": 5, "text": "буолбакка", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+NEG+PART_PRES+DAT"},
+        {"pos": 6, "text": ",", "type": "comma", "fst": null},
+        {"pos": 7, "text": "таптал", "type": "lowercase", "fst": "voc", "root": "таптаа+V", "affixes": "+NMLZ#9"},
+        {"pos": 8, "text": "уота", "type": "lowercase", "fst": "voc", "root": "уот+N", "affixes": "+POSS.3SG"},
+        {"pos": 9, "text": "көстөрө", "type": "lowercase", "fst": "voc", "root": "көһүт+V", "affixes": "+PART_PRES+POSS.3SG"},
+        {"pos": 10, "text": "баҕас", "type": "lowercase", "fst": "voc", "root": "баҕас+Part"},
+        {"pos": 11, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV_COND#1"},
+        {"pos": 12, "text": "!", "type": "exclamation", "fst": null}
     ]
   },
   {

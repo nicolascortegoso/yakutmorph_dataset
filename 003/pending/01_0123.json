@@ -145,7 +145,6 @@
          {"pos": 13, "text": ".", "type": "period", "fst": null}
       ]
    },
-
    {
       "source": "Коркина, Евдокия Иннокентьевна. Деепричастия в якутском языке / Е. И. Коркина; отв. ред. к. филол. н. Н. Е. Петров; Акад. наук СССР, Сиб. отд-ние, Якут. фил., Ин-т яз., лит. и истории. - Новосибирск : Наука, Сибирское отделение, 1985. - 203 с.",
       "page": 157,
@@ -227,8 +226,7 @@
          {"pos": 11, "text": ",", "type": "comma", "fst": null},
          {"pos": 12, "text": "обороналанар", "type": "lowercase", "fst": "voc", "root": "оборона+N", "affixes": "+VRBLZ#1+REFL/PASS+PART_PRES"},
          {"pos": 13, "text": "дьоҕуру", "type": "lowercase", "fst": "voc", "root": "дьоҕур+N", "affixes": "+ACC"},
-         {"pos": 14, "text": "бөҕөргөтүүгэ", "type": "lowercase", "fst": "syl", "root": "бөҕөргөө+V", "affixes": "+CSTV+NMLZ#2+DAT"},
-         {"pos": 14, "text": "бөҕөргөтүүгэ", "type": "lowercase", "fst": "syl", "root": "бөҕөргөтүүгэ+N"},
+         {"pos": 14, "text": "бөҕөргөтүүгэ", "type": "lowercase", "fst": "voc", "root": "бөҕөргөө+V", "affixes": "+CSTV+NMLZ#2+DAT"},
          {"pos": 15, "text": "биллэр", "type": "lowercase", "fst": "voc", "compound": true, "root": "бил+N", "affixes": "+PL"},
          {"pos": 15, "text": "биллэр", "type": "lowercase", "fst": "voc", "compound": true, "root": "бил+V", "affixes": "+CAUS"},
          {"pos": 15, "text": "биллэр", "type": "lowercase", "fst": "voc", "compound": true, "root": "бил+V", "affixes": "+CONV_COND#1"},
@@ -251,7 +249,6 @@
          {"pos": 21, "text": ".", "type": "period", "fst": null}
       ]
    },
-
    {
       "source": "Коркина, Евдокия Иннокентьевна. Деепричастия в якутском языке / Е. И. Коркина; отв. ред. к. филол. н. Н. Е. Петров; Акад. наук СССР, Сиб. отд-ние, Якут. фил., Ин-т яз., лит. и истории. - Новосибирск : Наука, Сибирское отделение, 1985. - 203 с.",
       "page": 157,
@@ -384,8 +381,7 @@
          {"pos": 2, "text": "Бахсыны", "type": "title", "fst": "syl", "root": "бахсын+N", "affixes": "+ACC"},
          {"pos": 3, "text": "кытта", "type": "lowercase", "fst": "voc", "root": "кытын+V", "affixes": "+CONV#2"},
          {"pos": 4, "text": "тилийэ", "type": "lowercase", "fst": "voc", "root": "тилий+V", "affixes": "+CONV#2"},
-         {"pos": 5, "text": "тиэргэннээх", "type": "lowercase", "fst": "syl", "root": "тиэргэн+Adj", "affixes": "+ADJZ#1"},
-         {"pos": 5, "text": "тиэргэннээх", "type": "lowercase", "fst": "syl", "root": "тиэргэн+N", "affixes": "+ADJZ#1"},
+         {"pos": 5, "text": "тиэргэннээх", "type": "lowercase", "fst": "voc", "root": "тиэргэн+N", "affixes": "+ADJZ#1"},
          {"pos": 6, "text": ".", "type": "period", "fst": null}
       ]
    },
@@ -612,6 +608,32 @@
       "chapter": "Изолированные деепричастные формы, перешедшие в другие части речи",
       "topic": "Полнозначные части речи. Имена прилагательные и существительные",
       "section": 123,
+      "notes": "*Сыыйа* (от основы *сыый-* «вытягивать») - «постепенный».",
+      "sah": "Оройуон киинин сыыйа көһөрүү туһунан боппуруос.",
+      "ru": "Вопрос о постепенном переносе районного центра.",
+      "id": 35,
+      "parses": [
+         {"pos": 1, "text": "Оройуон", "type": "title", "fst": "voc", "root": "оройуон+N"},
+         {"pos": 1, "text": "Оройуон", "type": "title", "fst": "voc", "root": "орой+N", "affixes": "+VRBLZ#3+PART_FUT+CONV#1"},
+         {"pos": 1, "text": "Оройуон", "type": "title", "fst": "voc", "root": "орой+V", "affixes": "+PART_FUT+CONV#1"},
+         {"pos": 2, "text": "киинин", "type": "lowercase", "fst": "voc", "root": "киин+N", "affixes": "+POSS.3SG.ACC"},
+         {"pos": 3, "text": "сыыйа", "type": "lowercase", "fst": "voc", "root": "сыыйа+Adv"},
+         {"pos": 3, "text": "сыыйа", "type": "lowercase", "fst": "voc", "root": "сыый+V", "affixes": "+CONV#2"},
+         {"pos": 4, "text": "көһөрүү", "type": "lowercase", "fst": "voc", "root": "көс+V", "affixes": "+CSTV+NMLZ#2"},
+         {"pos": 4, "text": "көһөрүү", "type": "lowercase", "fst": "voc", "root": "көс+V", "affixes": "+CSTV+CONV#2"},
+         {"pos": 5, "text": "туһунан", "type": "lowercase", "fst": "voc", "root": "тус+N", "affixes": "+INST"},
+         {"pos": 5, "text": "туһунан", "type": "lowercase", "fst": "voc", "root": "тус+N", "affixes": "+POSS.3SG.INST"},
+         {"pos": 5, "text": "туһунан", "type": "lowercase", "fst": "voc", "root": "туһун+V", "affixes": "+CONV#1"},
+         {"pos": 6, "text": "боппуруос", "type": "lowercase", "fst": "voc", "root": "боппуруос+N"},
+         {"pos": 7, "text": ".", "type": "period", "fst": null}
+      ]
+   },
+   {
+      "source": "Коркина, Евдокия Иннокентьевна. Деепричастия в якутском языке / Е. И. Коркина; отв. ред. к. филол. н. Н. Е. Петров; Акад. наук СССР, Сиб. отд-ние, Якут. фил., Ин-т яз., лит. и истории. - Новосибирск : Наука, Сибирское отделение, 1985. - 203 с.",
+      "page": 158,
+      "chapter": "Изолированные деепричастные формы, перешедшие в другие части речи",
+      "topic": "Полнозначные части речи. Имена прилагательные и существительные",
+      "section": 123,
       "notes": "*Көнө* (от основы *көн-* «выпрямляться», «исправляться») - «прямой», «стройный», «ровный»; «честный», «справедливый», «истинный», «правильный».",
       "sah": "Ол эрээри көнө майгытын, кырдьыксытын, өһүөнньүтэ суоҕун иһин сөбүлүүллэр.",
       "ru": "Тем не менее его любят за честный нрав, справедливость, незлобивость.",
@@ -655,7 +677,7 @@
       "parses": [
          {"pos": 1, "text": "Кымырдаҕас", "type": "title", "fst": "voc", "root": "кымырдаҕас+N"},
          {"pos": 2, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+POST"},
-         {"pos": 2, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+POST"},
+         {"pos": 2, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+Part"},
          {"pos": 2, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "кур+Adj", "affixes": "+ADVZ#5"},
          {"pos": 2, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "кур+N", "affixes": "+ADVZ#5"},
          {"pos": 3, "text": "быстаары", "type": "lowercase", "fst": "syl", "root": "быстаары+Adj"},
@@ -707,12 +729,7 @@
          {"pos": 2, "text": "тиллэһэ", "type": "lowercase", "fst": "syl", "root": "тиллэс+V", "affixes": "+CONV#2"},
          {"pos": 2, "text": "тиллэһэ", "type": "lowercase", "fst": "syl", "root": "тиллэһэ+N"},
          {"pos": 2, "text": "тиллэһэ", "type": "lowercase", "fst": "syl", "root": "тиллэй+V", "affixes": "+RECP+CONV#2"},
-         {"pos": 3, "text": "тиэргэннэнэн", "type": "lowercase", "fst": "syl", "root": "тиэргэннээ+V", "affixes": "+REFL/PASS+CONV#1"},
-         {"pos": 3, "text": "тиэргэннэнэн", "type": "lowercase", "fst": "syl", "root": "тиэргэннэнээ+V", "affixes": "+REFL/PASS"},
-         {"pos": 3, "text": "тиэргэннэнэн", "type": "lowercase", "fst": "syl", "root": "тиэргэннэ+N", "affixes": "+INST"},
-         {"pos": 3, "text": "тиэргэннэнэн", "type": "lowercase", "fst": "syl", "root": "тиэргэн+Adj", "affixes": "+ADVZ#8+INST"},
-         {"pos": 3, "text": "тиэргэннэнэн", "type": "lowercase", "fst": "syl", "root": "тиэргэн+Adj", "affixes": "+VRBLZ#1+REFL/PASS+CONV#1"},
-         {"pos": 3, "text": "тиэргэннэнэн", "type": "lowercase", "fst": "syl", "root": "тиэргэн+N", "affixes": "+VRBLZ#1+REFL/PASS+CONV#1"},
+         {"pos": 3, "text": "тиэргэннэнэн", "type": "lowercase", "fst": "voc", "root": "тиэргэн+N", "affixes": "+VRBLZ#1+REFL/PASS+CONV#1"},
          {"pos": 4, "text": "биир", "type": "lowercase", "fst": "voc", "root": "биир+Num"},
          {"pos": 4, "text": "биир", "type": "lowercase", "fst": "voc", "root": "бии+N", "affixes": "+VRBLZ#4"},
          {"pos": 5, "text": "алааска", "type": "lowercase", "fst": "voc", "root": "алаас+N", "affixes": "+DAT"},
@@ -818,6 +835,7 @@
          {"pos": 4, "text": "саҕалаан", "type": "lowercase", "fst": "voc", "root": "саҕа+N", "affixes": "+VRBLZ#1+CONV#1"},
          {"pos": 5, "text": "эрэр", "type": "lowercase", "fst": "voc", "root": "эр+Aux", "affixes": "+PART_PRES"},
          {"pos": 6, "text": "суруйааччыларга", "type": "lowercase", "fst": "voc", "root": "суруй+V", "affixes": "+HAB#1+PL+DAT"},
+         {"pos": 6, "text": "суруйааччыларга", "type": "lowercase", "fst": "voc", "root": "сур+Adj", "affixes": "+VRBLZ#2+HAB#1+PL+DAT"},
          {"pos": 7, "text": "дэбдэҥ", "type": "lowercase", "fst": "syl", "root": "дэбдээ+V", "affixes": "+NMLZ#7"},
          {"pos": 7, "text": "дэбдэҥ", "type": "lowercase", "fst": "syl", "root": "дэбдэ+Adj", "affixes": "+POSS.2SG"},
          {"pos": 7, "text": "дэбдэҥ", "type": "lowercase", "fst": "syl", "root": "дэбдэ+Adv", "affixes": "+POSS.2SG"},
@@ -877,7 +895,6 @@
          {"pos": 14, "text": ".", "type": "period", "fst": null}
       ]
    },
-
    {
       "source": "Коркина, Евдокия Иннокентьевна. Деепричастия в якутском языке / Е. И. Коркина; отв. ред. к. филол. н. Н. Е. Петров; Акад. наук СССР, Сиб. отд-ние, Якут. фил., Ин-т яз., лит. и истории. - Новосибирск : Наука, Сибирское отделение, 1985. - 203 с.",
       "page": 160,

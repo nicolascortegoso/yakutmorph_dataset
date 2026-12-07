@@ -15,7 +15,7 @@
       {"pos": 2, "text": "кыратык", "type": "lowercase", "fst": "voc", "root": "кыра+Adj", "affixes": "+ADVZ#5"},
       {"pos": 3, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
       {"pos": 4, "text": "хойутаабыта", "type": "lowercase", "fst": "voc", "root": "хойут+Adv", "affixes": "+VRBLZ#3+PART_PAST+POSS.3SG"},
-      {"pos": 5, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV_COND#1"},
+      {"pos": 5, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV_COND#1"},
       {"pos": 6, "text": ",", "type": "comma", "fst": null},
       {"pos": 7, "text": "ити", "type": "lowercase", "fst": "voc", "root": "ити+Pron"},
       {"pos": 8, "text": "табалары", "type": "lowercase", "fst": "voc", "root": "таба+N", "affixes": "+PL+ACC"},
@@ -39,7 +39,7 @@
     "id": 2,
     "parses": [
       {"pos": 1, "text": "Билэрим", "type": "title", "fst": "voc", "root": "бил+V", "affixes": "+PART_PRES+POSS.1SG"},
-      {"pos": 2, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV_COND#1"},
+      {"pos": 2, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV_COND#1"},
       {"pos": 3, "text": ",", "type": "comma", "fst": null},
       {"pos": 4, "text": "өйдүөх", "type": "lowercase", "fst": "voc", "root": "өй+N", "affixes": "+VRBLZ#1+PART_FUT"},
       {"pos": 5, "text": "этим", "type": "lowercase", "fst": "voc", "root": "э+V", "affixes": "+PST.1SG"},
@@ -66,7 +66,7 @@
       {"pos": 3, "text": "киһи", "type": "lowercase", "fst": "voc", "root": "киһи+N"},
       {"pos": 4, "text": "уола", "type": "lowercase", "fst": "voc", "root": "уол+N", "affixes": "+POSS.3SG"},
       {"pos": 5, "text": "большевик", "type": "lowercase", "fst": "voc", "root": "большевик+N"},
-      {"pos": 6, "text": "буолуон", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT+CONV#1"},
+      {"pos": 6, "text": "буолуон", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT+CONV#1"},
       {"pos": 7, "text": "табыллыбат", "type": "lowercase", "fst": "voc", "root": "тап+V", "affixes": "+PASS+NEG+PART_PRES"},
       {"pos": 8, "text": ".", "type": "period", "fst": null}
     ]
@@ -91,7 +91,7 @@
       {"pos": 6, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини+Pron"},
       {"pos": 7, "text": "большевик", "type": "lowercase", "fst": "voc", "root": "большевик+N"},
       {"pos": 8, "text": "эбитэ", "type": "lowercase", "fst": "voc", "root": "эбит+Part", "affixes": "+POSS.3SG"},
-      {"pos": 9, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV_COND#1"},
+      {"pos": 9, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV_COND#1"},
       {"pos": 10, "text": ",", "type": "comma", "fst": null},
       {"pos": 11, "text": "Иркутскайга", "type": "title", "fst": "voc", "root": "иркутскай+Adj", "affixes": "+DAT"},
       {"pos": 12, "text": "хаалыа", "type": "lowercase", "fst": "voc", "root": "хаал+V", "affixes": "+PART_FUT"},
@@ -107,7 +107,7 @@
     "topic": "Сложноподчиненные предложения с обстоятельственной ЗПЕ. Сложноподчиненные предложения условия",
     "section": 367,
     "notes": "В некоторых случаях в условных предложениях ирреального условия значение желательности выражается эксплицитно: в состав интерпозитивной предикативной части в качестве ее сказуемого включаются финитные глаголы (глаголы речи, чувства, мысли и т.п.), для которых зависимая часть в форме условной конструкции служит прямой речью, а постпозитивная часть является следствием, вытекающим из содержания препозитивнои условной части.",
-    "sah": "Өскөтө атын поэттар тылбаастаспыттара буоллар дии саныыгын, оччоҕр толору Есенини ааҕыа этибит, аан да тыл баар буолуо этэ.",
+    "sah": "Өскөтө атын поэттар тылбаастаспыттара буоллар дии саныыгын, оччоҕо толору Есенини ааҕыа этибит, аан да тыл баар буолуо этэ.",
     "ru": "Если бы другие поэты помогали переводить, — думаешь, — тогда бы мы читали полностью Есенина и предисловие было бы.",
     "id": 5,
     "parses": [
@@ -115,11 +115,11 @@
       {"pos": 2, "text": "атын", "type": "lowercase", "fst": "voc", "root": "атын+Adj"},
       {"pos": 3, "text": "поэттар", "type": "lowercase", "fst": "aff", "root": "поэт+N", "affixes": "+PL"},
       {"pos": 4, "text": "тылбаастаспыттара", "type": "lowercase", "fst": "voc", "root": "тылбаас+N", "affixes": "+VRBLZ#1+RECP+PART_PAST+PL+POSS.3SG"},
-      {"pos": 5, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV_COND#1"},
+      {"pos": 5, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV_COND#1"},
       {"pos": 6, "text": "дии", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#2"},
       {"pos": 7, "text": "саныыгын", "type": "lowercase", "fst": "voc", "root": "санаа+V", "affixes": "+PART_PRES+2SG"},
       {"pos": 8, "text": ",", "type": "comma", "fst": null},
-      {"pos": 9, "text": "оччоҕр", "type": "lowercase", "fst": "voc"},
+      {"pos": 9, "text": "оччоҕо", "type": "lowercase", "fst": "voc", "root": "ол+Pron", "affixes": "+DEF#2+DAT"},
       {"pos": 10, "text": "толору", "type": "lowercase", "fst": "voc", "root": "толор+V", "affixes": "+ADVZ#1"},
       {"pos": 11, "text": "Есенини", "type": "title", "fst": "aff", "root": "есенин+N", "affixes": "+ACC"},
       {"pos": 12, "text": "ааҕыа", "type": "lowercase", "fst": "voc", "root": "аах+V", "affixes": "+PART_FUT"},
@@ -129,7 +129,7 @@
       {"pos": 16, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
       {"pos": 17, "text": "тыл", "type": "lowercase", "fst": "voc", "root": "тыл+N"},
       {"pos": 18, "text": "баар", "type": "lowercase", "fst": "voc", "root": "баар+N"},
-      {"pos": 19, "text": "буолуо", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT"},
+      {"pos": 19, "text": "буолуо", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT"},
       {"pos": 20, "text": "этэ", "type": "lowercase", "fst": "voc", "root": "э+V", "affixes": "+PST.3SG"},
       {"pos": 21, "text": ".", "type": "period", "fst": null}
     ]

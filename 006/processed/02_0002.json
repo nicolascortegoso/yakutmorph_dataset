@@ -25,10 +25,27 @@
     "ru": "Ничего!?",
     "id": 2,
     "parses": [
-      {"pos": 1, "text": "Аҕай", "type": "title", "fst": "voc", "root": "аҕай+Adj"},
+      {"pos": 1, "text": "Аҕай", "type": "title", "fst": "voc", "root": "аҕай+Adv"},
       {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
-      {"pos": 3, "text": "аҕай", "type": "lowercase", "fst": "voc", "root": "аҕай+Adj"},
+      {"pos": 3, "text": "аҕай", "type": "lowercase", "fst": "voc", "root": "аҕай+Adv"},
       {"pos": 4, "text": "!", "type": "exclamation", "fst": null}
+    ]
+  },
+  {
+    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+    "page": 74,
+    "chapter": "Собственно частицы",
+    "topic": "Частица *аҕай*",
+    "section": 2,
+    "notes": "Однако в некоторых говорах *аҕай* и теперь редко может употребляться как наречие.",
+    "sah": "Ыалдьааччы аҕай эбит.",
+    "ru": "Больной, оказывается, сносно себя чувствует.",
+    "id": 3,
+    "parses": [
+        {"pos": 1, "text": "Ыалдьааччы", "type": "title", "fst": "voc", "root": "ыарыы+N", "affixes": "+VRBLZ#2+HAB#1"},
+        {"pos": 2, "text": "аҕай", "type": "lowercase", "fst": "voc", "root": "аҕай+Adv"},
+        {"pos": 3, "text": "эбит", "type": "lowercase", "fst": "voc", "root": "эбит+Part"},
+        {"pos": 4, "text": ".", "type": "period", "fst": null}
     ]
   },
   {
@@ -51,7 +68,7 @@
       {"pos": 7, "text": "хатаммыт", "type": "lowercase", "fst": "voc", "root": "хатаа+V", "affixes": "+REFL/PASS+PART_PAST"},
       {"pos": 8, "text": "уол", "type": "lowercase", "fst": "voc", "root": "уол+N"},
       {"pos": 9, "text": "оҕо", "type": "lowercase", "fst": "voc", "root": "оҕо+N"},
-      {"pos": 10, "text": "буолуохтаахпын", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT+DEB+1SG"},
+      {"pos": 10, "text": "буолуохтаахпын", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT+DEB+1SG"},
       {"pos": 11, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -148,6 +165,29 @@
     "chapter": "Собственно частицы",
     "topic": "Частица *аҕай*",
     "section": 2,
+    "notes": "Частица *аҕай*, сочетаясь с некоторыми временными наречиями или со сказуемым временного зависимого предложения, усиливает их значение.",
+    "sah": "Киирээтин аҕай кытта, эмискэ күүстээх тыал сирилэччи үрдэ.",
+    "ru": "Как только он залез (под машину), вдруг шумно подул сильный ветер.",
+    "id": 10,
+    "parses": [
+        {"pos": 1, "text": "Киирээтин", "type": "title", "fst": "voc", "root": "киир+V", "affixes": "+CONV#6+POSS.3SG.ACC"},
+        {"pos": 2, "text": "аҕай", "type": "lowercase", "fst": "voc", "root": "аҕай+Part"},
+        {"pos": 3, "text": "кытта", "type": "lowercase", "fst": "voc", "root": "кытын+V", "affixes": "+CONV#2"},
+        {"pos": 4, "text": ",", "type": "comma", "fst": null},
+        {"pos": 5, "text": "эмискэ", "type": "lowercase", "fst": "voc", "root": "эмискэ+Adv"},
+        {"pos": 6, "text": "күүстээх", "type": "lowercase", "fst": "voc", "root": "күүс+N", "affixes": "+ADJZ#1"},
+        {"pos": 7, "text": "тыал", "type": "lowercase", "fst": "voc", "root": "тыал+N"},
+        {"pos": 8, "text": "сирилэччи", "type": "lowercase", "fst": "voc", "root": "сир+IMIT", "affixes": "+VRBLZ#16+ADVZ#2"},
+        {"pos": 9, "text": "үрдэ", "type": "lowercase", "fst": "voc", "root": "үр+V", "affixes": "+PST.3SG"},
+        {"pos": 10, "text": ".", "type": "period", "fst": null}
+    ]
+  },
+  {
+    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+    "page": 75,
+    "chapter": "Собственно частицы",
+    "topic": "Частица *аҕай*",
+    "section": 2,
     "notes": "С глагольными формами *аҕай* выражает многократность, силу или эмоциональное усиление действия.",
     "sah": "Бу дойду былыр-былыргыттан үгүс араас көрүҥнээх дьону-сэргэни көрбүт аҕай буолуохтаах.",
     "ru": "Эта страна с древнейших времен, должно быть, перевидела много разных народов.",
@@ -166,7 +206,7 @@
       {"pos": 11, "text": "сэргэни", "type": "lowercase", "fst": "voc", "root": "сэргэ+N", "affixes": "+ACC"},
       {"pos": 12, "text": "көрбүт", "type": "lowercase", "fst": "voc", "root": "көр+V", "affixes": "+PART_PAST"},
       {"pos": 13, "text": "аҕай", "type": "lowercase", "fst": "voc", "root": "аҕай+Part"},
-      {"pos": 14, "text": "буолуохтаах", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT+DEB"},
+      {"pos": 14, "text": "буолуохтаах", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT+DEB"},
       {"pos": 15, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -244,7 +284,7 @@
       {"pos": 9, "text": "тойон", "type": "lowercase", "fst": "voc", "root": "тойон+N"},
       {"pos": 10, "text": "-", "type": "hyphen", "fst": null},
       {"pos": 11, "text": "хотун", "type": "lowercase", "fst": "voc", "root": "хотун+N"},
-      {"pos": 12, "text": "буолан", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV#1"},
+      {"pos": 12, "text": "буолан", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV#1"},
       {"pos": 13, "text": ",", "type": "comma", "fst": null},
       {"pos": 14, "text": "мин", "type": "lowercase", "fst": "voc", "root": "мин+Pron"},
       {"pos": 15, "text": "аҕай", "type": "lowercase", "fst": "voc", "root": "аҕай+Part"},
@@ -294,7 +334,7 @@
       {"pos": 7, "text": "кини", "type": "lowercase", "fst": "voc", "root": "кини+Pron"},
       {"pos": 8, "text": "аҕай", "type": "lowercase", "fst": "voc", "root": "аҕай+Part"},
       {"pos": 9, "text": "өйдөөбүт", "type": "lowercase", "fst": "voc", "root": "өй+N", "affixes": "+VRBLZ#1+PART_PAST"},
-      {"pos": 10, "text": "буолан", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV#1"},
+      {"pos": 10, "text": "буолан", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV#1"},
       {"pos": 11, "text": ",", "type": "comma", "fst": null},
       {"pos": 12, "text": "өрө", "type": "lowercase", "fst": "voc", "root": "өрө+Adv"},
       {"pos": 13, "text": "дагдас", "type": "lowercase", "fst": "voc", "root": "дагдай+V", "affixes": "+RECP"},

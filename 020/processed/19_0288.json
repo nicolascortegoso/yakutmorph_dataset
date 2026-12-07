@@ -362,7 +362,7 @@
       {"pos": 1, "text": "Дьиҥ", "type": "title", "fst": "voc", "root": "дьиҥ+Adj"},
       {"pos": 2, "text": "сөбүлээн", "type": "lowercase", "fst": "voc", "root": "сөбүлээ+V", "affixes": "+CONV#1"},
       {"pos": 3, "text": "ылбыта", "type": "lowercase", "fst": "voc", "root": "ыл+V", "affixes": "+PART_PAST+POSS.3SG"},
-      {"pos": 4, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV_COND#1"},
+      {"pos": 4, "text": "буоллар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV_COND#1"},
       {"pos": 5, "text": ",", "type": "comma", "fst": null},
       {"pos": 6, "text": "кэм", "type": "lowercase", "fst": "voc", "root": "кэм+N"},
       {"pos": 7, "text": "таптыах", "type": "lowercase", "fst": "voc", "root": "таптаа+V", "affixes": "+PART_FUT"},
@@ -442,7 +442,7 @@
       {"pos": 9, "text": "поэзия", "type": "lowercase", "fst": "voc", "root": "поэзия+N"},
       {"pos": 10, "text": "бэлиэтэ", "type": "lowercase", "fst": "voc", "root": "бэлиэ+N", "affixes": "+POSS.3SG"},
       {"pos": 11, "text": "баар", "type": "lowercase", "fst": "voc", "root": "баар+N"},
-      {"pos": 12, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_PRES"},
+      {"pos": 12, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_PRES"},
       {"pos": 13, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -760,7 +760,7 @@
       {"pos": 5, "text": "уруу", "type": "lowercase", "fst": "voc", "root": "уруу+N"},
       {"pos": 6, "text": "Туома", "type": "title", "fst": "voc", "root": "туома+MOD"},
       {"pos": 7, "text": "долуой", "type": "lowercase", "fst": "voc", "root": "дуол+N", "affixes": "+VRBLZ#3+PART_FUT+INT"},
-      {"pos": 8, "text": "буолбатах", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+NEG+PART_PAST"},
+      {"pos": 8, "text": "буолбатах", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+NEG+PART_PAST"},
       {"pos": 9, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -1223,7 +1223,7 @@
       {"pos": 2, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
       {"pos": 3, "text": "киниттэн", "type": "lowercase", "fst": "voc", "root": "кини+Pron", "affixes": "+ABL"},
       {"pos": 4, "text": "ыйыппатаҕым", "type": "lowercase", "fst": "voc", "root": "ыйыт+V", "affixes": "+NEG+PART_PAST+POSS.1SG"},
-      {"pos": 5, "text": "буолла", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PST.3SG"},
+      {"pos": 5, "text": "буолла", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PST.3SG"},
       {"pos": 6, "text": "!", "type": "exclamation", "fst": null}
     ]
   },
@@ -1242,7 +1242,7 @@
       {"pos": 1, "text": "Туох", "type": "title", "fst": "voc", "root": "туох+Pron"},
       {"pos": 2, "text": "гынаары", "type": "lowercase", "fst": "voc", "root": "гын+V", "affixes": "+CONV#5"},
       {"pos": 3, "text": "оҕоломмутум", "type": "lowercase", "fst": "voc", "root": "оҕо+N", "affixes": "+VRBLZ#1+REFL/PASS+PART_PAST+POSS.1SG"},
-      {"pos": 4, "text": "буолуой", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT+INT"},
+      {"pos": 4, "text": "буолуой", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT+INT"},
       {"pos": 5, "text": "?", "type": "question", "fst": null}
     ]
   },
@@ -1266,7 +1266,7 @@
       {"pos": 6, "text": "-", "type": "hyphen", "fst": null},
       {"pos": 7, "text": "дии", "type": "lowercase", "fst": "voc", "root": "диэ+V", "affixes": "+CONV#2"},
       {"pos": 8, "text": "муҥнаммытым", "type": "lowercase", "fst": "voc", "root": "муҥ+N", "affixes": "+VRBLZ#1+REFL/PASS+PART_PAST+POSS.1SG"},
-      {"pos": 9, "text": "буолуой", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT+INT"},
+      {"pos": 9, "text": "буолуой", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT+INT"},
       {"pos": 10, "text": "?", "type": "question", "fst": null}
     ]
   },
@@ -1286,7 +1286,7 @@
       {"pos": 2, "text": "киһини", "type": "lowercase", "fst": "voc", "root": "киһи+N", "affixes": "+ACC"},
       {"pos": 3, "text": "кытта", "type": "lowercase", "fst": "voc", "root": "кытын+V", "affixes": "+CONV#2"},
       {"pos": 4, "text": "кэпсэппэт", "type": "lowercase", "fst": "voc", "root": "кэпсээ+V", "affixes": "+CAUS+NEG+PART_PRES"},
-      {"pos": 5, "text": "буолбуккун", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_PAST+2SG"},
+      {"pos": 5, "text": "буолбуккун", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_PAST+2SG"},
       {"pos": 6, "text": "дуу", "type": "lowercase", "fst": "voc", "root": "дуу+Part"},
       {"pos": 7, "text": "?", "type": "question", "fst": null},
       {"pos": 8, "text": "!", "type": "exclamation", "fst": null}
@@ -1487,7 +1487,7 @@
       {"pos": 3, "text": "ыалга", "type": "lowercase", "fst": "voc", "root": "ыал+N", "affixes": "+DAT"},
       {"pos": 4, "text": "айах", "type": "lowercase", "fst": "voc", "root": "айах+N"},
       {"pos": 5, "text": "адаҕата", "type": "lowercase", "fst": "voc", "root": "адаҕа+N", "affixes": "+POSS.3SG"},
-      {"pos": 6, "text": "буолуомуй", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT+POSS.1SG+INT"},
+      {"pos": 6, "text": "буолуомуй", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT+POSS.1SG+INT"},
       {"pos": 7, "text": "?", "type": "question", "fst": null}
     ]
   }

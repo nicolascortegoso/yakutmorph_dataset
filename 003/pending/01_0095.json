@@ -153,5 +153,29 @@
          {"pos": 5, "text": "баара", "type": "lowercase", "fst": "voc", "root": "баар+N", "affixes": "+POSS.3SG"},
          {"pos": 6, "text": ".", "type": "period", "fst": null}
       ]
+   },
+   {
+      "source": "Коркина, Евдокия Иннокентьевна. Деепричастия в якутском языке / Е. И. Коркина; отв. ред. к. филол. н. Н. Е. Петров; Акад. наук СССР, Сиб. отд-ние, Якут. фил., Ин-т яз., лит. и истории. - Новосибирск : Наука, Сибирское отделение, 1985. - 203 с.",
+      "page": 100,
+      "chapter": "Синтаксические функции деепричастий якутского языка",
+      "topic": "Деепричастий на *-ымына*",
+      "section": 95,
+      "notes": "Форма на *-ымына* может выступать в роли сказуемого и не принимая личных аффиксов; в этом случае предложение имеет безличное значение.",
+      "sah": "Ити киһиргэс уолу баран оройун дьөлө охсумуна.",
+      "ru": "Надо бы подойти к этому хвастливому мальчишке и хорошенько дать ему по голове.",
+      "id": 18,
+      "parses": [
+         {"pos": 1, "text": "Ити", "type": "title", "fst": "voc", "root": "ити+Pron"},
+         {"pos": 2, "text": "киһиргэс", "type": "lowercase", "fst": "voc", "root": "киһиргээ+V", "affixes": "+ADJZ#14"},
+         {"pos": 2, "text": "киһиргэс", "type": "lowercase", "fst": "voc", "root": "киһиргээ+V", "affixes": "+RECP"},
+         {"pos": 2, "text": "киһиргэс", "type": "lowercase", "fst": "voc", "root": "киһи+N", "affixes": "+VRBLZ#7+ADJZ#14"},
+         {"pos": 2, "text": "киһиргэс", "type": "lowercase", "fst": "voc", "root": "киһи+N", "affixes": "+VRBLZ#7+RECP"},
+         {"pos": 3, "text": "уолу", "type": "lowercase", "fst": "voc", "root": "уол+N", "affixes": "+ACC"},
+         {"pos": 4, "text": "баран", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+CONV#1"},
+         {"pos": 5, "text": "оройун", "type": "lowercase", "fst": "voc", "root": "орой+N", "affixes": "+POSS.3SG.ACC"},
+         {"pos": 6, "text": "дьөлө", "type": "lowercase", "fst": "voc", "root": "дьөл+V", "affixes": "+CONV#2"},
+         {"pos": 7, "text": "охсумуна", "type": "lowercase", "fst": "voc", "root": "оҕус+V", "affixes": "+NEG+CONV#3"},
+         {"pos": 8, "text": ".", "type": "period", "fst": null}
+      ]
    }
 ]

@@ -198,7 +198,7 @@
       {"pos": 1, "text": "Нохоо", "type": "title", "fst": "voc", "root": "нохоо+MOD"},
       {"pos": 2, "text": ",", "type": "comma", "fst": null},
       {"pos": 3, "text": "туох", "type": "lowercase", "fst": "voc", "root": "туох+Pron"},
-      {"pos": 4, "text": "буоллуҥ", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PST.2SG"},
+      {"pos": 4, "text": "буоллуҥ", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PST.2SG"},
       {"pos": 5, "text": "?", "type": "question", "fst": null}
     ]
   },
@@ -287,7 +287,7 @@
       {"pos": 1, "text": "Күн", "type": "title", "fst": "voc", "root": "күн+N"},
       {"pos": 2, "text": "аххан", "type": "lowercase", "fst": "voc", "root": "аххан+Part"},
       {"pos": 3, "text": "оҕото", "type": "lowercase", "fst": "voc", "root": "оҕо+N", "affixes": "+POSS.3SG"},
-      {"pos": 4, "text": "буолбут", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_PAST"},
+      {"pos": 4, "text": "буолбут", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_PAST"},
       {"pos": 5, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -326,7 +326,7 @@
       {"pos": 4, "text": ",", "type": "comma", "fst": null},
       {"pos": 5, "text": "куорат", "type": "lowercase", "fst": "voc", "root": "куорат+N"},
       {"pos": 6, "text": "ахан", "type": "lowercase", "fst": "voc", "root": "ахан+Part"},
-      {"pos": 7, "text": "буолуо", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT"},
+      {"pos": 7, "text": "буолуо", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT"},
       {"pos": 8, "text": ",", "type": "comma", "fst": null},
       {"pos": 9, "text": "сэгээр", "type": "lowercase", "fst": "aff", "root": "сэгээр+INJ"},
       {"pos": 10, "text": "!", "type": "exclamation", "fst": null}
@@ -369,6 +369,26 @@
       {"pos": 5, "text": ",", "type": "comma", "fst": null},
       {"pos": 6, "text": "кыһаммат", "type": "lowercase", "fst": "voc", "root": "кыһан+V", "affixes": "+NEG+PART_PRES"},
       {"pos": 7, "text": ".", "type": "period", "fst": null}
+    ]
+  },
+  {
+    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+    "page": 81,
+    "chapter": "Собственно частицы",
+    "topic": "Частицы *ахан* (*аххан*), *аханнык*",
+    "section": 5,
+    "notes": "С личным местоимением 1-го лица *ахан* выражает бахвальство, т.е. ту же восторженную оценку как с существительными, но только о самом себе.",
+    "sah": "Муҥутуур Мутуктуур Тарбааскын мин аххан буоллаҕым.",
+    "ru": "Ай да я, знаменитый Сучок-Тарбаскин!.",
+    "id": 18,
+    "parses": [
+        {"pos": 1, "text": "Муҥутуур", "type": "title", "fst": "voc", "root": "муҥутаа+V", "affixes": "+PART_PRES"},
+        {"pos": 2, "text": "Мутуктуур", "type": "title", "fst": "voc", "root": "мутук+N", "affixes": "+VRBLZ#1+PART_PRES"},
+        {"pos": 3, "text": "Тарбааскын", "type": "title", "fst": "syl", "root": "тарбааскын+N"},
+        {"pos": 4, "text": "мин", "type": "lowercase", "fst": "voc", "root": "мин+Pron"},
+        {"pos": 5, "text": "аххан", "type": "lowercase", "fst": "voc", "root": "аххан+Part"},
+        {"pos": 6, "text": "буоллаҕым", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV_COND#2+POSS.1SG"},
+        {"pos": 7, "text": ".", "type": "period", "fst": null}
     ]
   }
 ]

@@ -40,7 +40,7 @@
       {"pos": 2, "text": "ордук", "type": "lowercase", "fst": "voc", "root": "орт+V", "affixes": "+ADJZ#16"},
       {"pos": 3, "text": "сыаналаах", "type": "lowercase", "fst": "voc", "root": "сыана+N", "affixes": "+ADJZ#1"},
       {"pos": 4, "text": "баар", "type": "lowercase", "fst": "voc", "root": "баар+N"},
-      {"pos": 5, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_PRES"},
+      {"pos": 5, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_PRES"},
       {"pos": 6, "text": "үһү", "type": "lowercase", "fst": "voc", "root": "үһү+Part"},
       {"pos": 7, "text": "дуо", "type": "lowercase", "fst": "voc", "root": "дуо+Part"},
       {"pos": 8, "text": "?", "type": "question", "fst": null}
@@ -85,7 +85,7 @@
       {"pos": 8, "text": "уонна", "type": "lowercase", "fst": "voc", "root": "уонна+CONJ"},
       {"pos": 9, "text": "баттал", "type": "lowercase", "fst": "voc", "root": "баттаа+V", "affixes": "+NMLZ#9"},
       {"pos": 10, "text": "суох", "type": "lowercase", "fst": "voc", "root": "суох+N"},
-      {"pos": 11, "text": "буолуутун", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+NMLZ#2+POSS.3SG.ACC"},
+      {"pos": 11, "text": "буолуутун", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+NMLZ#2+POSS.3SG.ACC"},
       {"pos": 12, "text": "булуу", "type": "lowercase", "fst": "voc", "root": "бул+V", "affixes": "+NMLZ#2"},
       {"pos": 13, "text": "!", "type": "exclamation", "fst": null}
     ]
@@ -98,16 +98,16 @@
     "topic": "Собственно-вопросительное предложение. Собственно-нейтральные виды вопросительных предложений",
     "section": 193,
     "notes": "Совестно-нейтральный вопрос предполагает инвестированный порядок слов: инвестируются, как правило, в инициальную или медиальную позицию известное - семантически важная часть вопроса.",
-    "sah": "Дьахтар дуо ол байыаннай хиругг?",
+    "sah": "Дьахтар дуо ол байыаннай хирург?",
     "ru": "Женщина что ли тот военный хирург?",
     "id": 5,
     "parses": [
-      {"pos": 1, "text": "Дьахтар", "type": "title", "fst": "voc", "root": "дьахтар+N"},
-      {"pos": 2, "text": "дуо", "type": "lowercase", "fst": "voc", "root": "дуо+Part"},
-      {"pos": 3, "text": "ол", "type": "lowercase", "fst": "voc", "root": "ол+Pron"},
-      {"pos": 4, "text": "байыаннай", "type": "lowercase", "fst": "voc", "root": "байыаннай+Adj"},
-      {"pos": 5, "text": "хиругг", "type": "lowercase", "fst": "voc"},
-      {"pos": 6, "text": "?", "type": "question", "fst": null}
+        {"pos": 1, "text": "Дьахтар", "type": "title", "fst": "voc", "root": "дьахтар+N"},
+        {"pos": 2, "text": "дуо", "type": "lowercase", "fst": "voc", "root": "дуо+Part"},
+        {"pos": 3, "text": "ол", "type": "lowercase", "fst": "voc", "root": "ол+Pron"},
+        {"pos": 4, "text": "байыаннай", "type": "lowercase", "fst": "voc", "root": "байыаннай+Adj"},
+        {"pos": 5, "text": "хирург", "type": "lowercase", "fst": "voc", "root": "хирург+N"},
+        {"pos": 6, "text": "?", "type": "question", "fst": null}
     ]
   },
   {
@@ -166,7 +166,7 @@
     "id": 8,
     "parses": [
       {"pos": 1, "text": "Булчут", "type": "title", "fst": "voc", "root": "булт+N", "affixes": "+NMLZ#1"},
-      {"pos": 2, "text": "буолуоххун", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT+POSS.2SG.ACC"},
+      {"pos": 2, "text": "буолуоххун", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT+POSS.2SG.ACC"},
       {"pos": 3, "text": "баҕараҕын", "type": "lowercase", "fst": "voc", "root": "баҕа+N", "affixes": "+VRBLZ#4+PART_PRES+2SG"},
       {"pos": 4, "text": "?", "type": "question", "fst": null}
     ]

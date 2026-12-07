@@ -140,7 +140,7 @@
       {"pos": 18, "text": "дойдуларыгар", "type": "lowercase", "fst": "voc", "root": "дойду+N", "affixes": "+PL+POSS.3SG.DAT"},
       {"pos": 19, "text": "тиийэ", "type": "lowercase", "fst": "voc", "root": "тиий+V", "affixes": "+CONV#2"},
       {"pos": 20, "text": "охсуу", "type": "lowercase", "fst": "voc", "root": "оҕус+V", "affixes": "+NMLZ#2"},
-      {"pos": 21, "text": "буолла", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PST.3SG"},
+      {"pos": 21, "text": "буолла", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PST.3SG"},
       {"pos": 22, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -174,7 +174,7 @@
     "topic": "Первичные деепричастия. Деепричастие на *-а*/*-ын*",
     "section": 28,
     "notes": "От основ сложных глаголов, в состав которых в качестве компонента входит деепричастие на *-а*/*-ыы*, могут быть образованы сложные имена. Во-первых, это сложные имена действия на *-ыы* (*-ии*, *-уу*, *-үү*) или их притяжательные формы на *-ыыта* (*-иитэ*, *-уута*, *-үүтэ*) со значением процесса или результата действия.",
-    "sah": "Тихон Адамович олох-дьаһах, майты-сигили, туттуна сылдьыы боппуруостарыгар оҕолорго элбэх бэсиэдэлэри оҥороро.",
+    "sah": "Тихон Адамович олох-дьаһах, майгы-сигили, туттуна сылдьыы боппуруостарыгар оҕолорго элбэх бэсиэдэлэри оҥороро.",
     "ru": "Тихон Адамович для ребят проводил много бесед по вопросам быта, морали, поведения'.",
     "id": 8,
     "parses": [
@@ -184,9 +184,9 @@
       {"pos": 4, "text": "-", "type": "hyphen", "fst": null},
       {"pos": 5, "text": "дьаһах", "type": "lowercase", "fst": "voc", "root": "дьаһай+V", "affixes": "+NMLZ#6"},
       {"pos": 6, "text": ",", "type": "comma", "fst": null},
-      {"pos": 7, "text": "майты", "type": "lowercase", "fst": "aff", "root": "майты+N"},
+      {"pos": 7, "text": "майгы", "type": "lowercase", "fst": "voc", "compound": true, "root": "майгы+N"},
       {"pos": 8, "text": "-", "type": "hyphen", "fst": null},
-      {"pos": 9, "text": "сигили", "type": "lowercase", "fst": "aff", "root": "сигил+Adj", "affixes": "+ACC"},
+      {"pos": 9, "text": "сигили", "type": "lowercase", "fst": "voc", "compound": true, "root": "сигили+N"},
       {"pos": 10, "text": ",", "type": "comma", "fst": null},
       {"pos": 11, "text": "туттуна", "type": "lowercase", "fst": "voc", "root": "туттун+V", "affixes": "+CONV#2"},
       {"pos": 12, "text": "сылдьыы", "type": "lowercase", "fst": "voc", "root": "сырыт+V", "affixes": "+NMLZ#2"},
@@ -234,7 +234,7 @@
       {"pos": 5, "text": "саныы", "type": "lowercase", "fst": "voc", "root": "санаа+V", "affixes": "+CONV#2"},
       {"pos": 6, "text": "сылдьыылара", "type": "lowercase", "fst": "voc", "root": "сырыт+V", "affixes": "+NMLZ#2+PL+POSS.3SG"},
       {"pos": 7, "text": "үгүс", "type": "lowercase", "fst": "voc", "root": "үгүс+Adj"},
-      {"pos": 8, "text": "буолуоҕа", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT+POSS.3SG"},
+      {"pos": 8, "text": "буолуоҕа", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT+POSS.3SG"},
       {"pos": 9, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -518,7 +518,7 @@
       {"pos": 6, "text": ",", "type": "comma", "fst": null},
       {"pos": 7, "text": "үтүө", "type": "lowercase", "fst": "voc", "root": "үтүө+Adj"},
       {"pos": 8, "text": "дьыала", "type": "lowercase", "fst": "voc", "root": "дьыала+N"},
-      {"pos": 9, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_PRES"},
+      {"pos": 9, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_PRES"},
       {"pos": 10, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -541,7 +541,7 @@
       {"pos": 6, "text": "сылдьар", "type": "lowercase", "fst": "voc", "root": "сырыт+V", "affixes": "+PART_PRES"},
       {"pos": 7, "text": "үчүгэйэ", "type": "lowercase", "fst": "voc", "root": "үчүгэй+Adj", "affixes": "+POSS.3SG"},
       {"pos": 8, "text": "бэрт", "type": "lowercase", "fst": "voc", "root": "бэрт+Adj"},
-      {"pos": 9, "text": "буолуо", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_FUT"},
+      {"pos": 9, "text": "буолуо", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT"},
       {"pos": 10, "text": ".", "type": "period", "fst": null}
     ]
   },
@@ -590,7 +590,7 @@
       {"pos": 7, "text": "онон", "type": "lowercase", "fst": "voc", "root": "ол+Pron", "affixes": "+INST"},
       {"pos": 8, "text": "солото", "type": "lowercase", "fst": "voc", "root": "соло+N", "affixes": "+POSS.3SG"},
       {"pos": 9, "text": "суох", "type": "lowercase", "fst": "voc", "root": "суох+N"},
-      {"pos": 10, "text": "буола", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+CONV#2"},
+      {"pos": 10, "text": "буола", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+CONV#2"},
       {"pos": 11, "text": "улаатара", "type": "lowercase", "fst": "voc", "root": "улаат+V", "affixes": "+PART_PRES+POSS.3SG"},
       {"pos": 12, "text": "туһаттан", "type": "lowercase", "fst": "voc", "root": "туһа+N", "affixes": "+ABL"},
       {"pos": 13, "text": "атыны", "type": "lowercase", "fst": "voc", "root": "атын+Adj", "affixes": "+ACC"},
@@ -646,7 +646,7 @@
       {"pos": 11, "text": "даҕаны", "type": "lowercase", "fst": "voc", "root": "даҕаны+Part"},
       {"pos": 12, "text": "киһиттэн", "type": "lowercase", "fst": "voc", "root": "киһи+N", "affixes": "+ABL"},
       {"pos": 13, "text": "атын", "type": "lowercase", "fst": "voc", "root": "атын+Adj"},
-      {"pos": 14, "text": "буолааччы", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+HAB#1"},
+      {"pos": 14, "text": "буолааччы", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+HAB#1"},
       {"pos": 15, "text": ".", "type": "period", "fst": null}
     ]
   },

@@ -40,6 +40,27 @@
     "topic": "Частица *баар*",
     "section": 3,
     "notes": "Частица *баар* является замыкающим компонентом сказуемого безличного предложения, за ней могут последовать другие частицы с модально-временными значениями.",
+    "sah": "Мин санаабар, продавеһы бэрэбиэркэлиэххэ баар этэ.",
+    "ru": "По-моему, нужно было проверить продавца.",
+    "id": 3,
+    "parses": [
+        {"pos": 1, "text": "Мин", "type": "title", "fst": "voc", "root": "мин+Pron"},
+        {"pos": 2, "text": "санаабар", "type": "lowercase", "fst": "voc", "root": "санаа+N", "affixes": "+POSS.1SG.DAT"},
+        {"pos": 3, "text": ",", "type": "comma", "fst": null},
+        {"pos": 4, "text": "продавеһы", "type": "lowercase", "fst": "aff", "root": "продавец+N", "affixes": "+ACC"},
+        {"pos": 5, "text": "бэрэбиэркэлиэххэ", "type": "lowercase", "fst": "voc", "root": "бэрэбиэркэ+N", "affixes": "+VRBLZ#1+PART_FUT+DAT"},
+        {"pos": 6, "text": "баар", "type": "lowercase", "fst": "voc", "root": "баар+N"},
+        {"pos": 7, "text": "этэ", "type": "lowercase", "fst": "voc", "root": "э+Aux", "affixes": "+PST.3SG"},
+        {"pos": 8, "text": ".", "type": "period", "fst": null}
+    ]
+  },
+  {
+    "source": "Петров, Николай Егорович. Частицы в якутском языке. - Якутск : Кн.изд-во, 1978. - 298 с.",
+    "page": 188,
+    "chapter": "Отыменные частицы",
+    "topic": "Частица *баар*",
+    "section": 3,
+    "notes": "Частица *баар* является замыкающим компонентом сказуемого безличного предложения, за ней могут последовать другие частицы с модально-временными значениями.",
     "sah": "Субу бара сылдьыахха баар эбит.",
     "ru": "Следовало бы сходить вот сейчас.",
     "id": 4,
@@ -220,7 +241,7 @@
       {"pos": 6, "text": "билигин", "type": "lowercase", "fst": "voc", "root": "билигин+Adv"},
       {"pos": 7, "text": "кэлэн", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+CONV#1"},
       {"pos": 8, "text": "ыарахан", "type": "lowercase", "fst": "voc", "root": "ыарахан+Adj"},
-      {"pos": 9, "text": "буолбутуҥ", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_PAST+POSS.2SG"},
+      {"pos": 9, "text": "буолбутуҥ", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_PAST+POSS.2SG"},
       {"pos": 10, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
       {"pos": 11, "text": "баар", "type": "lowercase", "fst": "voc", "root": "баар+N"},
       {"pos": 12, "text": "эбээт", "type": "lowercase", "fst": "voc", "root": "эбээт+Part"},
@@ -506,7 +527,7 @@
     "id": 27,
     "parses": [
       {"pos": 1, "text": "баар", "type": "lowercase", "fst": "voc", "root": "баар+N"},
-      {"pos": 2, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_PRES"}
+      {"pos": 2, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_PRES"}
     ]
   },
   {
@@ -523,7 +544,7 @@
       {"pos": 1, "text": "испиэскэлээбиттэрэ", "type": "lowercase", "fst": "aff", "root": "испиэскэ+N", "affixes": "+VRBLZ#1+PART_PAST+PL+POSS.3SG"},
       {"pos": 2, "text": "эрэ", "type": "lowercase", "fst": "voc", "root": "эрэ+Part"},
       {"pos": 3, "text": "баар", "type": "lowercase", "fst": "voc", "root": "баар+N"},
-      {"pos": 4, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+V", "affixes": "+PART_PRES"}
+      {"pos": 4, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_PRES"}
     ]
   },
   {

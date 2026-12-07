@@ -134,13 +134,13 @@
     "topic": "Повествовательное предложение (фраза)",
     "section": 219,
     "notes": "Словами в форме множественного числа второго лица подтверждаются факты досконально известные, точные, правильные.",
-    "sah": "Үүт-үкчу маарыннаһаҕыт.",
+    "sah": "Үүт-үкчү маарыннаһаҕыт.",
     "ru": "Точь-в-точь похожи.",
     "id": 8,
     "parses": [
       {"pos": 1, "text": "Үүт", "type": "title", "fst": "voc", "root": "үүт+N"},
       {"pos": 2, "text": "-", "type": "hyphen", "fst": null},
-      {"pos": 3, "text": "үкчу", "type": "lowercase", "fst": "aff", "root": "үкчу+N"},
+      {"pos": 3, "text": "үкчү", "type": "lowercase", "fst": "voc", "compound": true, "root": "үкчү+Adv"},
       {"pos": 4, "text": "маарыннаһаҕыт", "type": "lowercase", "fst": "voc", "root": "маарыннаа+V", "affixes": "+RECP+PART_PRES+2PL"},
       {"pos": 5, "text": ".", "type": "period", "fst": null}
     ]

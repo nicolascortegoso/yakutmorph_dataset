@@ -249,7 +249,7 @@
       "topic": "Первичные деепричастия. Деепричастие на *-а*/*-ын*",
       "section": 28,
       "notes": "Субстантивированные причастия на *-ар* в этом случае могут иметь притяжательную форму.",
-      "sah": "Манна кини батталы утарса, бырачыастаһа соруммата эмиэ көстор.",
+      "sah": "Манна кини батталы утарса, бырачыастаһа соруммата эмиэ көстөр.",
       "ru": "Тут также видно его нежелание бороться, протестовать против гнета.",
       "id": 35,
       "parses": [
@@ -268,8 +268,12 @@
          {"pos": 8, "text": "эмиэ", "type": "lowercase", "fst": "voc", "root": "эмп+N", "affixes": "+VRBLZ#3+PART_FUT"},
          {"pos": 8, "text": "эмиэ", "type": "lowercase", "fst": "voc", "root": "эм+V", "affixes": "+PART_FUT"},
          {"pos": 8, "text": "эмиэ", "type": "lowercase", "fst": "voc", "root": "э+Aux", "affixes": "+NEG+PART_FUT"},
-         {"pos": 9, "text": "көстор", "type": "lowercase", "fst": "aff", "root": "көстор+N"},
-         {"pos": 9, "text": "көстор", "type": "lowercase", "fst": "aff", "root": "көсто+N", "affixes": "+VRBLZ#4"},
+         {"pos": 9, "text": "көстөр", "type": "lowercase", "fst": "voc", "root": "көс+N", "affixes": "+PL"},
+         {"pos": 9, "text": "көстөр", "type": "lowercase", "fst": "voc", "root": "көс+V", "affixes": "+CONV_COND#1"},
+         {"pos": 9, "text": "көстөр", "type": "lowercase", "fst": "voc", "root": "көс+V", "affixes": "+CSTV"},
+         {"pos": 9, "text": "көстөр", "type": "lowercase", "fst": "voc", "root": "көһүт+V", "affixes": "+PART_PRES"},
+         {"pos": 9, "text": "көстөр", "type": "lowercase", "fst": "voc", "root": "көй+V", "affixes": "+RECP+CONV_COND#1"},
+         {"pos": 9, "text": "көстөр", "type": "lowercase", "fst": "voc", "root": "көй+V", "affixes": "+RECP+PL"},
          {"pos": 10, "text": ".", "type": "period", "fst": null}
       ]
    },

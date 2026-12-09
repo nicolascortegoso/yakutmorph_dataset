@@ -190,17 +190,17 @@
     "topic": "Деепричастий на *-а*/*-ыы*",
     "section": 83,
     "notes": "Деепричастие на *-а*/*-ыы* участвует в образовании ряда аналитических глагольных форм с видовым, модальным и тому подобными значениями; эти формы, в свою очередь, способны употребляться в самых разнообразных синтаксических позициях. Примеры с этими формами в роли сказуемого простого предложения.",
-    "sah": "Сэмэнчик эһэ арҕаҕар чугаһнан салла санаабыта.",
+    "sah": "Сэмэнчик эһэ арҕаҕар чугаһыан салла санаабыта.",
     "ru": "Подойти к берлоге медведя Семенчик не отважился.",
     "id": 13,
     "parses": [
-      {"pos": 1, "text": "Сэмэнчик", "type": "title", "fst": "voc", "root": "сэмэн+N", "affixes": "+DIM#1"},
-      {"pos": 2, "text": "эһэ", "type": "lowercase", "fst": "voc", "root": "эһэ+N"},
-      {"pos": 3, "text": "арҕаҕар", "type": "lowercase", "fst": "voc", "root": "арҕах+N", "affixes": "+POSS.3SG.DAT"},
-      {"pos": 4, "text": "чугаһнан", "type": "lowercase", "fst": "aff", "root": "чугаһнан+N"},
-      {"pos": 5, "text": "салла", "type": "lowercase", "fst": "voc", "root": "салын+V", "affixes": "+CONV#2"},
-      {"pos": 6, "text": "санаабыта", "type": "lowercase", "fst": "voc", "root": "санаа+V", "affixes": "+PART_PAST+POSS.3SG"},
-      {"pos": 7, "text": ".", "type": "period", "fst": null}
+        {"pos": 1, "text": "Сэмэнчик", "type": "title", "fst": "voc", "root": "сэмэн+N", "affixes": "+DIM#1"},
+        {"pos": 2, "text": "эһэ", "type": "lowercase", "fst": "voc", "root": "эһэ+N"},
+        {"pos": 3, "text": "арҕаҕар", "type": "lowercase", "fst": "voc", "root": "арҕах+N", "affixes": "+POSS.3SG.DAT"},
+        {"pos": 4, "text": "чугаһыан", "type": "lowercase", "fst": "voc", "root": "чугас+Adj", "affixes": "+VRBLZ#3+PART_FUT+CONV#1"},
+        {"pos": 5, "text": "салла", "type": "lowercase", "fst": "voc", "root": "салын+V", "affixes": "+CONV#2"},
+        {"pos": 6, "text": "санаабыта", "type": "lowercase", "fst": "voc", "root": "санаа+V", "affixes": "+PART_PAST+POSS.3SG"},
+        {"pos": 7, "text": ".", "type": "period", "fst": null}
     ]
   },
   {
@@ -663,6 +663,30 @@
         {"pos": 8, "text": "биэрэ", "type": "lowercase", "fst": "voc", "root": "биэр+V", "affixes": "+CONV#2"},
         {"pos": 9, "text": "охсор", "type": "lowercase", "fst": "voc", "root": "оҕус+V", "affixes": "+PART_PRES"},
         {"pos": 10, "text": "күчүмэҕэй", "type": "lowercase", "fst": "voc", "root": "күчүмэҕэй+Adj"},
+        {"pos": 11, "text": ".", "type": "period", "fst": null}
+    ]
+  },
+  {
+    "source": "Коркина, Евдокия Иннокентьевна. Деепричастия в якутском языке / Е. И. Коркина; отв. ред. к. филол. н. Н. Е. Петров; Акад. наук СССР, Сиб. отд-ние, Якут. фил., Ин-т яз., лит. и истории. - Новосибирск : Наука, Сибирское отделение, 1985. - 203 с.",
+    "page": 91,
+    "chapter": "Синтаксические функции деепричастий якутского языка",
+    "topic": "Деепричастий на *-а*/*-ыы*",
+    "section": 83,
+    "notes": "Сложные имена существительные, образованные от основ аналитических форм, в состав которых входит деепричастие на *-а*/*-ыы*, могут выполнять именные синтаксические функции: а) подлежащего.",
+    "sah": "Орто оскуоланы бүтэрбит ыччаттар тыа сиригэр үлэлии тахсыылара ураты кэрэхсэбиллээх.",
+    "ru": "Выезд на работу в село молодежи, окончившей среднюю школу, исключительно интересен.",
+    "id": 41,
+    "parses": [
+        {"pos": 1, "text": "Орто", "type": "title", "fst": "voc", "root": "орто+N"},
+        {"pos": 2, "text": "оскуоланы", "type": "lowercase", "fst": "voc", "root": "оскуола+N", "affixes": "+ACC"},
+        {"pos": 3, "text": "бүтэрбит", "type": "lowercase", "fst": "voc", "root": "бүт+V", "affixes": "+CSTV+PART_PAST"},
+        {"pos": 4, "text": "ыччаттар", "type": "lowercase", "fst": "voc", "root": "ыччат+N", "affixes": "+PL"},
+        {"pos": 5, "text": "тыа", "type": "lowercase", "fst": "voc", "root": "тыа+N"},
+        {"pos": 6, "text": "сиригэр", "type": "lowercase", "fst": "voc", "root": "сир+N", "affixes": "+POSS.3SG.DAT"},
+        {"pos": 7, "text": "үлэлии", "type": "lowercase", "fst": "voc", "root": "үлэ+N", "affixes": "+VRBLZ#1+CONV#2"},
+        {"pos": 8, "text": "тахсыылара", "type": "lowercase", "fst": "voc", "root": "таҕыс+V", "affixes": "+NMLZ#2+PL+POSS.3SG"},
+        {"pos": 9, "text": "ураты", "type": "lowercase", "fst": "voc", "root": "ураты+Adv"},
+        {"pos": 10, "text": "кэрэхсэбиллээх", "type": "lowercase", "fst": "voc", "root": "кэрэхсээ+V", "affixes": "+NMLZ#4+ADJZ#1"},
         {"pos": 11, "text": ".", "type": "period", "fst": null}
     ]
   },

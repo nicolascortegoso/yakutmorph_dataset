@@ -127,5 +127,29 @@
       {"pos": 5, "text": "баҕайы", "type": "lowercase", "fst": "voc", "root": "баҕайы+Part"},
       {"pos": 6, "text": ".", "type": "period", "fst": null}
     ]
+  },
+  {
+    "source": "Грамматика современного якутского литературного языка. Т.2. Синтаксис.",
+    "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+    "page": 89,
+    "chapter": "Двусоставное предложение",
+    "topic": "Односоставное предложение. Безличные предложения, главный член которых выражен сочетанием причастия на *-ар* (*-ыыр*) в сочетании с частицей *куолу* (*куолута*), *баҕайы* (*баҕайыта*)",
+    "section": 180,
+    "notes": "В двухсоставных предложениях сказуемое данной конструкции также подчёркивает обыденность того, о чем сообщается в предложении.",
+    "sah": "Үлэҕэ итэҕэс-быһаҕас ханна да баар буолар баҕайыта.",
+    "ru": "Недостатки-недоделки в работе везде бывают обычно.",
+    "id": 7,
+    "parses": [
+        {"pos": 1, "text": "Үлэҕэ", "type": "title", "fst": "voc", "root": "үлэ+N", "affixes": "+DAT"},
+        {"pos": 2, "text": "итэҕэс", "type": "lowercase", "fst": "voc", "compound": true, "root": "итэҕэс+N"},
+        {"pos": 3, "text": "-", "type": "hyphen", "fst": null},
+        {"pos": 4, "text": "быһаҕас", "type": "lowercase", "fst": "voc", "compound": true, "root": "быс+V", "affixes": "+ADJZ#6"},
+        {"pos": 5, "text": "ханна", "type": "lowercase", "fst": "voc", "root": "ханна+Pron"},
+        {"pos": 6, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
+        {"pos": 7, "text": "баар", "type": "lowercase", "fst": "voc", "root": "баар+N"},
+        {"pos": 8, "text": "буолар", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_PRES"},
+        {"pos": 9, "text": "баҕайыта", "type": "lowercase", "fst": "voc", "root": "баҕайы+Part", "affixes": "+POSS.3SG"},
+        {"pos": 10, "text": ".", "type": "period", "fst": null}
+    ]
   }
 ]

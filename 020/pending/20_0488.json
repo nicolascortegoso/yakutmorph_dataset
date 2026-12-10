@@ -7,7 +7,7 @@
       "topic": "Сложноподчиненные предложения с обстоятельственной ЗПЕ. Сравнительные сложноподчиненные предложения",
       "section": 488,
       "notes": "Сравнительная ЗПЕ может относиться ко всей главной ПЕ или к одному из ее членов. В первом случае мы имеем дело со сравнительным параллелизмом, когда одна часть превращена в зависимую ПЕ благодаря присутствию служебного слова с компаративной семантикой. Своособиразие сравнительного параллелизма в том, что в главной и зависимой частях повторяются один и тот же глагол или формы более или менее синонимичных глаголов, а именные формы противопоставлены.",
-      "sah": "Кырыа кыһын кэнниттэн кэрэ саас кэйбэлдьийбэккэ кэлэрин курдук, кырдьык хаһан да өрө көбөр, өрөгөйдүүр эрэ үгэ стээх.",
+      "sah": "Кырыа кыһын кэнниттэн кэрэ саас кэйбэлдьийбэккэ кэлэрин курдук, кырдьык хаһан да өрө көбөр, өрөгөйдүүр эрэ үгэстээх.",
       "ru": "Подобно тому как после снежной зимы неизменно наступает прекрасная весна, так и правда имеет привычку всегда всплывать, торжествовать.",
       "id": 1,
       "parses": [
@@ -32,7 +32,7 @@
          {"pos": 7, "text": "кэлэрин", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+CSTV+REFL"},
          {"pos": 7, "text": "кэлэрин", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+PART_PRES+POSS.3SG.ACC"},
          {"pos": 8, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+POST"},
-         {"pos": 8, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+POST"},
+         {"pos": 8, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+Part"},
          {"pos": 8, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "кур+Adj", "affixes": "+ADVZ#5"},
          {"pos": 8, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "кур+N", "affixes": "+ADVZ#5"},
          {"pos": 9, "text": ",", "type": "comma", "fst": null},
@@ -53,9 +53,8 @@
          {"pos": 17, "text": "эрэ", "type": "lowercase", "fst": "voc", "root": "эрэ+Part"},
          {"pos": 17, "text": "эрэ", "type": "lowercase", "fst": "voc", "root": "эр+Aux", "affixes": "+CONV#2"},
          {"pos": 17, "text": "эрэ", "type": "lowercase", "fst": "voc", "root": "эр+N", "affixes": "+POSS.3SG"},
-         {"pos": 18, "text": "үгэ", "type": "lowercase", "fst": "voc", "root": "үгэ+N"},
-         {"pos": 19, "text": "стээх", "type": "lowercase", "fst": "aff", "root": "стээх+N"},
-         {"pos": 20, "text": ".", "type": "period", "fst": null}
+         {"pos": 18, "text": "үгэстээх", "type": "lowercase", "fst": "voc", "root": "үгэс+N", "affixes": "+ADJZ#1"},
+         {"pos": 19, "text": ".", "type": "period", "fst": null}
       ]
    },
    {
@@ -91,7 +90,7 @@
          {"pos": 13, "text": "сылгы", "type": "lowercase", "fst": "voc", "root": "сыл+N", "affixes": "+ADJZ#4"},
          {"pos": 14, "text": "тыбыырарын", "type": "lowercase", "fst": "voc", "root": "тыбыыр+V", "affixes": "+PART_PRES+POSS.3SG.ACC"},
          {"pos": 15, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+POST"},
-         {"pos": 15, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+POST"},
+         {"pos": 15, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "курдук+Part"},
          {"pos": 15, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "кур+Adj", "affixes": "+ADVZ#5"},
          {"pos": 15, "text": "курдук", "type": "lowercase", "fst": "voc", "root": "кур+N", "affixes": "+ADVZ#5"},
          {"pos": 16, "text": ",", "type": "comma", "fst": null},

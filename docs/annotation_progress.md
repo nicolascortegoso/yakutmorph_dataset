@@ -4,7 +4,7 @@
 
 | Folder | Content | Total samples | Processed samples | Annotation progress | Source |
 |:---|:---|:---|:---|:---|:---|
-| 001 | General grammar | 4813 | 4515 | 93.81% | Убрятова, Е. И. (отв. ред.). 1982. Грамматика современного якутского литературного языка. Т. 1: Фонетика и морфология. Москва: Наука. 495 с. |
+| 001 | General grammar | 4813 | 4514 | 93.79% | Убрятова, Е. И. (отв. ред.). 1982. Грамматика современного якутского литературного языка. Т. 1: Фонетика и морфология. Москва: Наука. 495 с. |
 | 002 | Verbal moods | 1387 | 1165 | 83.99% | Коркина, Е. И. 1970. Наклонения глагола в якутском языке. Москва: Наука. 306 с. |
 | 003 | Converbs | 1836 | 1429 | 77.83% | Коркина, Е. И. 1985. Деепричастия в якутском языке. Отв. ред. Н. Е. Петров. Новосибирск: Наука. 203 с. |
 | 004 | Verb voice | 497 | 482 | 96.98% | Харитонов, Л. Н. 1963. Залоговые формы глагола в якутском языке. Москва; Ленинград: Изд-во АН СССР. 123 с. |
@@ -41,4 +41,4 @@
 | 035 | Nominalization | 109 | 109 | 100.00% | Baker, Mark C. 2011. Degrees of nominalization: Clause-like constituents in Sakha. Lingua 121(7): 1164–1193. DOI: 10.1016/j.lingua.2011.01.012. |
 | 036 | Partitive case | 32 | 32 | 100.00% | Baker, Mark C. & Nadezhda Vinokurova. 2021. Rethinking structural case: Partitive case in Sakha. In András Bárány, Theresa Biberauer, Jamie Douglas & Sten Vikner (eds.), Syntactic architecture and its consequences III: Inside syntax (Open Generative Syntax 11), 51–67. Berlin: Language Science Press. DOI: 10.5281/zenodo.4680300. |
 | 102 | Dataset from Universal Dependencies | 299 | 299 | 100.00% | Merzhevich, Tatiana & Fabrício Ferraz Gerardi. 2021. UD_Yakut-YKTDT. Universal Dependencies treebank. CC BY-SA 4.0. https://github.com/UniversalDependencies/UD_Yakut-YKTDT (commit 05dd5ff, 2023-04-30). |
-|  | TOTAL | 22218 | 19400 | 87.32% |  |
+|  | TOTAL | 22218 | 19399 | 87.31% |  |

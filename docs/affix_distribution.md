@@ -2,18 +2,18 @@
 
 [To main README](../README.md)
 
-Total affixes: 82120
+Total affixes: 82115
 
 Total unique affixes: 186
 
 | affix | frequency |
 |:---|:---|
-| PART_PRES | 6805 |
-| POSS.3SG | 5376 |
+| PART_PRES | 6804 |
+| POSS.3SG | 5374 |
 | CONV#1 | 5252 |
 | PL | 4111 |
 | PART_PAST | 3809 |
-| DAT | 3674 |
+| DAT | 3673 |
 | ACC | 3503 |
 | CONV#2 | 3091 |
 | PART_FUT | 2953 |
@@ -31,7 +31,7 @@ Total unique affixes: 186
 | REFL/PASS | 909 |
 | 1SG | 888 |
 | CAUS | 886 |
-| INST | 848 |
+| INST | 847 |
 | NMLZ#2 | 801 |
 | PASS | 729 |
 | INT | 686 |

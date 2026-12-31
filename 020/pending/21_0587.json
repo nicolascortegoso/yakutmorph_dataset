@@ -1,7 +1,6 @@
 [
    {
-      "source": "Грамматика современного якутского литературного языка.",
-      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "source": "Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. 336 с.",
       "page": 320,
       "chapter": "Формы передачи чужой речи",
       "topic": "Косвенная речь",
@@ -21,8 +20,11 @@
          {"pos": 5, "text": "саҥа", "type": "lowercase", "fst": "voc", "root": "саҥа+Adj"},
          {"pos": 5, "text": "саҥа", "type": "lowercase", "fst": "voc", "root": "саҥа+N"},
          {"pos": 6, "text": "таһааран", "type": "lowercase", "fst": "voc", "root": "таһаар+V", "affixes": "+CONV#1"},
-         {"pos": 7, "text": "ытаабытыгар", "type": "lowercase", "fst": "voc", "root": "ытаа+V", "affixes": "+PART_PAST+POSS.3SG.DAT"},
-         {"pos": 7, "text": "ытаабытыгар", "type": "lowercase", "fst": "voc", "root": "ыт+N", "affixes": "+VRBLZ#3+PART_PAST+POSS.3SG.DAT"},
+         {"pos": 7, "text": "ытаабытыгар", "type": "lowercase", "fst": "syl", "root": "ытаабытаа+V", "affixes": "+NMLZ#5+POSS.3SG.DAT"},
+         {"pos": 7, "text": "ытаабытыгар", "type": "lowercase", "fst": "syl", "root": "ытаабытый+V", "affixes": "+NMLZ#5+POSS.3SG.DAT"},
+         {"pos": 7, "text": "ытаабытыгар", "type": "lowercase", "fst": "syl", "root": "ытаабыты+Adj", "affixes": "+POSS.2SG.DAT"},
+         {"pos": 7, "text": "ытаабытыгар", "type": "lowercase", "fst": "syl", "root": "ытаа+N", "affixes": "+POSS.1PL.DAT"},
+         {"pos": 7, "text": "ытаабытыгар", "type": "lowercase", "fst": "syl", "root": "ытаа+V", "affixes": "+PART_PAST+POSS.3SG.DAT"},
          {"pos": 8, "text": ",", "type": "comma", "fst": null},
          {"pos": 9, "text": "кырдьык", "type": "lowercase", "fst": "voc", "root": "кырый+V", "affixes": "+NMLZ#5"},
          {"pos": 9, "text": "кырдьык", "type": "lowercase", "fst": "voc", "root": "кырдьык+N"},
@@ -50,8 +52,7 @@
       ]
    },
    {
-      "source": "Грамматика современного якутского литературного языка.",
-      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "source": "Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. 336 с.",
       "page": 320,
       "chapter": "Формы передачи чужой речи",
       "topic": "Косвенная речь",
@@ -79,7 +80,6 @@
          {"pos": 9, "text": "тутуутун", "type": "lowercase", "fst": "voc", "root": "тут+V", "affixes": "+NMLZ#2+POSS.3SG.ACC"},
          {"pos": 10, "text": "туһунан", "type": "lowercase", "fst": "voc", "root": "тус+N", "affixes": "+INST"},
          {"pos": 10, "text": "туһунан", "type": "lowercase", "fst": "voc", "root": "тус+N", "affixes": "+POSS.3SG.INST"},
-         {"pos": 10, "text": "туһунан", "type": "lowercase", "fst": "voc", "root": "туһун+V", "affixes": "+CONV#1"},
          {"pos": 11, "text": "туох", "type": "lowercase", "fst": "voc", "root": "туох+Pron"},
          {"pos": 11, "text": "туох", "type": "lowercase", "fst": "voc", "root": "туой+V", "affixes": "+NMLZ#6"},
          {"pos": 12, "text": "баар", "type": "lowercase", "fst": "voc", "root": "баар+Aux"},

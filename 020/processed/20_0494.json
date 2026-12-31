@@ -1,7 +1,6 @@
 [
   {
-    "source": "Грамматика современного якутского литературного языка.",
-    "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+    "source": "Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. 336 с.",
     "page": 278,
     "chapter": "Сложноподчиненные предложения",
     "topic": "Определительные сложноподчиненные предложения. Собственно-определительные сложноподчиненные предложения",
@@ -24,6 +23,43 @@
       {"pos": 11, "text": "бу", "type": "lowercase", "fst": "voc", "root": "бу+Pron"},
       {"pos": 12, "text": "буолуоҕа", "type": "lowercase", "fst": "voc", "root": "буол+Aux", "affixes": "+PART_FUT+POSS.3SG"},
       {"pos": 13, "text": ".", "type": "period", "fst": null}
+    ]
+  },
+  {
+    "source": "Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. 336 с.",
+    "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+    "page": 278,
+    "chapter": "Сложноподчиненные предложения",
+    "topic": "Определительные сложноподчиненные предложения. Собственно-определительные сложноподчиненные предложения",
+    "section": 494,
+    "notes": "В примыкающих определительных предложениях зависимой части выступает в простой (не притяжательной) форме, форма определяемого произвольная, не связанная с формой зависимой части.",
+    "sah": "«Күөл баһыгар» ыкса киэһэ кэлэн, көлөһүн буруолуу сылдьар аттара биир ыалга салаллан кэлэн, оҕуруокка баһын анньан кэбистэ.",
+    "ru": "Поздно вечером, прия в «Край озера» (название населенного пункта), их конь, с которого поднимались пары пота, направился к усадьбе одной семьи и уткнулся головой в изгородь.",
+    "edited": "Fixed typo: *баҕыгар* > *баһыгар*",
+    "id": 2,
+    "parses": [
+        {"pos": 1, "text": "«", "type": "quotation", "fst": null},
+        {"pos": 2, "text": "Күөл", "type": "title", "fst": "voc", "root": "күөл+N"},
+        {"pos": 3, "text": "баһыгар", "type": "lowercase", "fst": "voc", "root": "бас+N", "affixes": "+POSS.3SG.DAT"},
+        {"pos": 4, "text": "»", "type": "quotation", "fst": null},
+        {"pos": 5, "text": "ыкса", "type": "lowercase", "fst": "voc", "root": "ыкса+Adj"},
+        {"pos": 6, "text": "киэһэ", "type": "lowercase", "fst": "voc", "root": "киэһэ+N"},
+        {"pos": 7, "text": "кэлэн", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+CONV#1"},
+        {"pos": 8, "text": ",", "type": "comma", "fst": null},
+        {"pos": 9, "text": "көлөһүн", "type": "lowercase", "fst": "voc", "root": "көлөһүн+N"},
+        {"pos": 10, "text": "буруолуу", "type": "lowercase", "fst": "voc", "root": "буруо+N", "affixes": "+VRBLZ#1+CONV#2"},
+        {"pos": 11, "text": "сылдьар", "type": "lowercase", "fst": "voc", "root": "сырыт+V", "affixes": "+PART_PRES"},
+        {"pos": 12, "text": "аттара", "type": "lowercase", "fst": "voc", "root": "ат+N", "affixes": "+PL+POSS.3SG"},
+        {"pos": 13, "text": "биир", "type": "lowercase", "fst": "voc", "root": "биир+Num"},
+        {"pos": 14, "text": "ыалга", "type": "lowercase", "fst": "voc", "root": "ыал+N", "affixes": "+DAT"},
+        {"pos": 15, "text": "салаллан", "type": "lowercase", "fst": "voc", "root": "салай+V", "affixes": "+PASS+CONV#1"},
+        {"pos": 16, "text": "кэлэн", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+CONV#1"},
+        {"pos": 17, "text": ",", "type": "comma", "fst": null},
+        {"pos": 18, "text": "оҕуруокка", "type": "lowercase", "fst": "voc", "root": "оҕуруот+N", "affixes": "+DAT"},
+        {"pos": 19, "text": "баһын", "type": "lowercase", "fst": "voc", "root": "бас+N", "affixes": "+POSS.3SG.ACC"},
+        {"pos": 20, "text": "анньан", "type": "lowercase", "fst": "voc", "root": "ас+V", "affixes": "+CONV#1"},
+        {"pos": 21, "text": "кэбистэ", "type": "lowercase", "fst": "voc", "root": "кэбис+V", "affixes": "+PST.3SG"},
+        {"pos": 22, "text": ".", "type": "period", "fst": null}
     ]
   }
 ]

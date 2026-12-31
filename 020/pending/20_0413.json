@@ -1,13 +1,12 @@
 [
    {
-      "source": "Грамматика современного якутского литературного языка.",
-      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "source": "Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. 336 с.",
       "page": 257,
       "chapter": "Сложноподчиненные предложения",
       "topic": "Сложноподчиненные предложения с обстоятельственной ЗПЕ. Сложноподчиненные предложения цели",
       "section": 413,
-      "notes": "Иногда употребляются целевые конструкции со сказуемым зависимой части, выраженным сочетанием — причастие на *-бат* + афф. притяжения + служебное слово *наада* «надо» в дательном падеже лично-предикативного склонения.",
-      "sah": "Кумааҕы быыһыттан биир хам-кум тутуллубут, оскуола оҕотун тэтэрээтиттэн оҥоһуллубут, ыһыллан хаалбатын наадатыгар, хара сабынан адаарыччы тигиллибит болокунуоту (блокноту) ылан эргим-ургум тутта.",
+      "notes": "Иногда употребляются целевые конструкции со сказуемым зависимой части, выраженным сочетанием — причастие на *-бат* + афф. притяжения + служебное слово *наада* 'надо' в дательном падеже лично-предикативного склонения.",
+      "sah": "Кумааҕы быыһыттан биир хам-кум тутуллубут, оскуола оҕотун тэтэрээтиттэн оҥоһуллубут, ыһыллан хаалбатын наадатыгар, хара сабынан адаарыччы тигиллибит болокунуоту ылан эргим-ургум тутта.",
       "ru": "Он достал из кучи бумаг блокнот, сделанный из школьной тетради, грубо подшитый черной нитью, чтобы (в целях, чтобы) он (блокнот) не распался, и повертел его в руках.",
       "id": 2,
       "parses": [
@@ -18,8 +17,7 @@
          {"pos": 4, "text": "хам", "type": "lowercase", "fst": "voc", "compound": true, "root": "хам+Adv"},
          {"pos": 4, "text": "хам", "type": "lowercase", "fst": "voc", "compound": true, "root": "хам+IMIT"},
          {"pos": 5, "text": "-", "type": "hyphen", "fst": null},
-         {"pos": 6, "text": "кум", "type": "lowercase", "fst": "aff", "compound": true, "root": "кум+N"},
-         {"pos": 6, "text": "кум", "type": "lowercase", "fst": "aff", "compound": true, "root": "ку+N", "affixes": "+POSS.1SG"},
+         {"pos": 6, "text": "кум", "type": "lowercase", "fst": "voc", "compound": true, "root": "кум+IMIT"},
          {"pos": 7, "text": "тутуллубут", "type": "lowercase", "fst": "voc", "root": "тут+V", "affixes": "+PASS+PART_PAST"},
          {"pos": 7, "text": "тутуллубут", "type": "lowercase", "fst": "voc", "root": "тут+V", "affixes": "+PASS+1PL"},
          {"pos": 8, "text": ",", "type": "comma", "fst": null},
@@ -37,6 +35,7 @@
          {"pos": 15, "text": "хаалбатын", "type": "lowercase", "fst": "voc", "root": "хаал+V", "affixes": "+NEG+IMP#1.3SG"},
          {"pos": 15, "text": "хаалбатын", "type": "lowercase", "fst": "voc", "root": "хаал+V", "affixes": "+NEG+PART_PRES+POSS.3SG.ACC"},
          {"pos": 16, "text": "наадатыгар", "type": "lowercase", "fst": "voc", "root": "наада+N", "affixes": "+VRBLZ#2+CSTV+ADJZ#16+VRBLZ#4a"},
+         {"pos": 16, "text": "наадатыгар", "type": "lowercase", "fst": "voc", "root": "наада+N", "affixes": "+VRBLZ#2+CSTV+ADJZ#16+POSS.3SG.DAT"},
          {"pos": 16, "text": "наадатыгар", "type": "lowercase", "fst": "voc", "root": "наада+N", "affixes": "+POSS.3SG.DAT"},
          {"pos": 17, "text": ",", "type": "comma", "fst": null},
          {"pos": 18, "text": "хара", "type": "lowercase", "fst": "voc", "root": "хара+Adj"},
@@ -50,16 +49,14 @@
          {"pos": 21, "text": "тигиллибит", "type": "lowercase", "fst": "voc", "root": "тик+V", "affixes": "+PASS+1PL"},
          {"pos": 22, "text": "болокунуоту", "type": "lowercase", "fst": "aff", "root": "болокунуоту+N"},
          {"pos": 22, "text": "болокунуоту", "type": "lowercase", "fst": "aff", "root": "болокунуот+N", "affixes": "+ACC"},
-         {"pos": 23, "text": "(", "type": "bracket", "fst": null},
-         {"pos": 24, "text": "блокноту", "type": "lowercase", "fst": "voc", "root": "блокнот+N", "affixes": "+ACC"},
-         {"pos": 25, "text": ")", "type": "bracket", "fst": null},
-         {"pos": 26, "text": "ылан", "type": "lowercase", "fst": "voc", "root": "ыл+V", "affixes": "+CONV#1"},
-         {"pos": 27, "text": "эргим", "type": "lowercase", "fst": "voc", "compound": true, "root": "эр+N", "affixes": "+ADJZ#4+POSS.1SG"},
-         {"pos": 28, "text": "-", "type": "hyphen", "fst": null},
-         {"pos": 29, "text": "ургум", "type": "lowercase", "fst": "syl", "compound": true, "root": "ургу+N", "affixes": "+POSS.1SG"},
-         {"pos": 30, "text": "тутта", "type": "lowercase", "fst": "voc", "root": "тутун+V", "affixes": "+CONV#2"},
-         {"pos": 30, "text": "тутта", "type": "lowercase", "fst": "voc", "root": "тут+V", "affixes": "+PST.3SG"},
-         {"pos": 31, "text": ".", "type": "period", "fst": null}
+         {"pos": 23, "text": "ылан", "type": "lowercase", "fst": "voc", "root": "ыл+V", "affixes": "+CONV#1"},
+         {"pos": 24, "text": "эргим", "type": "lowercase", "fst": "voc", "compound": true, "root": "эр+N", "affixes": "+ADJZ#4+POSS.1SG"},
+         {"pos": 25, "text": "-", "type": "hyphen", "fst": null},
+         {"pos": 26, "text": "ургум", "type": "lowercase", "fst": "syl", "compound": true, "root": "ургу+N", "affixes": "+POSS.1SG"},
+         {"pos": 27, "text": "тутта", "type": "lowercase", "fst": "voc", "root": "тутун+V", "affixes": "+CONV#2"},
+         {"pos": 27, "text": "тутта", "type": "lowercase", "fst": "voc", "root": "тут+V", "affixes": "+CAUS+CONV#2"},
+         {"pos": 27, "text": "тутта", "type": "lowercase", "fst": "voc", "root": "тут+V", "affixes": "+PST.3SG"},
+         {"pos": 28, "text": ".", "type": "period", "fst": null}
       ]
    }
 ]

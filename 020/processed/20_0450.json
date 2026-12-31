@@ -1,1 +1,54 @@
-[]
+[
+   {
+      "source": "Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. 336 с.",
+      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "page": 268,
+      "chapter": "Сложноподчиненные предложения",
+      "topic": "Сложноподчиненные предложения с обстоятельственной ЗПЕ. Конструкции, выражающие значение следования",
+      "section": 450,
+      "notes": "Предложения с послелогом *кытта* (*кытары*) обычно разносубъектны, но возможны и моносубъектные предложения этой конструкции.",
+      "sah": "Аны кыратык барбахтыы түһэллэрин кытары, дулҕалаах ыарҕаҕа кырынаас суола түбэстэ.",
+      "ru": "Как только они прошли некоторые расстояние, среди кустарников кочковатой местности они наткнулись на след горностая (ср.: появился след горностая).",
+      "id": 2,
+      "parses": [
+         {"pos": 1, "text": "Аны", "type": "title", "fst": "voc", "root": "аны+Adv"},
+         {"pos": 2, "text": "кыратык", "type": "lowercase", "fst": "voc", "root": "кыра+Adj", "affixes": "+ADVZ#5"},
+         {"pos": 3, "text": "барбахтыы", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+ACCE#1+CONV#2"},
+         {"pos": 4, "text": "түһэллэрин", "type": "lowercase", "fst": "voc", "root": "түс+V", "affixes": "+PART_PRES+PL+POSS.3SG.ACC"},
+         {"pos": 5, "text": "кытары", "type": "lowercase", "fst": "voc", "root": "кытар+V", "affixes": "+ADVZ#1"},
+         {"pos": 6, "text": ",", "type": "comma", "fst": null},
+         {"pos": 7, "text": "дулҕалаах", "type": "lowercase", "fst": "voc", "root": "дулҕа+N", "affixes": "+ADJZ#1"},
+         {"pos": 8, "text": "ыарҕаҕа", "type": "lowercase", "fst": "voc", "root": "ыарҕа+N", "affixes": "+DAT"},
+         {"pos": 9, "text": "кырынаас", "type": "lowercase", "fst": "voc", "root": "кырынаас+N"},
+         {"pos": 10, "text": "суола", "type": "lowercase", "fst": "voc", "root": "суол+N", "affixes": "+POSS.3SG"},
+         {"pos": 11, "text": "түбэстэ", "type": "lowercase", "fst": "voc", "root": "түбэс+V", "affixes": "+PST.3SG"},
+         {"pos": 12, "text": ".", "type": "period", "fst": null}
+      ]
+   },    
+   {
+      "source": "Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. 336 с.",
+      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "page": 268,
+      "chapter": "Сложноподчиненные предложения",
+      "topic": "Сложноподчиненные предложения с обстоятельственной ЗПЕ. Конструкции, выражающие значение следования",
+      "section": 450,
+      "notes": "Разносубъектные предложения такой перестройки не допускают.",
+      "sah": "Ыҥырыллыбатах ыалдьыттар тахсан баралларын кытары, Ньукууһум саатын туппутунан киирэн кэллэ.",
+      "ru": "Как только вышли незваные гости, мой Никус вошёл с ружьем в руках.",
+      "id": 4,
+      "parses": [
+         {"pos": 1, "text": "Ыҥырыллыбатах", "type": "title", "fst": "voc", "root": "ыҥыр+V", "affixes": "+PASS+NEG+PART_PAST"},
+         {"pos": 2, "text": "ыалдьыттар", "type": "lowercase", "fst": "voc", "root": "ыал+N", "affixes": "+NMLZ#1+PL"},
+         {"pos": 3, "text": "тахсан", "type": "lowercase", "fst": "voc", "root": "таҕыс+V", "affixes": "+CONV#1"},
+         {"pos": 4, "text": "баралларын", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+PART_PRES+PL+POSS.3SG.ACC"},
+         {"pos": 5, "text": "кытары", "type": "lowercase", "fst": "voc", "root": "кытар+V", "affixes": "+ADVZ#1"},
+         {"pos": 6, "text": ",", "type": "comma", "fst": null},
+         {"pos": 7, "text": "Ньукууһум", "type": "title", "fst": "aff", "root": "ньукуус+N", "affixes": "+POSS.1SG"},
+         {"pos": 8, "text": "саатын", "type": "lowercase", "fst": "voc", "root": "саа+N", "affixes": "+POSS.3SG.ACC"},
+         {"pos": 9, "text": "туппутунан", "type": "lowercase", "fst": "voc", "root": "тут+V", "affixes": "+PART_PAST+POSS.3SG.INST"},
+         {"pos": 10, "text": "киирэн", "type": "lowercase", "fst": "voc", "root": "киир+V", "affixes": "+CONV#1"},
+         {"pos": 11, "text": "кэллэ", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+PST.3SG"},
+         {"pos": 12, "text": ".", "type": "period", "fst": null}
+      ]
+   }
+]

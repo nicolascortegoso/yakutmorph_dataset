@@ -1,7 +1,6 @@
 [
    {
-      "source": "Грамматика современного якутского литературного языка.",
-      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "source": "Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. 336 с.",
       "page": 315,
       "chapter": "Формы передачи чужой речи",
       "topic": "Прямая речь",
@@ -20,7 +19,9 @@
          {"pos": 5, "text": "күннэригэр", "type": "lowercase", "fst": "voc", "root": "күн+N", "affixes": "+POSS.3PL.DAT"},
          {"pos": 5, "text": "күннэригэр", "type": "lowercase", "fst": "voc", "root": "күн+N", "affixes": "+PL+POSS.3SG.DAT"},
          {"pos": 6, "text": "ардаабата", "type": "lowercase", "fst": "voc", "root": "ардаа+V", "affixes": "+NEG+PART_PRES+POSS.3SG"},
+         {"pos": 6, "text": "ардаабата", "type": "lowercase", "fst": "voc", "root": "ардаа+V", "affixes": "+NEG+PST.3SG"},
          {"pos": 6, "text": "ардаабата", "type": "lowercase", "fst": "voc", "root": "ар+IMIT", "affixes": "+VRBLZ#1+NEG+PART_PRES+POSS.3SG"},
+         {"pos": 6, "text": "ардаабата", "type": "lowercase", "fst": "voc", "root": "ар+IMIT", "affixes": "+VRBLZ#1+NEG+PST.3SG"},
          {"pos": 7, "text": ",", "type": "comma", "fst": null},
          {"pos": 8, "text": "онон", "type": "lowercase", "fst": "voc", "root": "ол+Pron", "affixes": "+INST"},
          {"pos": 9, "text": "балаҕан", "type": "lowercase", "fst": "voc", "root": "балаҕан+N"},
@@ -28,8 +29,10 @@
          {"pos": 10, "text": "ыйын", "type": "lowercase", "fst": "voc", "root": "ый+V", "affixes": "+REFL"},
          {"pos": 11, "text": "маннайгы", "type": "lowercase", "fst": "voc", "root": "маннай+Adv", "affixes": "+ADJZ#4"},
          {"pos": 12, "text": "саҥатыгар", "type": "lowercase", "fst": "voc", "root": "саҥа+Adj", "affixes": "+VRBLZ#2+CSTV+ADJZ#16+VRBLZ#4a"},
+         {"pos": 12, "text": "саҥатыгар", "type": "lowercase", "fst": "voc", "root": "саҥа+Adj", "affixes": "+VRBLZ#2+CSTV+ADJZ#16+POSS.3SG.DAT"},
          {"pos": 12, "text": "саҥатыгар", "type": "lowercase", "fst": "voc", "root": "саҥа+Adj", "affixes": "+POSS.3SG.DAT"},
          {"pos": 12, "text": "саҥатыгар", "type": "lowercase", "fst": "voc", "root": "саҥа+N", "affixes": "+VRBLZ#2+CSTV+ADJZ#16+VRBLZ#4a"},
+         {"pos": 12, "text": "саҥатыгар", "type": "lowercase", "fst": "voc", "root": "саҥа+N", "affixes": "+VRBLZ#2+CSTV+ADJZ#16+POSS.3SG.DAT"},
          {"pos": 12, "text": "саҥатыгар", "type": "lowercase", "fst": "voc", "root": "саҥа+N", "affixes": "+POSS.3SG.DAT"},
          {"pos": 13, "text": "кураан", "type": "lowercase", "fst": "voc", "root": "кураан+N"},
          {"pos": 13, "text": "кураан", "type": "lowercase", "fst": "voc", "root": "кур+Adj", "affixes": "+VRBLZ#3+CONV#1"},
@@ -51,6 +54,7 @@
          {"pos": 22, "text": "куолутунан", "type": "lowercase", "fst": "voc", "root": "куолу+N", "affixes": "+POSS.3SG.INST"},
          {"pos": 23, "text": ",", "type": "comma", "fst": null},
          {"pos": 24, "text": "туолла", "type": "lowercase", "fst": "voc", "root": "туол+V", "affixes": "+PST.3SG"},
+         {"pos": 24, "text": "туолла", "type": "lowercase", "fst": "voc", "root": "туой+V", "affixes": "+PASS+CONV#2"},
          {"pos": 25, "text": ".", "type": "period", "fst": null}
       ]
    }

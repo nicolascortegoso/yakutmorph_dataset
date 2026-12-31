@@ -1,31 +1,6 @@
 [
    {
-      "source": "Грамматика современного якутского литературного языка. Т.2. Синтаксис.",
-      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
-      "page": 48,
-      "chapter": "Двусоставное предложение",
-      "topic": "Определение. Примыкающее определение. Примыкающее определение, выраженное отдельным словом",
-      "section": 91,
-      "notes": "Имена существительные нарицательные, выражающие общественное положение лица (преимущественно дореволюционные общественные отношения), а также должность или профессию, если они не имеют при себе аффиксов принадлежности, в сочетании с собственными именами являются и определёнными.",
-      "sah": "Мөлөкүүрэн тойон мэтээллээх сонун кэттэ...",
-      "ru": "Тойон Винокуров с медалями одежду свою надел...",
-      "id": 5,
-      "parses": [
-         {"pos": 1, "text": "Мөлөкүүрэн", "type": "title", "fst": "syl", "root": "мөлөкүүрээ+V", "affixes": "+REFL/PASS"},
-         {"pos": 2, "text": "тойон", "type": "lowercase", "fst": "voc", "root": "тойон+N"},
-         {"pos": 2, "text": "тойон", "type": "lowercase", "fst": "voc", "root": "той+V", "affixes": "+CONV#1"},
-         {"pos": 3, "text": "мэтээллээх", "type": "lowercase", "fst": "aff", "root": "мэтээллээх+N"},
-         {"pos": 3, "text": "мэтээллээх", "type": "lowercase", "fst": "aff", "root": "мэтээл+N", "affixes": "+ADJZ#1"},
-         {"pos": 3, "text": "мэтээллээх", "type": "lowercase", "fst": "aff", "root": "мэт+N", "affixes": "+VRBLZ#3+NMLZ#9+ADJZ#1"},
-         {"pos": 4, "text": "сонун", "type": "lowercase", "fst": "voc", "root": "сонун+N"},
-         {"pos": 4, "text": "сонун", "type": "lowercase", "fst": "voc", "root": "сон+N", "affixes": "+POSS.3SG.ACC"},
-         {"pos": 5, "text": "кэттэ", "type": "lowercase", "fst": "voc", "root": "кэт+V", "affixes": "+PST.3SG"},
-         {"pos": 6, "text": "...", "type": "ellipsis", "fst": null}
-      ]
-   },
-   {
-      "source": "Грамматика современного якутского литературного языка. Т.2. Синтаксис.",
-      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "source": "Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. 336 с.",
       "page": 48,
       "chapter": "Двусоставное предложение",
       "topic": "Определение. Примыкающее определение. Примыкающее определение, выраженное отдельным словом",
@@ -43,12 +18,15 @@
          {"pos": 2, "text": "суруксут", "type": "lowercase", "fst": "voc", "root": "суруй+V", "affixes": "+NMLZ#5+VRBLZ#5+CSTV"},
          {"pos": 3, "text": "куттаммыта", "type": "lowercase", "fst": "voc", "root": "куттаа+V", "affixes": "+REFL/PASS+PART_PAST+POSS.3SG"},
          {"pos": 3, "text": "куттаммыта", "type": "lowercase", "fst": "voc", "root": "кут+N", "affixes": "+VRBLZ#1+REFL/PASS+PART_PAST+POSS.3SG"},
+         {"pos": 3, "text": "куттаммыта", "type": "lowercase", "fst": "voc", "root": "кут+V", "affixes": "+CAUS+CONV#1+PART_PAST+POSS.3SG"},
          {"pos": 4, "text": "Дьаакыбылап", "type": "title", "fst": "aff", "root": "дьаакыбылап+N"},
          {"pos": 5, "text": "кулуба", "type": "lowercase", "fst": "voc", "root": "кулуба+N"},
          {"pos": 6, "text": "санаатын", "type": "lowercase", "fst": "voc", "root": "санаа+N", "affixes": "+VRBLZ#2+CSTV+REFL"},
          {"pos": 6, "text": "санаатын", "type": "lowercase", "fst": "voc", "root": "санаа+N", "affixes": "+POSS.3SG.ACC"},
          {"pos": 6, "text": "санаатын", "type": "lowercase", "fst": "voc", "root": "санаа+V", "affixes": "+IMP#1.3SG"},
+         {"pos": 6, "text": "санаатын", "type": "lowercase", "fst": "voc", "root": "санаа+V", "affixes": "+CONV#6+POSS.3SG.ACC"},
          {"pos": 6, "text": "санаатын", "type": "lowercase", "fst": "voc", "root": "сан+N", "affixes": "+VRBLZ#3+IMP#1.3SG"},
+         {"pos": 6, "text": "санаатын", "type": "lowercase", "fst": "voc", "root": "сан+N", "affixes": "+VRBLZ#3+CONV#6+POSS.3SG.ACC"},
          {"pos": 6, "text": "санаатын", "type": "lowercase", "fst": "voc", "root": "сан+N", "affixes": "+VRBLZ#3+SUDD#1+CSTV+REFL"},
          {"pos": 7, "text": "эмиэ", "type": "lowercase", "fst": "voc", "root": "эмиэ+Adv"},
          {"pos": 7, "text": "эмиэ", "type": "lowercase", "fst": "voc", "root": "эмп+N", "affixes": "+VRBLZ#3+PART_FUT"},
@@ -60,8 +38,7 @@
       ]
    },
    {
-      "source": "Грамматика современного якутского литературного языка. Т.2. Синтаксис.",
-      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "source": "Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. 336 с.",
       "page": 48,
       "chapter": "Двусоставное предложение",
       "topic": "Определение. Примыкающее определение. Примыкающее определение, выраженное отдельным словом",
@@ -94,31 +71,6 @@
          {"pos": 11, "text": "киэһэлик", "type": "lowercase", "fst": "syl", "root": "киэһэ+Adv", "affixes": "+DIM#2"},
          {"pos": 12, "text": "бардылар", "type": "lowercase", "fst": "voc", "root": "бар+V", "affixes": "+PST.3PL"},
          {"pos": 13, "text": ".", "type": "period", "fst": null}
-      ]
-   },
-
-   {
-      "source": "Грамматика современного якутского литературного языка. Т.2. Синтаксис.",
-      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
-      "page": 49,
-      "chapter": "Двусоставное предложение",
-      "topic": "Определение. Примыкающее определение. Примыкающее определение, выраженное отдельным словом",
-      "section": 91,
-      "notes": "Под влиянием русского языка некоторый заимствованные нарицательные имена существительные ставится перед именами собственными.",
-      "sah": "... консомуолус Ньукулай Хотустаахап кэлэн командирга арааппардаата",
-      "ru": "... комсомолец Николай Хомустахов, подойдя к командиру, рапортовал",
-      "id": 14,
-      "parses": [
-         {"pos": 1, "text": "...", "type": "ellipsis", "fst": null},
-         {"pos": 2, "text": "консомуолус", "type": "lowercase", "fst": "syl", "root": "консомуолус+V"},
-         {"pos": 2, "text": "консомуолус", "type": "lowercase", "fst": "syl", "root": "консомуолуй+V", "affixes": "+RECP"},
-         {"pos": 3, "text": "Ньукулай", "type": "title", "fst": "voc", "root": "ньукулай+N"},
-         {"pos": 4, "text": "Хотустаахап", "type": "title", "fst": "aff", "root": "хотустаахап+N"},
-         {"pos": 5, "text": "кэлэн", "type": "lowercase", "fst": "voc", "root": "кэл+V", "affixes": "+CONV#1"},
-         {"pos": 6, "text": "командирга", "type": "lowercase", "fst": "voc", "root": "командир+N", "affixes": "+DAT"},
-         {"pos": 7, "text": "арааппардаата", "type": "lowercase", "fst": "syl", "root": "арааппардаата+Adv"},
-         {"pos": 7, "text": "арааппардаата", "type": "lowercase", "fst": "syl", "root": "арааппардаата+N"},
-         {"pos": 7, "text": "арааппардаата", "type": "lowercase", "fst": "syl", "root": "арааппардаа+V", "affixes": "+PST.3SG"}
       ]
    }
 ]

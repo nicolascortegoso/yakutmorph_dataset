@@ -1,7 +1,6 @@
 [
    {
-      "source": "Грамматика современного якутского литературного языка. Т.2. Синтаксис.",
-      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
+      "source": "Грамматика современного якутского литературного языка. Т. 2: Синтаксис. 1995. Новосибирск: Наука. 336 с.",
       "page": 130,
       "chapter": "Типы предложений по цели сообщения",
       "topic": "Повествовательное предложение (фраза)",
@@ -13,45 +12,8 @@
       "parses": [
          {"pos": 1, "text": "Миигин", "type": "title", "fst": "voc", "root": "мин+Pron", "affixes": "+ACC"},
          {"pos": 2, "text": "истин", "type": "lowercase", "fst": "voc", "root": "ис+V", "affixes": "+IMP#1.3SG"},
+         {"pos": 2, "text": "истин", "type": "lowercase", "fst": "voc", "root": "ис+V", "affixes": "+CAUS+REFL"},
          {"pos": 3, "text": "!", "type": "exclamation", "fst": null}
-      ]
-   },
-   {
-      "source": "Грамматика современного якутского литературного языка. Т.2. Синтаксис.",
-      "authors": "Убрятова Е.И., Петров Н.Е., Неустроев Н.Н. и др.",
-      "page": 130,
-      "chapter": "Типы предложений по цели сообщения",
-      "topic": "Повествовательное предложение (фраза)",
-      "section": 241,
-      "notes": "Структура O-P во втором лице побуждения-приказа реализуется в зависимости от объема информативности и степени интенсивности, разной сегментной продолжительности. Дополнительный компонент становится семантически также определяющими фактором приказа.",
-      "sah": "Биир да сыккырыыр тыыннааҕы, сылаас хааннааҕы чүгаһатымаҥ!",
-      "ru": "Ни одного живого, ни одного с теплой кровью не пропускайте!",
-      "id": 11,
-      "parses": [
-         {"pos": 1, "text": "Биир", "type": "title", "fst": "voc", "root": "биир+Num"},
-         {"pos": 1, "text": "Биир", "type": "title", "fst": "voc", "root": "бии+N", "affixes": "+VRBLZ#4"},
-         {"pos": 2, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+CONJ"},
-         {"pos": 2, "text": "да", "type": "lowercase", "fst": "voc", "root": "да+Part"},
-         {"pos": 3, "text": "сыккырыыр", "type": "lowercase", "fst": "voc", "root": "сык+IMIT", "affixes": "+VRBLZ#16+PART_PRES"},
-         {"pos": 4, "text": "тыыннааҕы", "type": "lowercase", "fst": "voc", "root": "тыын+N", "affixes": "+ADJZ#1+ACC"},
-         {"pos": 5, "text": ",", "type": "comma", "fst": null},
-         {"pos": 6, "text": "сылаас", "type": "lowercase", "fst": "voc", "root": "сылаас+Adj"},
-         {"pos": 6, "text": "сылаас", "type": "lowercase", "fst": "voc", "root": "сылаа+N", "affixes": "+VRBLZ#2+RECP"},
-         {"pos": 6, "text": "сылаас", "type": "lowercase", "fst": "voc", "root": "сыл+N", "affixes": "+VRBLZ#3+SUDD#1+RECP"},
-         {"pos": 7, "text": "хааннааҕы", "type": "lowercase", "fst": "voc", "root": "хаан+N", "affixes": "+ADJZ#1+ACC"},
-         {"pos": 8, "text": "чүгаһатымаҥ", "type": "lowercase", "fst": "aff", "root": "чүгазд+N", "affixes": "+VRBLZ#3+CAUS+NEG+IMP#1.2PL"},
-         {"pos": 8, "text": "чүгаһатымаҥ", "type": "lowercase", "fst": "aff", "root": "чүгазд+N", "affixes": "+VRBLZ#3+CSTV+NEG+IMP#1.2PL"},
-         {"pos": 8, "text": "чүгаһатымаҥ", "type": "lowercase", "fst": "aff", "root": "чүгаз+N", "affixes": "+VRBLZ#3+CAUS+NEG+IMP#1.2PL"},
-         {"pos": 8, "text": "чүгаһатымаҥ", "type": "lowercase", "fst": "aff", "root": "чүгаз+N", "affixes": "+VRBLZ#3+CSTV+NEG+IMP#1.2PL"},
-         {"pos": 8, "text": "чүгаһатымаҥ", "type": "lowercase", "fst": "aff", "root": "чүгаст+N", "affixes": "+VRBLZ#3+CAUS+NEG+IMP#1.2PL"},
-         {"pos": 8, "text": "чүгаһатымаҥ", "type": "lowercase", "fst": "aff", "root": "чүгаст+N", "affixes": "+VRBLZ#3+CSTV+NEG+IMP#1.2PL"},
-         {"pos": 8, "text": "чүгаһатымаҥ", "type": "lowercase", "fst": "aff", "root": "чүгас+N", "affixes": "+VRBLZ#3+CAUS+NEG+IMP#1.2PL"},
-         {"pos": 8, "text": "чүгаһатымаҥ", "type": "lowercase", "fst": "aff", "root": "чүгас+N", "affixes": "+VRBLZ#3+CSTV+NEG+IMP#1.2PL"},
-         {"pos": 8, "text": "чүгаһатымаҥ", "type": "lowercase", "fst": "aff", "root": "чүгаһатыма+N", "affixes": "+POSS.2SG"},
-         {"pos": 8, "text": "чүгаһатымаҥ", "type": "lowercase", "fst": "aff", "root": "чүгаһатым+N", "affixes": "+VRBLZ#3+NMLZ#7"},
-         {"pos": 8, "text": "чүгаһатымаҥ", "type": "lowercase", "fst": "aff", "root": "чүгач+N", "affixes": "+VRBLZ#3+CAUS+NEG+IMP#1.2PL"},
-         {"pos": 8, "text": "чүгаһатымаҥ", "type": "lowercase", "fst": "aff", "root": "чүгач+N", "affixes": "+VRBLZ#3+CSTV+NEG+IMP#1.2PL"},
-         {"pos": 9, "text": "!", "type": "exclamation", "fst": null}
       ]
    }
 ]

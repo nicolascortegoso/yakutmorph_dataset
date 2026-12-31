@@ -63,6 +63,7 @@
 | **FREC#6** | aspect | *-балаа* (and allomorphs) found in some verbs, usually formed from monosyllabic stems [Ubryatova et al. §546]. |
 | **FREC#7** | aspect | *-ҥнаа* (and allomorphs) accelerated for imitatives and figuratives. The affix consist of two elements *-ҥ* and *-наа*. The last is a phonetical variant of affix *-лаа*. The element *-ҥ* represents uniform multiplicity [Ubryatova et al. §568]. |
 | **FREC#8** | aspect | no ref |
+| **FREC** | aspect | no ref |
 | **ITER#1** | aspect | *-(ы)талаа* (and allomorphs) expresses the sequential alternation of actions [Ubryatova et al. §521]. |
 | **ITER#2** | aspect | *-таа* (and allomorphs) express repetition from transitives ending in *р* or *л* (also from causative forms) [Ubryatova et al. §538]. |
 | **ITER#3** | aspect | *-аттаа* (and allomorphs) found in a few verbs formed from some monosyllabic stems with a transitive meaning [Ubryatova et al. §539]. |
@@ -157,6 +158,7 @@
 | **POSS.1SG.PRTV** | possessive case | no ref |
 | **POSS.2PL.ABL** | possessive case | no ref |
 | **POSS.2PL.ACC** | possessive case | no ref |
+| **POSS.2PL.COMP** | possessive case | no ref |
 | **POSS.2PL.DAT** | possessive case | no ref |
 | **POSS.2PL.INST** | possessive case | no ref |
 | **POSS.2PL.PRTV** | possessive case | no ref |
